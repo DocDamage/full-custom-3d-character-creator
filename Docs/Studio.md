@@ -17,6 +17,8 @@ Open **CharacterLab.html** in a desktop browser with WebGL 2. Leave the four scr
 
 **LOD → Separate layers** is enabled by default. It adjusts clothing over the shaped body, then fits armor and outer pieces over the layers beneath them. The count in the menu reports the number of vertices moved during fitting. During motion a contact cage measures lost clearance between the layers and eases them back as the character moves. **Simulate cape** controls trailing fabric separately. Turn off **Separate layers** to compare the authored fit. **Guard extreme shapes** still limits shape combinations that would fold the original mesh.
 
+**LOD → Full mesh self-collision** checks the full-detail triangles even when the displayed mesh uses fewer faces. The body is the fixed obstacle. Clothing, fitted armor and simulated capes can move. Shared seam vertices stay together. The solver checks for edge crossings and folds, including within the same garment. During playback a worker computes corrections in the background. On a detailed outfit the latest correction can lag behind movement. Pause or scrub for a fresh solve at that pose. Disable this option to keep the lighter contact cage.
+
 The two-hand setting applies to 68 of 126 handheld models. It is a session setting, as are layer separation and cape simulation. The GLB opens in the selected pose. Idle and Walk carry the arm rotations when clips are enabled. OBJ captures the static pose. The FBX conversion kits use a neutral bind pose with the movement in the clips. Temporary cloth movement stays in the preview.
 
 ## Storage and compatibility
@@ -36,6 +38,7 @@ node Tools/Preview/buildStudio.mjs
 npm.cmd install --prefix Saved/TestTools --no-save --ignore-scripts jsdom@26.1.0
 node Tests/StudioUI.mjs
 node Tests/Contact.mjs Saved/Pack
+node Tests/MeshContacts.mjs
 node Tests/Layers.mjs
 node Tests/Cape.mjs Saved/Pack
 node Tests/StudioExport.mjs
@@ -48,7 +51,9 @@ node Tests/VaultCases.mjs
 python -B Tests/Verify.py
 ```
 
-See [Native editor checks](Exports.md#native-editor-checks) for the isolated Unity and Unreal imports.
+The compiled WebAssembly module ships in `Tools/Preview/contactKernel.js`. After editing `contactKernel.cpp`, run `node Tools/Preview/buildContacts.mjs` with Clang and wasm-ld available, then rebuild Studio. An optional first argument specifies the Clang executable.
+
+See [Fitting and import results](FittingReport.md) for the tested combinations and limits. See [Native editor checks](Exports.md#native-editor-checks) for the isolated Unity and Unreal imports.
 
 The fast build reuses the embedded catalog and checked-in model streams. Changes to the underlying catalog, reference artwork, shader definitions or Blender sources require the original art build. The optional `--manifest` flag takes an explicit list of changed paths and rejects unexpected checksum changes.
 
@@ -58,4 +63,4 @@ Use the same camera and quality level for each comparison. Save a front, side an
 
 **Export → Export options** includes a three-angle PNG and an eleven-style comparison sheet. Each captures the same frame and restores the current style and camera. Choose Full body, Face or Hand first to set the subject.
 
-The LOD menu shows the first rendered frame time, number of draw calls and recent frame intervals. For comparable performance readings, test continuous playback on the intended hardware and record resolution and browser. Verify the resulting GLB or converted FBX in the target engine for scale, material, pose, clips and placement. The component suite stubs WebGL. The export test verifies untextured GLB geometry. Neither captures the live browser image.
+The LOD menu shows the first rendered frame time, number of draw calls and recent frame intervals. For comparable performance readings, test continuous playback on the intended hardware and record resolution and browser. Verify the resulting GLB or converted FBX in the target engine for scale, material, pose, clips and placement. The component suite stubs WebGL. The export test verifies the GLB rig and original base-color PNGs. Neither captures the live browser image.

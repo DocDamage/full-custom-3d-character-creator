@@ -89,6 +89,7 @@ export function layerMotion(group,updated){
       }
       for(const stream of streams){
         const {pos,rest,points}=stream
+        pos.array.set(rest)
         for(const {k,weights} of points){
           current.fromArray(rest,k)
           for(const {v,t} of weights)current.addScaledVector(v,t)
@@ -98,5 +99,19 @@ export function layerMotion(group,updated){
       }
     }
   }
-  return {register,tick,reset,clear}
+  // Cap combined cage and triangle response relative to the fitted mesh.
+  // The cap applies to the entire vector, including near-singular skin blends.
+  function bound(){
+    for(const {streams} of batches)for(const {pos,rest} of streams){
+      const a=pos.array
+      for(let i=0;i<a.length;i+=3){
+        const x=a[i]-rest[i],y=a[i+1]-rest[i+1],z=a[i+2]-rest[i+2],d=x*x+y*y+z*z
+        if(d>1.4**2){
+          const s=1.4/Math.sqrt(d)
+          a[i]=rest[i]+s*x;a[i+1]=rest[i+1]+s*y;a[i+2]=rest[i+2]+s*z
+        }
+      }
+    }
+  }
+  return {register,tick,reset,clear,bound}
 }

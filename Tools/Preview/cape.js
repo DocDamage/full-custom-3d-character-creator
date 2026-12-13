@@ -170,6 +170,7 @@ function solver(group,name,hemWidth,coordinates){
       n.tilt.set(dy.z,-dx.z,.5*(dx.y-dy.x)).multiplyScalar(n.weight)
     }
     for(const {points,position,normal,xyz,norm} of layers){
+      position.array.set(xyz);
       for(const {k,a,b,c,d,w0,w1,w2,w3} of points){
         axis.fromArray(xyz,k).addScaledVector(nodes[a].offset,w0).addScaledVector(nodes[b].offset,w1)
           .addScaledVector(nodes[c].offset,w2).addScaledVector(nodes[d].offset,w3).toArray(position.array,k);

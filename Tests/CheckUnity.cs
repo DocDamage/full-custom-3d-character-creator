@@ -16,10 +16,12 @@ public static class CheckUnity
     {
         foreach (var profile in new[] {"Female", "Male"})
         {
-            string path = "Assets/SK_" + profile + "_unity.fbx";
+            string path = "Assets/" + profile + "/SK_" + profile + "_unity.fbx";
             var importer = AssetImporter.GetAtPath(path) as ModelImporter;
             Verify(importer != null, "Missing import at " + path);
             importer.animationType = ModelImporterAnimationType.Generic;
+            importer.materialImportMode = ModelImporterMaterialImportMode.ImportStandard;
+            importer.materialLocation = ModelImporterMaterialLocation.InPrefab;
             importer.importAnimation = true;
             importer.animationCompression = ModelImporterAnimationCompression.Off;
             importer.SaveAndReimport();
@@ -32,6 +34,15 @@ public static class CheckUnity
                 var mesh = renderer.sharedMesh;
                 Verify(mesh.vertexCount > 10000 && mesh.subMeshCount > 1, "Incomplete mesh");
                 Verify(mesh.bindposes.Length == renderer.bones.Length && renderer.bones.All(b => b != null), "Bad skin");
+                Verify(mesh.uv.Length == mesh.vertexCount, "Missing UVs");
+                foreach (var name in new[] {"Skin", "SkinCovered", "Eyes", "Teeth", "Tongue"})
+                {
+                    var mat = renderer.sharedMaterials.Single(m => m != null && m.name == name);
+                    var map = mat.mainTexture as Texture2D;
+                    int size = (name == "Eyes" || name == "Tongue") ? 1024 : 2048;
+                    Verify(map && map.width == size && map.height == size, "Missing base map for " + name);
+                    Debug.Log("PASS texture " + profile + " " + name + " / " + map.name + " " + map.width);
+                }
                 var hierarchy = actor.GetComponentsInChildren<Transform>();
                 var left = hierarchy.Single(t => t.name == "wrist_L");
                 var right = hierarchy.Single(t => t.name == "wrist_R");

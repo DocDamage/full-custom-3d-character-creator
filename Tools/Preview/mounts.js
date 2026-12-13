@@ -96,9 +96,9 @@ export function mountVault(g,profile,env,skin,scalp,spine,ops){
     }
     return camera
   }
-  function tick(dt,motion,seek){
-    outfit.tick(dt,motion,seek);
+  function tick(dt,motion,seek,cloak,cloth){
+    outfit.tick(dt,motion,seek,cloak,cloth);
     return tickAccessory(brush,dt,motion,seek)
   }
-  return {fit,tick,slots,contact,release,pose,poseBounds,get adjusted(){return outfit.adjusted}}
+  return {fit,tick,slots,contact,release,pose,poseBounds,get adjusted(){return outfit.adjusted},get stats(){return outfit.stats}}
 }

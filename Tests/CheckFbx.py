@@ -1,4 +1,4 @@
-"""Check the geometry-only StudioExport fixtures in Blender background mode."""
+"""Check the textured StudioExport fixtures in Blender background mode."""
 from pathlib import Path
 import sys
 import bpy
@@ -23,6 +23,11 @@ for path in paths:
         mesh, = meshes
         assert mesh.find_armature() == rig
         assert len(mesh.data.polygons) > 15000 and len(mesh.data.color_attributes)
+        for name, size in [('Skin',2048),('SkinCovered',2048),('Eyes',1024),('Tongue',1024),('Teeth',2048)]:
+            mat = mesh.data.materials.get(name)
+            assert mat and mat.node_tree, (path, name)
+            maps = [n.image for n in mat.node_tree.nodes if n.type == 'TEX_IMAGE' and n.image]
+            assert any(tuple(tex.size) == (size, size) for tex in maps), (path, name, maps)
         heights = [(mesh.matrix_world @ Vector(p)).z for p in mesh.bound_box]
         assert 1.3 < max(heights)-min(heights) < 2.5
         assert len(actions) == (2 if target == 'unity' else 0)

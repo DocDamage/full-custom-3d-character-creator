@@ -124,8 +124,8 @@ function train(cloak,group){
     active=enabled;
     for(const [attr,rest] of buffers){
       const a=attr.array;
-      if(!enabled)a.set(rest);
-      else for(let i=0;i<a.length;i+=3){
+      a.set(rest);
+      if(enabled)for(let i=0;i<a.length;i+=3){
         if(rest[i+1]>-12||rest[i+2]>1)continue;
         const t=clamp((-rest[i+1]-12)*rowsPerCm,0,rows),j=Math.min(rows-1,Math.floor(t));
         const dz=Math.max(push(rest[i],t,rest[i+2]),T.MathUtils.lerp(offsets[j],offsets[j+1],t-j));
@@ -155,8 +155,9 @@ export function createStyles(g,profile){
   function tick(dt,motion,cloth,seek){
     const moving=motion!=='Rest',walk=motion==='Walk';
     time=moving?(seek??time+dt):0;
-    const tailChanged=vault.tick(dt,motion,seek);
     flutter?.(dt,time,walk,moving&&cloth);
+    if(moving)g.cape?.update(dt,motion,cloth);
+    const tailChanged=vault.tick(dt,motion,seek,mantle,cloth);
     return tickAccessory(wing,dt,motion,seek)||tailChanged
   }
   function fit(s,wire,options={}){
@@ -198,6 +199,6 @@ export function createStyles(g,profile){
     for(const p of all)p.bounds(box);
     vault.poseBounds(box)
   }
-  return {fit,tick,setWire,box,get adjusted(){return vault.adjusted},pose:vault.pose,contact:vault.contact,release:vault.release,get cameraScale(){return cameraScale},get drop(){return drop},
+  return {fit,tick,setWire,box,get adjusted(){return vault.adjusted},get stats(){return vault.stats},pose:vault.pose,contact:vault.contact,release:vault.release,get cameraScale(){return cameraScale},get drop(){return drop},
     get triangles(){return all.reduce((n,p)=>n+p.triangles,0)}}
 }

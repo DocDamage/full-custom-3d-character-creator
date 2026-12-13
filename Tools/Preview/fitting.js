@@ -124,9 +124,9 @@ export function outfitFitter(g,profile,env){
       for(const m of current[i].meshes)m.updateFit()
     }
     g.layers=current.flatMap(s=>s.meshes);
-    adjusted=options.collisions?contacts.solve(g.layers):0
+    adjusted=options.collisions?contacts.solve(g.layers,options):0
   }
   const each=fn=>current.forEach(s=>s.meshes.forEach(fn));
-  return {fit,tick:contacts.tick,release:contacts.release,get adjusted(){return adjusted},wire(w){each(m=>m.material.wireframe=w)},bounds(box){each(m=>box.union(m.geometry.boundingBox))},
+  return {fit,tick:contacts.tick,release:contacts.release,get adjusted(){return adjusted},get stats(){return contacts.stats},wire(w){each(m=>m.material.wireframe=w)},bounds(box){each(m=>box.union(m.geometry.boundingBox))},
     get triangles(){let n=0;each(m=>n+=m.geometry.index.count/3);return n}}
 }

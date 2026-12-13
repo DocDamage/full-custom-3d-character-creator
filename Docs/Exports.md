@@ -15,7 +15,7 @@ Keep a separate **Save preset** HCC file to reopen the sliders and equipment. Th
 
 ## Convert locally with Blender
 
-The ZIP includes a self-contained GLB, Convert.cmd, convert_character.py and a short readme. The optional converter needs Blender and its bundled glTF and FBX support. Blender 4.3.2 was used for testing. The converter creates a fresh folder alongside the GLB and leaves the original in place.
+The ZIP includes a self-contained GLB, Convert.cmd, convert_character.py and a short readme. The optional converter needs Blender and its bundled glTF and FBX support. The textured export and bind-pose checks used Blender 5.3.1. The converter creates a fresh folder alongside the GLB and leaves the original in place.
 
 **Windows** — Run Convert.cmd inside the extracted kit. For a custom Blender installation, set BLENDER_EXE to the full executable path. Alternatively, drag a Character Lab GLB onto the project's Tools/Art/Convert.cmd. A file ending in _Unity.glb selects a combined mesh and clips. Other names default to Unreal's separate files.
 
@@ -32,7 +32,7 @@ The FBX converter joins the mesh pieces while preserving material slots. It writ
 
 - The GLB contains one skeleton, equipped visible pieces and the current fitted body, head and expression. Edits are baked into the full-resolution mesh, even when preview detail is lower. The mesh uses metres, Y up, +Z forward. Only the displayed armor and hair choices travel with it.
 - The original 163-joint body rig carries four or fewer influences per vertex. Rigid accessories follow their mounting joints. Equipped wings and tails add joints. Animation rates are fitted to whole cycles for looping, with a longer Walk clip when needed. Choosing Still leaves the corresponding attachment static relative to its mount.
-- Idle and Walk use the authored skeletal motion. Browser cloth physics and live pose corrections do not travel with the clips. Check clearance on heavily proportioned characters. Body sculpting changes the mesh while retaining the authored body rig. Extreme limb-length edits can require joint adjustment.
+- Idle and Walk use the authored skeletal motion. The two-handed pose is baked into those clips. Cloth simulation and temporary collision displacements stay in Studio. Check clearance on heavily proportioned characters. Body sculpting changes the mesh while retaining the authored body rig. Extreme limb-length edits can require joint adjustment.
 - This is a custom rig. Using another skeleton, such as an Unreal mannequin or Unity Humanoid avatar, requires mapping and retargeting. For direct playback, use the supplied skeleton and clips. In Godot, look for the Skeleton3D and AnimationPlayer in the imported scene.
 - Mixamo gets the fitted body in a clean sports layer with arms extended. Hair, gear, robes, head attachments, wings and tails are omitted for auto-rigging. Upload success depends on the service and body proportions. Simplify extreme proportions if marker placement fails. A downloaded Mixamo rig has different bone names and needs retargeting to drive the equipped character.
 
@@ -49,7 +49,7 @@ blender -b --factory-startup --python-exit-code 1 -P Tests/ExportImport.py -- ch
 godot --headless --script Tests/ExportGodot.gd -- "$PWD/check/CL_Aeriel_Unreal.glb"
 ```
 
-These checks cover local file structure, meshes, skinning, image presence, clip playback data, T-pose geometry and round-trip import. The native tests below use geometry fixtures. The Windows batch wrapper and the online Mixamo service require separate verification.
+These checks cover local file structure, meshes, skinning, image presence, clip playback data, T-pose geometry and round-trip import. The native tests below include the original base-color textures. The Windows batch wrapper and the online Mixamo service require separate verification.
 
 ## Native editor checks
 
@@ -63,4 +63,6 @@ node Tests/NativeImports.mjs $BlenderExe $UnityExe $UnrealEditorCmdExe
 
 The runner targets Blender 5.3, Unity 6000.7.0f1 and Unreal 5.9 on Windows. Unity needs an active license. It imports the combined FBX as a Generic rig, samples both animation clips, and checks the skinned mesh. Unreal imports the skeletal mesh and separate animation takes, verifies the skeleton and compares the imported reference pose with the GLB. Both tests use the two-handed pose on female and male profiles. The runner prints the paths to the test projects and logs.
 
-Unreal Interchange reported different FBX cluster and pose matrices on the test characters. The reference-pose check compares each joint to five landmarks so that axis conversion does not affect the result. The maximum measured distance difference was below 0.001 cm. The smoke tests use untextured geometry. Check texture bindings, shading, cloth and retargeting in the destination project.
+The Unreal converter removes small non-rigid components from the exported rotations and writes matching skin-cluster and bind-pose matrices. Each animation take carries the joint bind pose. The conversion uses Blender's bundled Python FBX writer in the background process. If the writer format changes, rerun the native checks with the intended Blender version.
+
+The runner rejects conflicting bind matrices and automatic time-zero rebind warnings. It checks the five textured slots on each profile in both engines and measures joint distances against the GLB. See [Fitting and import results](FittingReport.md) for results and test limits.

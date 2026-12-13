@@ -408,7 +408,7 @@ for(const b of $('angles').children)b.onclick=()=>{
   angle(b.textContent)
 };
 $('lod').onchange=()=>detail();
-$('collisions').onchange=$('cloth').onchange=$('guard').onchange=()=>render();
+$('fullMesh').onchange=$('collisions').onchange=$('cloth').onchange=$('guard').onchange=()=>render();
 $('paired').onchange=()=>{
   const toggle=$('gearPose');
   if(toggle)toggle.refresh();

@@ -1,4 +1,4 @@
-// Geometry-only GLB round trip. Texture baking needs a live WebGL context.
+// Textured GLB round trip using the original neutral-profile base maps.
 import {readFileSync as read,writeFileSync as write} from 'node:fs'
 import {strict as assert} from 'node:assert'
 import * as T from '../Tools/Preview/node_modules/three/build/three.module.js'
@@ -6,8 +6,28 @@ import {GLTFLoader} from '../Tools/Preview/node_modules/three/examples/jsm/loade
 import {bindShapeBuffers} from '../Tools/Preview/blend.js'
 const load=n=>JSON.parse(read('SourceArt/'+n+'.json'))
 globalThis.self=globalThis.window=globalThis
-globalThis.document={querySelector:()=>null}
-globalThis.createImageBitmap=async()=>({width:1,height:1})
+// Pass unmodified, unscaled PNGs through the Three.js exporter in Node.
+// Reject any operation that would need a browser's canvas or portrait shader.
+globalThis.ImageBitmap=class {
+  constructor(blob,bytes){
+    assert.equal(bytes.readUInt32BE(0),0x89504e47)
+    this.width=bytes.readUInt32BE(16);this.height=bytes.readUInt32BE(20)
+    this.blob=blob
+  }
+}
+globalThis.createImageBitmap=async blob=>new ImageBitmap(blob,Buffer.from(await blob.arrayBuffer()))
+globalThis.document={querySelector:()=>null,createElement(tag){
+  assert.equal(tag,'canvas')
+  return {
+    getContext(kind){assert.equal(kind,'2d');return this},
+    drawImage(img,x,y,w,h){
+      assert.deepEqual([x,y,w,h],[0,0,img.width,img.height])
+      assert.equal(w,this.width);assert.equal(h,this.height)
+      this.blob=img.blob
+    },
+    toBlob(done,type){assert.equal(type,'image/png');done(this.blob)}
+  }
+}}
 globalThis.FileReader=class{
   async readAsArrayBuffer(blob){this.result=await blob.arrayBuffer();this.onloadend?.()}
 }
@@ -26,7 +46,7 @@ for(const profile of ['Female','Male']){
     if(g.parts.some(q=>q.geometry===m.geometry))m.geometry=m.geometry.clone()
     bindShapeBuffers(m);g.parts.push(m)
     m.visible=/^(Skin|Eyes|Sport|Teeth|Tongue)/.test(m.material.name)
-    for(const k of Object.keys(m.material))if(m.material[k]?.isTexture)m.material[k]=null
+
   })
   const s=decode(read('Presets/'+profile+'_Average.hcc','utf8'))
   const styles=g.styles=createStyles(g,profile)
@@ -57,6 +77,19 @@ for(const profile of ['Female','Male']){
   out.scene.updateMatrixWorld(true)
   const meshes=[]
   out.scene.traverse(m=>{if(m.isMesh)meshes.push(m)})
+  const textures=new Set()
+  for(const m of meshes){
+    const src=g.parts.find(p=>p.material.name===m.material.name)
+    if(!src?.material.map)continue
+    const img=m.material.map?.image
+    assert(img&&img.width>=64&&img.height>=64,'Lost base map '+m.material.name)
+    const a=Buffer.from(await src.material.map.image.blob.arrayBuffer())
+    const b=Buffer.from(await img.blob.arrayBuffer())
+    assert(b.subarray(0,a.length).equals(a),'Changed base map '+m.material.name)
+    textures.add(m.material.name)
+  }
+  for(const name of ['Skin','Eyes','Teeth','Tongue'])assert(textures.has(name),name)
+  console.log('PASS',profile,'base maps',Array.from(textures))
   const accessory=meshes.find(m=>m.name.includes('SW1-01'))
   assert(accessory,'Missing cosmetic prop')
   const a=accessory.geometry.attributes

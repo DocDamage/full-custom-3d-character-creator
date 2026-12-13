@@ -108,7 +108,8 @@ for(const profile of ['Female','Male']){
     const ms=Math.round(performance.now()-start)
     const after=scan()
     console.log('Near-surface penetrations',before,'to',after)
-    assert(after<before)
+    assert(before>0&&after===0,'Unexpected near-surface clipping')
+    assert(styles.stats.triangles>50000&&styles.stats.contacts>0,'Missing full mesh contacts')
     assert(styles.adjusted>0)
     const adjusted=parts.map(m=>m.geometry.attributes.position.array.slice())
     assert(probes(g.layers).length>0)
@@ -118,7 +119,9 @@ for(const profile of ['Female','Male']){
       for(let i=0;i<p.length;i+=3)peak=Math.max(peak,Math.hypot(p[i]-r[i],p[i+1]-r[i+1],p[i+2]-r[i+2]))
       assert(m.geometry.attributes.normal.array.every(Number.isFinite))
     }
-    assert(peak>0&&peak<1.251)
+    // Armor embedded by more than 1.25 cm needs additional travel at
+    // extreme builds. Check the bounded displacement of the entire vector.
+    assert(peak>0&&peak<3.801)
     styles.fit(s,false,{collisions:true})
     for(const [k,m] of parts.entries())assert.deepEqual(m.geometry.attributes.position.array,adjusted[k])
     const strips=[]

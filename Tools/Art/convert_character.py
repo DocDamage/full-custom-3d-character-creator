@@ -8,6 +8,106 @@ def check(result, message):
     if 'FINISHED' not in result:
         raise RuntimeError(message)
 
+def fbx_writer(target):
+    """Keep one rigid bind frame per node, including animation-only takes."""
+    if target != 'unreal':
+        return bpy.ops.export_scene.fbx
+    import struct
+    from copy import deepcopy
+    import numpy as np
+    from io_scene_fbx import encode_bin
+
+    def child(parent, key):
+        return next(e for e in parent.elems if e.id == key)
+
+    def read(node):
+        prop = node.props[0]
+        if struct.unpack_from('<III',prop) != (16,0,128):
+            raise ValueError('Expected 16 uncompressed doubles for an FBX transform.')
+        return np.frombuffer(prop,dtype='<f8',offset=12).reshape((4,4),order='F')
+
+    def store(node, matrix):
+        node.props[0] = node.props[0][:12] + matrix.astype('<f8').tobytes(order='F')
+
+    def rigid(node):
+        # Blender stores rig rotations as float32. Remove tiny shear before
+        # FBX decomposes the pose and cluster in different unit systems.
+        mat = read(node).copy()
+        left, scale, right = np.linalg.svd(mat[:3,:3])
+        if np.max(np.abs(scale-1)) > .001:
+            raise ValueError('Expected a unit-scale Character Lab rig.')
+        mat[:3,:3] = left @ right
+        store(node, mat)
+        return mat
+
+    clip_pose = pose_type = None
+    joint_ids = {}
+    write = encode_bin.write
+
+    def emit(filename, root, version):
+        nonlocal clip_pose, pose_type
+        objects = child(root,b'Objects')
+        definitions = child(root,b'Definitions')
+        models = {o.props[1]:o.props[0] for o in objects.elems if o.id == b'Model'}
+        if clip_pose is None:
+            pose = child(objects,b'Pose')
+            frames = {}
+            for entry in pose.elems:
+                if entry.id != b'PoseNode':
+                    continue
+                node = child(entry,b'Matrix')
+                raw = node.props[0]
+                frames[raw] = rigid(node)
+            mesh = read(child(child(pose,b'PoseNode'),b'Matrix'))
+            for cluster in objects.elems:
+                if cluster.id != b'Deformer':
+                    continue
+                data = {n.id:n for n in cluster.elems}
+                if b'TransformLink' not in data:
+                    continue
+                link = data[b'TransformLink']
+                bind = frames[link.props[0]]
+                store(link,bind)
+                store(data[b'Transform'],np.linalg.solve(bind,mesh))
+                rigid(data[b'TransformAssociateModel'])
+            # The first pose node is the merged mesh. Keep only the armature
+            # and joint entries when the next file contains animation alone.
+            clip_pose = deepcopy(pose)
+            clip_pose.elems.remove(child(clip_pose,b'PoseNode'))
+            ids = [child(n,b'Node').props[0] for n in clip_pose.elems if n.id == b'PoseNode']
+            joint_ids.update({v:k for k,v in models.items() if v in ids})
+            if len(joint_ids) != len(ids):
+                raise ValueError('Incomplete FBX bind-pose hierarchy.')
+            child(clip_pose,b'NbPoseNodes').props[0] = struct.pack('<i',len(ids))
+            pose_type = deepcopy(next(e for e in definitions.elems if e.id==b'ObjectType' and e.props[0][4:]==b'Pose'))
+        else:
+            pose = deepcopy(clip_pose)
+            for entry in pose.elems:
+                if entry.id == b'PoseNode':
+                    node = child(entry,b'Node')
+                    node.props[0] = models[joint_ids[node.props[0]]]
+            objects.elems.append(pose)
+            kind = next((e for e in definitions.elems if e.id==b'ObjectType' and e.props[0][4:]==b'Pose'),None)
+            if kind is None:
+                kind = deepcopy(pose_type)
+                definitions.elems.append(kind)
+            child(kind,b'Count').props[0] = struct.pack('<i',1)
+            count = child(definitions,b'Count')
+            count.props[0] = struct.pack('<i',struct.unpack('<i',count.props[0])[0]+1)
+        return write(filename, root, version)
+
+    def export(**options):
+        # Scope the in-memory adjustment to this background export only.
+        encode_bin.write = emit
+        try:
+            result = bpy.ops.export_scene.fbx(**options)
+            if clip_pose is None:
+                raise RuntimeError('Blender FBX writer did not supply a bind pose.')
+            return result
+        finally:
+            encode_bin.write = write
+    return export
+
 def convert(path, target=None):
     if not bpy.app.background:
         raise RuntimeError("Run this converter in a fresh background Blender process.")
@@ -106,8 +206,9 @@ def convert(path, target=None):
         bake_anim_simplify_factor=0., bake_anim_step=1., bake_anim_use_nla_strips=False,
         use_metadata=False)
     # Use single-action takes for Unreal. Unity reads multiple clips from one FBX.
+    export = fbx_writer(target)
     multi = bool(actions) and target == 'unity'
-    check(bpy.ops.export_scene.fbx(filepath=str(out / (merged.name + '.fbx')),
+    check(export(filepath=str(out / (merged.name + '.fbx')),
         object_types={'ARMATURE', 'MESH'}, bake_anim=multi, bake_anim_use_all_actions=multi,
         path_mode='COPY', embed_textures=True, **options), 'FBX mesh export failed.')
     if target == 'unreal':
@@ -120,7 +221,7 @@ def convert(path, target=None):
             scene.frame_end = round(strip.frame_end)
             scene.frame_set(0)
             label = ''.join(c if c.isalnum() or c=='_' else '_' for c in action.name)[:60]
-            check(bpy.ops.export_scene.fbx(filepath=str(out / (label + '.fbx')),
+            check(export(filepath=str(out / (label + '.fbx')),
                 object_types={'ARMATURE'}, bake_anim=True, bake_anim_use_all_actions=False,
                 **options), 'FBX clip export failed.')
             rig.animation_data.nla_tracks.remove(track)

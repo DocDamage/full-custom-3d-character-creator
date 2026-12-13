@@ -41,7 +41,7 @@ def ingest(path, profile, skeleton=None):
     cfg = settings(u.FbxImportUI(), automated_import_should_detect_type=False,
         mesh_type_to_import=u.FBXImportType.FBXIT_SKELETAL_MESH if mesh else u.FBXImportType.FBXIT_ANIMATION,
         import_as_skeletal=True, import_mesh=mesh, import_animations=not mesh,
-        create_physics_asset=False, import_materials=False, import_textures=False)
+        create_physics_asset=False, import_materials=mesh, import_textures=mesh)
     if mesh:
         settings(cfg.get_editor_property('skeletal_mesh_import_data'),
                  vertex_color_import_option=u.VertexColorImportOption.REPLACE)
@@ -65,6 +65,22 @@ for profile in ('Female', 'Male'):
     slots = len(model.get_editor_property('materials'))
     if not skeleton or slots < 2:
         raise RuntimeError('Missing skeleton or material slots')
+    for name, size in [('Skin',2048),('SkinCovered',2048),('Eyes',1024),('Teeth',2048),('Tongue',1024)]:
+        slot, = [s for s in model.get_editor_property('materials')
+                 if str(s.get_editor_property('material_slot_name')) == name]
+        mat = slot.get_editor_property('material_interface')
+        lib = u.MaterialEditingLibrary
+        if isinstance(mat,u.MaterialInstanceConstant):
+            images = [lib.get_material_instance_texture_parameter_value(mat,p)
+                      for p in lib.get_texture_parameter_names(mat)]
+        elif isinstance(mat,u.Material):
+            images = lib.get_used_textures(mat)
+        else:
+            raise RuntimeError('Missing material '+name)
+        images = [t for t in images if isinstance(t,u.Texture2D) and t.get_path_name().startswith('/Game/ImportCheck/'+profile+'/')]
+        if not any(t.blueprint_get_size_x()==size and t.blueprint_get_size_y()==size for t in images):
+            raise RuntimeError(f'Invalid texture on {name} {mat} {images}')
+        u.log(f'PASS texture {profile} {name} {images[0].get_name()} {size}')
     names = skeleton.get_reference_pose().get_bone_names()
     required = {'head', 'wrist_L', 'wrist_R', 'CL_Tail_00_00', 'CL_Wing_L_03'}
     if not required.issubset(set(map(str, names))):

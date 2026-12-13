@@ -17,13 +17,16 @@ export function playback(options){
   if(options.speed)speed=options.speed
   if('turn' in options)turn=options.turn
   if('paused' in options)paused=options.paused
+  if(options.paused===true&&options.seek===undefined&&activeClip){
+    group.styles.tick(0,motion,ui('cloth').checked,playbackTime())
+  }
   if(options.seek!==undefined&&activeClip){
     const time=options.seek*activeClip.duration
     group.styles.pose.reset();group.reach.reset()
     const action=group.mixer.existingAction(activeClip)
     action.time=Math.min(time,activeClip.duration-.00001)
     group.mixer.update(0);group.reach.update(motion);group.styles.pose.update()
-    group.cape.reset();group.styles.tick(0,motion,false,time)
+    group.cape.reset();group.styles.tick(0,motion,ui('cloth').checked,time)
   }
   dirty=true
 }
@@ -169,7 +172,6 @@ function setup(){
         if(view==='Hand'&&!lockView)follow()
       }
       const animated=!paused&&group.styles.tick(dt,motion,ui('cloth').checked);
-      if(moving)group.cape.update(dt,motion,ui('cloth').checked);
       orbit.update();
       if(moving || dirty || animated){drawScene(renderer,scene,camera,platform,group,key);monitor(raw);dirty=false}
     }
@@ -398,7 +400,7 @@ export async function show(s,face){
   loading.hidden=true;
   const {render,v,name,seed,finish,style,...geometryState}=s;
   const {SkinTone,...shape}=v;
-  const fitKey=JSON.stringify([geometryState,shape,face,ui('guard').checked,ui('paired').checked,ui('collisions').checked]);
+  const fitKey=JSON.stringify([geometryState,shape,face,ui('guard').checked,ui('paired').checked,ui('collisions').checked,ui('fullMesh').checked]);
   shade(render,()=>{dirty=true});
   if(fitKey===loadedFit){
     if(loadedColor!==SkinTone){
@@ -421,7 +423,7 @@ export async function show(s,face){
   }
   const switched=current!==s.profile;
   if(switched){
-    if(group){group.styles.pose.reset();group.reach.reset();group.cape.reset();group.mixer.stopAllAction();scene.remove(group.scene)}
+    if(group){group.styles.release();group.reach.reset();group.cape.reset();group.mixer.stopAllAction();scene.remove(group.scene)}
     current=s.profile;group=models[current];scene.add(group.scene);
   }
   group.styles.release();
@@ -478,9 +480,11 @@ export async function show(s,face){
   ui('guardBadge').textContent='Fit adjusted · '+Math.floor(guard*100)+'%';
   for(const p of group.parts)if(p.visible||p.material.name==='SkinCovered')p.applyShape?.();
   group.pieces.update(head,wire,covered(s),s.extra.Horns);
-  group.styles.fit(s,wire,{paired:ui('paired').checked,collisions:ui('collisions').checked});
+  group.styles.fit(s,wire,{paired:ui('paired').checked,collisions:ui('collisions').checked,fullMesh:ui('fullMesh').checked});
   group.styles.pose.update();
   ui('gearPose')?.refresh();
+  ui('fullMesh').disabled=!ui('collisions').checked;
+  ui('meshStatus').textContent=ui('collisions').checked&&ui('fullMesh').checked?group.styles.stats.triangles.toLocaleString()+' triangles checked':'';
   ui('fitStatus').textContent=ui('collisions').checked?group.styles.adjusted.toLocaleString()+' vertices adjusted':'Layer fitting off';
   ui('poseStatus').textContent=!s.extra.Prop?'Select a hand item in Gear':!ui('paired').checked?'Single hand':
     group.styles.pose.active?'Both hands · baked into clips':'Single hand · short contact area';

@@ -1,5 +1,6 @@
 // Centimetres in mesh bind space. Sample the signed distance to nearby
 // surfaces on a common lattice so UV splits and separate trims stay together.
+import {meshContacts} from './meshContacts.js'
 import {layerMotion} from './layerMotion.js'
 const step=1.15,stride=1024,plane=stride*stride
 const key=(x,y,z)=>x+stride*y+plane*z
@@ -73,20 +74,23 @@ function displacement(body,inner,gap){
     }
     // A coarse cell can straddle both sides of a narrow surface. Recheck
     // its actual vertex and correct any residual inward distance locally.
-    const x1=p[i]+dx,y1=p[i+1]+dy,z1=p[i+2]+dz
-    const hit=body.nearest(x1,y1,z1)
-    if(hit){
+    for(let pass=0;pass<12;pass++){
+      // Deeply embedded armor needs more clearance than flexible cloth.
+      const limit=3.8
+      const t=Math.min(1,limit/Math.sqrt(dx*dx+dy*dy+dz*dz))
+      dx*=t;dy*=t;dz*=t
+      const x1=p[i]+dx,y1=p[i+1]+dy,z1=p[i+2]+dz
+      const hit=body.nearest(x1,y1,z1)
+      if(!hit)break
       const {i:j,p:r,n}=hit
       const a=n[j],b=n[j+1],c=n[j+2]
       const signed=(x1-r[j])*a+(y1-r[j+1])*b+(z1-r[j+2])*c
-      if(signed<0){
-        const amount=Math.min(.55,.055-signed)
-        dx+=a*amount;dy+=b*amount;dz+=c*amount
-      }
+      if(signed>=0||pass===11)break
+      const amount=.065-signed
+      dx+=a*amount;dy+=b*amount;dz+=c*amount
     }
     if(dx*dx+dy*dy+dz*dz<.0001)return false
-    const t=Math.min(1,1.25/Math.sqrt(dx*dx+dy*dy+dz*dz))
-    out[i]=p[i]+dx*t;out[i+1]=p[i+1]+dy*t;out[i+2]=p[i+2]+dz*t
+    out[i]=p[i]+dx;out[i+1]=p[i+1]+dy;out[i+2]=p[i+2]+dz
     return true
   }
 }
@@ -98,9 +102,10 @@ function refresh(mesh){
 }
 export function layerContacts(group){
   const saved=new Map()
+  let dynamic=null,activeCape,panels=[],full=false,stats={contacts:0,triangles:0}
   const motion=layerMotion(group,(m,version)=>{if(saved.has(m))saved.get(m).version=version})
   function release(){
-    motion.clear()
+    dynamic?.reset();dynamic=null;activeCape=null;panels=[];motion.clear()
     for(const [m,{version,p,n}] of saved){
       const {position,normal}=m.geometry.attributes
       // An intervening morph evaluation already replaced both streams.
@@ -110,37 +115,93 @@ export function layerContacts(group){
     }
     saved.clear()
   }
-  function solve(layers){
+  function solve(layers,options={}){
     release()
+    full=options.fullMesh!==false
+    stats={contacts:0,triangles:0}
     const skins=group.parts.filter(m=>/^Skin(Covered)?$/.test(m.material.name))
     const clothes=group.parts.filter(m=>m.visible&&/^(Base|Trail|Day|Sport)/.test(m.material.name))
     const equipment=group.parts.filter(m=>m.visible&&m.equipment&&!/(Cape|BackGear)$/.test(m.equipment))
-    const body=surface(),inner=surface()
+    const body=surface(),inner=surface(),garments=[]
+    panels=skins.map(m=>[m,0])
     skins.forEach(body.add)
     let moved=0
-    function project(batch,gap,over){
+    function project(batch,gap,level){
       if(!batch.length)return
-      const shift=displacement(body,over?inner:null,gap)
+      const shift=displacement(body,level>1?inner:null,gap)
+      garments.push(batch)
+      for(const m of batch)panels.push([m,level])
       for(const m of batch){
         const {position,normal}=m.geometry.attributes
         const p=position.array.slice()
-        let count=0
-        for(let i=0;i<p.length;i+=3)if(shift(p,i,position.array))count++
-        if(!count)continue
-        saved.set(m,{version:position.version+1,p,n:normal.array.slice()})
-        refresh(m).computeVertexNormals()
-        moved+=count
+        for(let i=0;i<p.length;i+=3)shift(p,i,position.array)
+        saved.set(m,{version:position.version,p,n:normal.array.slice()})
       }
-      motion.register(batch,body,over?inner:null)
       batch.forEach(inner.add)
     }
-    // Project pieces from the inside out. Panels at the same depth must
-    // never repel their own stitching or a matching piece of the same set.
-    project(clothes,.09,false)
+    // First fit from the inside out. The triangle pass then handles folds
+    // within a layer and contacts between layers, skipping welded seams.
+    project(clothes,.09,1)
     const batch=(slots,ids)=>[...equipment.filter(m=>slots.includes(m.slot)),...layers.filter(m=>ids.includes(m.layer))]
-    project(batch(['Legs','Chest'],[2,3,6,7]),.22,true)
-    project(batch(['Head','Hands','Feet','Belt','Shoulders'],[0,1,4,5,8]),.32,true)
+    project(batch(['Legs','Chest'],[2,3,6,7]),.22,2)
+    project(batch(['Head','Hands','Feet','Belt','Shoulders'],[0,1,4,5,8]),.32,3)
+    // Keep the fitted side as a line-search anchor. A fold response near
+    // the armpit can otherwise cross back into a different part of the body.
+    if(full&&garments.length){
+      for(const [m,state] of saved)state.anchor=m.geometry.attributes.position.array.slice()
+      dynamic=meshContacts(panels,group.scene)
+      stats={...dynamic.solve(),triangles:dynamic.triangles}
+    }
+    const underneath=surface()
+    function constrain(state,a,k){
+      const origin=state.anchor
+      if(origin[k]===a[k]&&origin[k+1]===a[k+1]&&origin[k+2]===a[k+2])return
+      for(let i=0;i<6;i++){
+        const x=a[k],y=a[k+1],z=a[k+2]
+        const hit=body.nearest(x,y,z)
+        const distance=(x-state.p[k])**2+(y-state.p[k+1])**2+(z-state.p[k+2])**2
+        if(distance<=3.8**2){
+          if(!hit)return
+          const {i:j,n,p}=hit
+          if((x-p[j])*n[j]+(y-p[j+1])*n[j+1]+(z-p[j+2])*n[j+2]>=0)return
+        }
+        for(let c=k;c<k+3;c++)a[c]=i===5?origin[c]:(origin[c]+a[c])*.5
+      }
+    }
+    for(const [level,meshes] of garments.entries()){
+      for(const m of meshes){
+        const state=saved.get(m),a=m.geometry.attributes.position.array
+        for(let k=0;k<a.length;k+=3){
+          if(a[k]===state.p[k]&&a[k+1]===state.p[k+1]&&a[k+2]===state.p[k+2])continue
+          if(full)constrain(state,a,k)
+          moved++
+        }
+        delete state.anchor
+        refresh(m).computeVertexNormals()
+        state.version=m.geometry.attributes.position.version
+      }
+      motion.register(meshes,body,level?underneath:null)
+      meshes.forEach(underneath.add)
+    }
     return moved
   }
-  return {solve,release,tick:motion.tick}
+  function tick(dt,mode,seek,cloak,cloth){
+    motion.tick(dt,mode,seek)
+    if(!full||mode==='Rest'||(!dt&&seek===undefined)){dynamic?.reset();return}
+    const key=cloth?(cloak||true):null
+    if(activeCape!==key||!dynamic){
+      const entries=panels.slice()
+      if(cloth){
+        for(const m of group.parts)if(m.visible&&m.equipment?.endsWith('Cape'))entries.push([m,4])
+        cloak?.traverse(m=>{if(m.isMesh)entries.push([m,4])})
+      }
+      activeCape=key
+      dynamic?.reset()
+      dynamic=meshContacts(entries,group.scene)
+    }
+    // These buffers were marked dirty by the animation and cloth steps.
+    stats={...dynamic.solve({posed:true,passes:2,continuous:seek===undefined&&dt<=.06,background:seek===undefined}),triangles:dynamic.triangles}
+    motion.bound()
+  }
+  return {solve,release,tick,get stats(){return stats}}
 }
