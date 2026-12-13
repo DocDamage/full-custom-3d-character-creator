@@ -29,6 +29,12 @@ A new ImportOK.json must identify UE 5.9, 57 distinct meshes, four animation cli
 
 A second editor process loads the test map and executes the CharacterLab automation group. Both CharacterLab.Presets.RoundTrip and CharacterLab.Content.SkeletalContract must pass. Review Automation\index.json, Tests.log, Import.log, ImportFailure.txt if present and EditorBuild.log. Inspect warnings individually. An unavailable report or unknown result state blocks packaging.
 
+### Open the creator in Unreal Editor
+
+After the editor build and import succeed, open `CharacterLab.uproject` in Unreal Engine 5.9 and press **Play** in the editor toolbar. The initial Entry level is empty by design. The game mode creates the camera, lights, character and controls when play begins. Wait for **Ready** in the lower left before editing. Use **Stop** to return to the level editor.
+
+If Unreal reports missing modules or says the project could not be compiled, close the editor and rerun the `-EditorOnly` command above. Check the first error in the latest `EditorBuild.log` in `Saved\CharacterLab\Runs`. A fresh checkout needs both the native modules and the asset import.
+
 ## 3. Package and launch
 
 ```bat

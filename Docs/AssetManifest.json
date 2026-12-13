@@ -39,8 +39,8 @@
     {
       "path": ".gitattributes",
       "source": "project",
-      "bytes": 277,
-      "sha256": "86afc6386ff96e199a9b1909c34fb9525bca13f2f0947c41c8267a2c34a4aa5d"
+      "bytes": 375,
+      "sha256": "5a2abcc0dc88fdd70d53302fa72e334cf5cebf94cf32186d6350c7f12e38b7e5"
     },
     {
       "path": ".gitignore",
@@ -3263,8 +3263,8 @@
     {
       "path": "Docs/Windows.md",
       "source": "project",
-      "bytes": 6437,
-      "sha256": "78f77ff0117ca967d2923a867ec352b9c17e489f3eab98041ee0ca781d5f4bb8"
+      "bytes": 7127,
+      "sha256": "080d2a1dc99cef623161dcbfda169f2b17374e65f1f04e4b3390bd810082151e"
     },
     {
       "path": "Docs/WomenSizes.webp",
@@ -6221,8 +6221,8 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccAvatarComponent.cpp",
       "source": "project",
-      "bytes": 16150,
-      "sha256": "a50a7fe94a046509fb3d9cf1369562e3b9fabe844f49e3ac7c46c245f786e3d4"
+      "bytes": 16162,
+      "sha256": "e900f313612329fcbbc52b071de06cce2885e2c8fc83d754e4985d5946bcfad2"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccShader.cpp",
@@ -6245,8 +6245,8 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccTests.cpp",
       "source": "project",
-      "bytes": 9451,
-      "sha256": "5f5892703de0054dca9c87aeeaee52b7578c048bb539b13ff99b7bfa6b45e3fb"
+      "bytes": 9602,
+      "sha256": "3f52f9b85d37ee64175f7941e6a62d16eccc907d1471b445e766be5ba7555871"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccVaultAnchors.inl",
@@ -6407,8 +6407,8 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorUI/Private/HccShaderPanel.inl",
       "source": "project",
-      "bytes": 11014,
-      "sha256": "b0f2cafeb19be9da8fe7c7285e942bee8b533d1dec06ca01ae91291de6f37f10"
+      "bytes": 11054,
+      "sha256": "3044d0fceef4bed8220b774365e5974667d3cb6b1a2383f91504d4652483e79b"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorUI/Private/HccStylePanel.inl",
@@ -6503,8 +6503,8 @@
     {
       "path": "README.md",
       "source": "project",
-      "bytes": 18642,
-      "sha256": "554ab398c3ede5ba42baba2eee1acf437bd1bdf8422a45072e964b3be980d65f"
+      "bytes": 19679,
+      "sha256": "0725693012c120866c78f8a441302ac38e92191e112f3842f933846bac626c02"
     },
     {
       "path": "Source/CharacterLab.Target.cs",
@@ -6521,14 +6521,14 @@
     {
       "path": "Source/CharacterLab/LabGameMode.cpp",
       "source": "project",
-      "bytes": 7740,
-      "sha256": "4ff0b24147d5df0b2683e80298022aaebec92345070f60a23248a473ea5374e6"
+      "bytes": 7871,
+      "sha256": "e2ef5c6bf525ee34c258519975c2074aa4c95346f4eec127c2586a56d1e33977"
     },
     {
       "path": "Source/CharacterLab/LabGameMode.h",
       "source": "project",
-      "bytes": 1293,
-      "sha256": "6e8d3973ad92f0a46a39282be78b97441296e484c072255387bbcd760836747a"
+      "bytes": 1300,
+      "sha256": "04aeac6ebe9dff0071275db9b72bedaf6ffa5ef311f0f0ddc8f555d4fc97cb51"
     },
     {
       "path": "Source/CharacterLabEditor.Target.cs",
@@ -9442,8 +9442,8 @@
     {
       "path": "Tools/Unreal/ImportLab.py",
       "source": "project",
-      "bytes": 20705,
-      "sha256": "371d0862587efd25dbb9f2ffc844b948ad8666848502e2b0a6be1a0020a0164d"
+      "bytes": 21025,
+      "sha256": "76e20469490822f2a6b0950df2ad1c864950b4d1312836bfc9ea1149e8b4b938"
     },
     {
       "path": "Tools/catalog.py",

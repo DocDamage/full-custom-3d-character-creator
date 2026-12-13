@@ -1,0 +1,15 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "CharacterLab": {
+      "Classes": [
+        "LabController",
+        "LabGameMode"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

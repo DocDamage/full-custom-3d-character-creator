@@ -10,3 +10,7 @@
 Offline/*.js binary linguist-generated=true
 CharacterLab.html linguist-generated=true
 *.hcc -text
+Binaries/** binary
+Plugins/HumanCharacterCreator/Binaries/** binary
+*.uasset binary
+*.umap binary

@@ -274,10 +274,9 @@ def options(master):
     put(data,
         import_morph_targets=True,update_skeleton_reference_pose=False,
         use_t0_as_ref_pose=False,convert_scene=True,convert_scene_unit=True)
-    # Edge-of-region targets can be very small. Request sub-millimeter
-    # precision where the importer exposes it, then verify actual targets.
-    if hasattr(data,'morph_threshold_position'):
-        put(data,morph_threshold_position=.0001)
+    # UE 5.9 exposes this through set_editor_property, but not hasattr.
+    # The default 0.015 cm discards small deltas at the edge of a garment.
+    put(data,morph_threshold_position=.0001)
     return cfg
 
 def wearable_inventory(root,family):
@@ -333,16 +332,22 @@ def profile(family):
         slots=mesh.get_editor_property('materials')
         names=[str(v.get_editor_property('material_slot_name')) for v in slots]
         checked(sorted(names)==sorted(record['materials']),f'{stem} section mismatch {names}')
-        for value,slot in zip(slots,names):
+        assigned=[]
+        for index,slot in enumerate(names):
+            value=slots[index]
             expected=material(directory+'/Materials',slot,family.lower(),pieces.get(part))
             material(directory+'/Materials',slot,family.lower(),pieces.get(part),True)
+            assigned.append(expected)
             if new:
-                put(value,material_interface=expected)
+                # Unreal's Python array returns a copy of each struct.
+                slots[index]=put(value,material_interface=expected)
             else:
                 checked(value.get_editor_property('material_interface')==expected,
                         f'Existing {stem}.{slot} has a different material. Preserved.')
         if new:
             put(mesh,materials=slots)
+            actual=[v.get_editor_property('material_interface') for v in mesh.get_editor_property('materials')]
+            checked(actual==assigned, f'{stem} failed to bind its imported materials')
             checked(LIB.save_loaded_asset(mesh,False),'Failed to save mesh')
             if part=='Body':
                 checked(LIB.save_loaded_asset(master.get_editor_property('skeleton'),False),'Skeleton save failed')

@@ -5,7 +5,7 @@
 
 #if WITH_DEV_AUTOMATION_TESTS
 IMPLEMENT_SIMPLE_AUTOMATION_TEST(FHccPersistenceTest,"CharacterLab.Presets.RoundTrip",
-    EAutomationTestFlags::ApplicationContextMask | EAutomationTestFlags::EngineFilter)
+    EAutomationTestFlags_ApplicationContextMask | EAutomationTestFlags::EngineFilter)
 bool FHccPersistenceTest::RunTest(const FString& Parameters)
 {
     for (const auto& Profile : hcc::starter().profiles)
@@ -105,8 +105,10 @@ bool FHccPersistenceTest::RunTest(const FString& Parameters)
         TestTrue(TEXT("Rear controls keep the inactive side at zero"),
             Pose.weights.at("GluteLevelSmall")>0.f && Pose.weights.at("GluteLevel")==0.f &&
             Pose.weights.at("GluteCrease")>0.f && Pose.weights.at("GluteCreaseSmall")==0.f);
-        TestTrue(TEXT("Small parent controls"),FMath::IsNearlyEqual(Pose.weights.at("EyeScale"),.30f) &&
-            FMath::IsNearlyEqual(Pose.weights.at("FingerLengthSmall"),.28f));
+        TestTrue(TEXT("Eye scale on a small head"),FMath::IsNearlyEqual(Pose.weights.at("EyeScale"),.30f));
+        // Float32 subtraction (1.f - .72f) rounds one representable step below .28f.
+        TestTrue(TEXT("Finger length on a small hand"),
+            FMath::IsNearlyEqual(Pose.weights.at("FingerLengthSmall"),.28f,3.e-8f));
         TestTrue(TEXT("Uniform scale"),Pose.scale==2.f && !Pose.weights.contains("Stature"));
         hcc::Appearance Old;
         TestTrue(TEXT("Old defaults"),hcc::defaults(hcc::starterV1(),Profile,"Pilot",Old).empty());

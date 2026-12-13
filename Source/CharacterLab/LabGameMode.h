@@ -27,7 +27,7 @@ private:
     FString Motion = TEXT("Rest");
     TSharedPtr<FStreamableHandle> MotionLoad;
     uint64 MotionSerial = 0;
-    UPROPERTY() TObjectPtr<ACameraActor> Camera;
+    UPROPERTY() TObjectPtr<ACameraActor> PreviewCamera;
     UPROPERTY() TObjectPtr<UHccAvatarComponent> Avatar;
     UPROPERTY() TObjectPtr<APointLight> KeyLight;
     TSharedPtr<SWidget> Panel;

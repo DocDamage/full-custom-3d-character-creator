@@ -1,0 +1,30 @@
+{
+  "BuildId": "61469031",
+  "Modules": {
+    "CharacterCreatorEditor": {
+      "Classes": [
+        "HccEditorAudit"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    },
+    "CharacterCreatorRuntime": {
+      "Classes": [
+        "HccAvatarComponent"
+      ],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    },
+    "CharacterCreatorUI": {
+      "Classes": [],
+      "Structs": [],
+      "Enums": [],
+      "Delegates": [],
+      "ScriptNames": {}
+    }
+  }
+}

@@ -1,8 +1,16 @@
 # Character Lab · Motion, shaders and export
 
-**Running from GitHub** — Download and extract the entire branch. Keep the `Offline` folder beside `CharacterLab.html` and double-click the HTML file. The four local scripts contain the model data. No server, installation or Git LFS is needed.
+## Open the prebuilt Unreal project on Windows
 
-For the original single-file edition, run `node Tools/Preview/standalone.mjs` from the project folder. It verifies the SHA-256 checksum and writes `Saved/CharacterLab.html`. You can use that copy on its own.
+[Download the complete Character Lab ZIP](https://github.com/DocDamage/full-custom-3d-character-creator/releases/download/characterlab-ue5.9.0-win64-61469031/CharacterLab-UE5.9.0-Win64-61469031.zip) for **Unreal Engine 5.9.0, Win64, build 61469031**. Extract the whole archive, open `CharacterLab.uproject`, and press **Play**. The default level is empty until the game mode starts. Wait for **Ready** in the lower left.
+
+The ZIP and this branch include the project and plugin DLLs, debug symbols, 271 imported assets and the saved level. A matching engine installation can use them directly. Shader compilation and local cache creation may still take time on first launch. A different engine build or platform may require recompiling the project. See [START-HERE.txt](START-HERE.txt) for details.
+
+This snapshot matches the tested native project. The separate [studio branch](https://github.com/DocDamage/full-custom-3d-character-creator/tree/characterlab/full-studio) contains newer browser tools.
+
+## Offline web editor
+
+The release ZIP contains a self-contained HTML file. In a Git checkout, keep the four scripts in `Offline` beside `CharacterLab.html`. To recreate the original single file with checksum verification, run `node Tools/Preview/standalone.mjs` from the project folder.
 
 Open **CharacterLab.html** in desktop Chrome or Edge. The editor runs offline. To start with a finished character, use **Open preset** and choose **Examples/Shaders/Scarlet.hcc** or **Examples/Shaders/Aeriel.hcc**. Select **Full body** and **Walk**.
 
@@ -18,7 +26,7 @@ Open **CharacterLab.html** in desktop Chrome or Edge. The editor runs offline. T
 
 **Gear** contains 126 wrist-mounted visual props and 36 other accessories. The handheld props follow the wrist through the body clips. Individual finger poses, two-hand posing, gameplay behavior and collisions are outside this visual equipment system. Inspect attachment placement at extreme proportions.
 
-**Validation limits** — The offline editor, portable C++ code, Blender import and Godot GLB import were exercised. Unreal Engine 5.9 and Unity editor runs, the Mixamo service, Windows packaging, Mutable and Chaos cloth remain unverified or incomplete. The native editor has a different shader control surface. The browser exporter uses standard materials. To keep the exact rendered style, save the editable HCC and a PNG separately.
+**Validation limits** — The offline editor, portable C++ code, Blender import and Godot GLB import were exercised. The Mixamo service, Windows packaging, Mutable and Chaos cloth remain unverified or incomplete. The native editor has a different shader control surface. The browser exporter uses standard materials. To keep the exact rendered style, save the editable HCC and a PNG separately.
 
 ## Outfits and equipment
 
@@ -30,7 +38,7 @@ This update adds 15 armor sets for both profiles, three gowns, six men's formal 
 
 The previous collections include 60 hairstyles, 60 capes, 60 wing sets, 280 head presets, two editable adult masters, 12 fit-reference presets, an offline 3D editor, and native project and plugin source targeting Unreal Engine 5.9.
 
-**Build status** — The offline editor and portable C++ core have been exercised here. The Unreal modules, editor importer and Windows packaging path have not been run. This archive contains no Windows executable, cooked Unreal content or compiled Mutable graph. The full release gates in [the original specification](Docs/Specification.md) remain open.
+**Build status** — The offline editor and portable C++ core have been exercised here. A local Windows build of the Unreal Engine 5.9 editor modules passed both CharacterLab automation tests. The importer verified 57 skeletal meshes and four animation clips. Windows packaging remains untested. This archive contains no Windows executable, cooked Unreal content or compiled Mutable graph. The full release gates in [the original specification](Docs/Specification.md) remain open.
 
 ## Hairstyles, capes and wings
 
@@ -165,7 +173,7 @@ The project uses the engine Entry map and creates its preview actors in C++. The
 - In the original clothing tests, all 672 isolated size and clothing tests passed in the rest pose. With native weights applied, 404 of 18,480 tests of two simultaneous endpoints and 15 of 24 all-control stress tests had contact. 438 of 756 sampled motion cases had some body and garment contact outside the hidden skin section. Length controls deform mesh positions while joint pivots stay fixed. Inspect extreme edits in Rest before testing Idle or Walk. Facial features can stretch or intersect when several reach their endpoints together.
 - The earlier Armor panel has four sets. Outfits has the 24 new designs. Dawnwarden offers three finishes. The offline editor has LOD0–3. FBX files supply full detail. Each profile has the original swept crop plus 60 style meshes, three outfits, a base layer, 76 morph sliders, one tint control and five expression shapes. Skin tone uses the source color texture and a tint parameter. The library and shader work are incomplete.
 - Detailed control rigs, retargeters, corrective poses, secondary motion, Chaos cloth, more armor sets, the full animation library, generated-asset baking and measured game performance remain outstanding. The browser uses a four-influence glTF export for inspection. Blender and FBX retain up to eight influences on the body.
-- Windows compilation and the active FBX import pipeline must be verified against the actual 5.9 installation. The scripts stop if imports, rig identity, material names or morph contracts fail. Native UI behavior and packaging remain unverified.
+- After the [Windows editor build and import](Docs/Windows.md), open `CharacterLab.uproject` in Unreal Engine 5.9 and press **Play** to start the creator. The initial level is empty until play begins. The default preview was checked offscreen. Individual controls and packaged builds still need interactive testing.
 
 ## Guides
 
