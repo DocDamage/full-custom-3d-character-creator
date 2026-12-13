@@ -1,0 +1,11 @@
+# Checksums and HCC records require exact bytes on Windows, macOS and Linux.
+* -text
+*.blend binary
+*.fbx binary
+*.glb binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.mp4 binary
+Offline/*.js binary linguist-generated=true
+CharacterLab.html linguist-generated=true
