@@ -353,7 +353,8 @@ export function frame(id){
   orbit.target.copy(lastFrame.target);
   camera.position.copy(orbit.target).add(iso ? new T.Vector3(1200,1200,1200) :
     new T.Vector3(face||closeup ? 0 : .12,closeup ? 0 : face ? .01 : .035,rear ? -1 : 1).normalize().multiplyScalar(lastFrame.distance));
-  if(view==='Hand')camera.position.copy(orbit.target).addScaledVector(new T.Vector3(.74,.2,1).normalize(),lastFrame.distance)
+  // Look across the hand from the outside. The front view can obscure the fingers.
+  if(view==='Hand')camera.position.copy(orbit.target).addScaledVector(new T.Vector3(-1,.1,-.12).normalize(),lastFrame.distance)
   orbit.update()
 }
 export function play(id){
@@ -520,7 +521,11 @@ function comparisonImages(){
     drawScene(renderer,scene,camera,platform,group,key,true)
     ctx.drawImage(source,i*201+(199-w)/2,(178-h)/2,w,h)
   }
-  try{capture(0);previewHold('original');capture(1)}
+  try{
+    // The current framebuffer already contains the styled look.
+    ctx.drawImage(src,(199-w)/2,(178-h)/2,w,h)
+    previewHold('original');capture(1)
+  }
   finally{previewHold('');dirty=true}
   return out
 }

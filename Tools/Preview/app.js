@@ -183,10 +183,11 @@ function schedule(){
 }
 function commit(fn){
   remember()
-  const old=s
+  const old=s,priorProp=s.extra.Prop
   fn()
   if(s===old)reconcile(undo.at(-1).s,s)
   draw();render()
+  if(category==='Gear'&&s.extra.Prop&&priorProp!==s.extra.Prop)goToView('Hand')
 }
 function restore(a,b){
   if(!a.length)return;

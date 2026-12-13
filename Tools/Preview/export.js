@@ -128,9 +128,15 @@ export function installExport({getScene,getState,status}){
     preview.hidden=!rigged||getState().render.style==='Realistic'
     preview.replaceChildren()
     if(!preview.hidden){
-      const label=document.createElement('div')
-      label.textContent='Studio look                         Standard materials'
-      preview.append(comparisonImages(),label)
+      const compare=document.createElement('button')
+      compare.textContent='Compare studio and standard materials'
+      compare.onclick=()=>{
+        const label=document.createElement('div')
+        label.textContent='Studio look                         Standard materials'
+        try{preview.replaceChildren(comparisonImages(),label)}
+        catch{note.textContent='Comparison unavailable. You can still download your model.'}
+      }
+      preview.append(compare)
     }
   }
   function refresh(){

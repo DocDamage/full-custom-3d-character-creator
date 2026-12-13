@@ -56,8 +56,8 @@
     },
     {
       "path": "CharacterLab.html",
-      "bytes": 21704421,
-      "sha256": "a9335921f238c537cf948cc73aa700b89443ef450c96106bcbed09ced6920657",
+      "bytes": 21704749,
+      "sha256": "94029ff59546012dd1a09f10b1971d843f88a32923537bfafb19489a712cef0f",
       "source": "preview",
       "inputs": [
         "SourceArt/Male/SK_Male_Collection.blend",
@@ -9148,8 +9148,8 @@
     {
       "path": "Tools/Preview/app.js",
       "source": "project",
-      "bytes": 26779,
-      "sha256": "64cdcf268549b89fd7dfc3f0358992783eb63d94434a1eb958b4e4b779cec0fa"
+      "bytes": 26882,
+      "sha256": "3f89af1d98f63100f95f50aab360ac1fa348d55a02d8902c83a6b1de4be5ddaa"
     },
     {
       "path": "Tools/Preview/armor.js",
@@ -9232,8 +9232,8 @@
     {
       "path": "Tools/Preview/export.js",
       "source": "project",
-      "bytes": 10040,
-      "sha256": "fb838a1e94e117daf6c4174c86b11604f03563c6f2974313c76005c9c2cc1675"
+      "bytes": 10338,
+      "sha256": "185bab0607f048b7e06011f2e93081d17f12c65f1d14d62855950abace905580"
     },
     {
       "path": "Tools/Preview/export_heads.mjs",
@@ -9418,8 +9418,8 @@
     {
       "path": "Tools/Preview/scene.js",
       "source": "project",
-      "bytes": 26753,
-      "sha256": "d5fd8e4c3d4e944a32b7973a281b82fedbaa0787b5b8d7fe2ebbed0de0813ceb"
+      "bytes": 26948,
+      "sha256": "f9ffe186016b8fed1e44d8b02fe68b89df18a0cd2c0cdfb7a2c0bafd0283953d"
     },
     {
       "path": "Tools/Preview/shaderPanel.js",
