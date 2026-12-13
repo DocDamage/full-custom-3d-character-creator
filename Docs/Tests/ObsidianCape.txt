@@ -1,0 +1,3 @@
+Female Obsidian Idle hem excursion cm -0.12 2.82 peak cm 3.32 cape triangles 11392 2506 1196 570
+Female Obsidian Walk hem excursion cm 7.18 19.46 peak cm 21.81 cape triangles 11392 2506 1196 570
+PASS 360 Obsidian frames in Idle and Walk. Anchored yoke, moving lining and seams, mixed gear, LOD0–3, root jumps, rest, disable, removal and Dawnwarden swaps.

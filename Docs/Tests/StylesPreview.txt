@@ -1,0 +1,20 @@
+Loaded in 19.5s
+ 10 frames  Hair  Female  36.0s
+ 20 frames  Hair  Female  45.2s
+ 30 frames  Hair  Female  50.9s
+ 40 frames  Hair  Male  61.2s
+ 50 frames  Hair  Male  68.1s
+ 60 frames  Hair  Male  75.4s
+ 70 frames  Cape  Female  84.8s
+ 80 frames  Cape  Female  88.9s
+ 90 frames  Cape  Female  93.0s
+100 frames  Cape  Male  97.5s
+110 frames  Cape  Male  103.9s
+120 frames  Cape  Male  113.9s
+130 frames  Wings  Female  124.4s
+140 frames  Wings  Female  128.9s
+150 frames  Wings  Female  136.1s
+160 frames  Wings  Male  141.7s
+170 frames  Wings  Male  146.1s
+180 frames  Wings  Male  157.5s
+PASS  180 distinct WebGL frames, both body profiles, all three slots, no network requests.

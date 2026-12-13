@@ -1,0 +1,13 @@
+Native size chart and activewear checks
+Linux, GCC 14.2.0, C++20, -O2 -Wall -Wextra -Werror -pedantic -fno-exceptions -fno-rtti
+Run from CharacterLab with the CharacterCreatorRuntime/Public include path.
+
+PASS native size tables match both JSON charts
+PASS Female 400 distinct pairs in both edit orders, exact presets, custom edits, history, profile switch and wardrobe masks
+PASS Male 400 distinct pairs in both edit orders, exact presets, custom edits, history, profile switch and wardrobe masks
+PASS 800 native size combinations
+PASS PowerShell 7.4.19 parsed Tools/Build.ps1 and ran Test-SourceArt on 28 unique mesh files
+PASS Female activewear metadata, 4 fabric slots and 82 declared fit targets including all chest and rear pairs
+PASS Male activewear metadata, 4 fabric slots and 83 declared fit targets including all chest and rear pairs
+
+These checks do not run Unreal Engine, compile Slate, import FBX into the editor, or package Windows binaries.

@@ -1,0 +1,81 @@
+ARM-01-Female.glb 21490 1801620
+ARM-01-Male.glb 21586 1808488
+ARM-02-Female.glb 19806 1672240
+ARM-02-Male.glb 19902 1679108
+ARM-03-Female.glb 22736 1900784
+ARM-03-Male.glb 22832 1907652
+ARM-04-Female.glb 24148 2124312
+ARM-04-Male.glb 24244 2131180
+ARM-05-Female.glb 18686 1563836
+ARM-05-Male.glb 18782 1570676
+ARM-06-Female.glb 24270 2034640
+ARM-06-Male.glb 24366 2041500
+ARM-07-Female.glb 22618 1890916
+ARM-07-Male.glb 22714 1897776
+ARM-08-Female.glb 24144 2008368
+ARM-08-Male.glb 24240 2015236
+ARM-09-Female.glb 21106 1809012
+ARM-09-Male.glb 21202 1815880
+ARM-10-Female.glb 18594 1579424
+ARM-10-Male.glb 18690 1586296
+ARM-11-Female.glb 20108 1689520
+ARM-11-Male.glb 20216 1697224
+ARM-12-Female.glb 23572 1995524
+ARM-12-Male.glb 23668 2002388
+ARM-13-Female.glb 20296 1746148
+ARM-13-Male.glb 20392 1753016
+ARM-14-Female.glb 18272 1556728
+ARM-14-Male.glb 18368 1563596
+ARM-15-Female.glb 19880 1714880
+ARM-15-Male.glb 19976 1721748
+DRES-01-Female.glb 13936 1268824
+DRES-02-Female.glb 13944 1270088
+DRES-03-Female.glb 13944 1270076
+MENS-01-Male.glb 11616 1030372
+MENS-02-Male.glb 11128 989444
+MENS-03-Male.glb 12042 1064884
+MENS-04-Male.glb 18188 1601524
+MENS-05-Male.glb 11206 988160
+MENS-06-Male.glb 11558 1022868
+PASS exported & reloaded 261 GLBs including 39 skeletal outfits
+PASS Female 140 distinct heads from 5 sheets, tint, history, manual edits, gear and saves
+PASS Female Regional controls and camera landmarks
+PASS Female signed controls, 130 active shape weights, combinations, stature, history and catalog 1/2/3 migration
+PASS Female 512 armor combinations x 3 finishes, hair, layering, history and strict presets
+PASS Female 448 collection subsets, profile restrictions, mixed gear, tints and undo
+PASS Female catalog controls, equipment and 6 fit recipes
+PASS Male 140 distinct heads from 5 sheets, tint, history, manual edits, gear and saves
+PASS Male Regional controls and camera landmarks
+PASS Male signed controls, 130 active shape weights, combinations, stature, history and catalog 1/2/3 migration
+PASS Male 512 armor combinations x 3 finishes, hair, layering, history and strict presets
+PASS Male 256 collection subsets, profile restrictions, mixed gear, tints and undo
+PASS Male catalog controls, equipment and 6 fit recipes
+PASS portable reader decoded all 180 GLB files, 5675550 triangles, tested normals, pivots, truncation and invalid header rejection
+PASS style selection, hood, helmet, hair, setting dependencies and undo on both profiles
+PASS 120 browser saves parsed and re-encoded byte-for-byte by C++
+PASS 222 mounted accessories and 596794 triangles
+PASS byte equality on 503 JS to C++ vault saves, slot validation, conflict handling and undo
+Female field has 7688 samples and 110 channels
+Male field has 8241 samples and 110 channels
+PASS decoded 39 GLBs, 351 layers, 758466 triangles, 471603 weighted vertices. Validated headwear fit, nearest samples, normals, indices and corruption rejection.
+PASS 4.3.2 {'Suit': 39, 'Horns': 30, 'Tail': 30, 'Prop': 126, 'Quiver': 9, 'Sheath': 9, 'GearBelt': 6, 'Harness': 3, 'Pouch': 9}
+PASS reopened Celestial.blend Female 9 layers, 2 accessories
+PASS reopened Artificer.blend Male 9 layers, 2 accessories
+Rendered ARM-01
+Rendered ARM-02
+Rendered ARM-07
+Rendered ARM-05
+Rendered DRES-02
+Rendered DRES-03
+Rendered MENS-01
+Rendered MENS-04
+Rendered HN-02
+Rendered HN-23
+Rendered TL-03
+Rendered ST1-04
+PASS offline UI filters, 12 live renders, source viewer, per-piece mix, all attachment slots, profile changes, save/reopen, history, motion, detail switching and existing armor conflicts.
+PASS catalog 1–3 migration, catalog 4 saves, all presets and examples, 280 head round trips, profile restrictions and independent helm and face edits.
+PASS 39 suits, 444 accessory cases and 20 mixed looks. Wrong slots, invalid IDs and profile mismatches tested.
+PASS catalog, native controls and head presets match source data
+Verified 18 sets, 180 unique styles, 12 colors and wing settings
+Unreal editor build and native runtime were not executed.

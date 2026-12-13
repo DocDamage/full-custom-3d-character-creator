@@ -1,0 +1,11 @@
+PASS 4.3.2 {'Hair': (60, 2751406), 'Cape': (60, 1600944), 'Wings': (60, 1323200)}
+Mounted FHB-03 on head at [0, -4.1, 148.56]
+Mounted CP-03 on spine01 at [0, -4, 132]
+Mounted FTH-08 on spine01 at [0, 15, 125]
+Info: Packed 6 file(s)
+PASS reopened Regalia.blend and verified attachment bones and positions
+Mounted MHS-04 on head at [0, -4.75, 162.12]
+Mounted CP-60 on spine01 at [0, -3.65, 143.7]
+Mounted DRC-03 on spine01 at [0, 17, 136]
+Info: Packed 6 file(s)
+PASS reopened Drake.blend and verified attachment bones and positions

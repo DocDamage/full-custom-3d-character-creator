@@ -1,0 +1,272 @@
+[
+  {
+    "code": "ARM-01",
+    "name": "Knightly Paladin Plate",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_1",
+    "pieces": [
+      "Visored helm",
+      "Gilt pauldrons",
+      "Sun cuirass",
+      "Gilt vambraces",
+      "Plate gloves",
+      "Belt and tassets",
+      "Steel cuisses",
+      "Gilt greaves",
+      "Steel sabatons"
+    ]
+  },
+  {
+    "code": "ARM-02",
+    "name": "Elven Ranger Scout",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_2",
+    "pieces": [
+      "Leaf helm",
+      "Leaf pauldrons",
+      "Forest cuirass",
+      "Vine bracers",
+      "Scout gloves",
+      "Ranger sash",
+      "Leaf cuisses",
+      "Silver greaves",
+      "Ranger boots"
+    ]
+  },
+  {
+    "code": "ARM-03",
+    "name": "Dreadknight Obsidian Plate",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_3",
+    "pieces": [
+      "Horned visor",
+      "Thorn pauldrons",
+      "Obsidian cuirass",
+      "Blade vambraces",
+      "Dark gauntlets",
+      "Laced tassets",
+      "Black cuisses",
+      "Spiked greaves",
+      "Obsidian sabatons"
+    ]
+  },
+  {
+    "code": "ARM-04",
+    "name": "Northern Raider Fur & Scale",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_4",
+    "pieces": [
+      "Nasal helm",
+      "Fur shoulders",
+      "Scale harness",
+      "Hide bracers",
+      "Hide gloves",
+      "Raider belt",
+      "Fur cuisses",
+      "Iron greaves",
+      "Hide boots"
+    ]
+  },
+  {
+    "code": "ARM-05",
+    "name": "Vanguard Tactical Exo-Armor",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_5",
+    "pieces": [
+      "Optical visor",
+      "Shoulder shields",
+      "Chest rig",
+      "Arm guards",
+      "Tactical gloves",
+      "Utility belt",
+      "Thigh guards",
+      "Knee guards",
+      "Field boots"
+    ]
+  },
+  {
+    "code": "ARM-06",
+    "name": "Clockwork Artificer Brass Plate",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_6",
+    "pieces": [
+      "Goggle helm",
+      "Gear pauldrons",
+      "Clockwork cuirass",
+      "Dial bracers",
+      "Brass gloves",
+      "Tool belt",
+      "Brass cuisses",
+      "Brass greaves",
+      "Brass boots"
+    ]
+  },
+  {
+    "code": "ARM-07",
+    "name": "Necromantic Flesh & Bone Horror",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_7",
+    "pieces": [
+      "Horned skull",
+      "Ossified guards",
+      "Rib cage",
+      "Sinew guards",
+      "Bone claws",
+      "Sacral belt",
+      "Femur guards",
+      "Skull greaves",
+      "Skeletal feet"
+    ]
+  },
+  {
+    "code": "ARM-08",
+    "name": "Eldritch Void / Abyssal Horror",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_8",
+    "pieces": [
+      "Eldritch helm",
+      "Spiked shells",
+      "Abyssal carapace",
+      "Chitin bracers",
+      "Clawed hands",
+      "Tendril belt",
+      "Chitin plates",
+      "Chitin greaves",
+      "Clawed feet"
+    ]
+  },
+  {
+    "code": "ARM-09",
+    "name": "Dark Valkyrie Light Armor",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_9",
+    "pieces": [
+      "Winged helm",
+      "Feather guards",
+      "Filigree cuirass",
+      "Gilt vambraces",
+      "Dark gloves",
+      "Ornate belt",
+      "Light cuisses",
+      "Fluted greaves",
+      "Winged boots"
+    ]
+  },
+  {
+    "code": "ARM-10",
+    "name": "Gladiatrix Blade-Dancer Armor",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_10",
+    "pieces": [
+      "Crested helm",
+      "Scroll pauldrons",
+      "Laced cuirass",
+      "Bronze bracers",
+      "Bronze gloves",
+      "Girdle and tassets",
+      "Bronze cuisses",
+      "Engraved greaves",
+      "Strapped sandals"
+    ]
+  },
+  {
+    "code": "ARM-11",
+    "name": "Templar Inquisitor Battle-Sister Plate",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_11",
+    "pieces": [
+      "Visored helm",
+      "Steel pauldrons",
+      "Cross tabard",
+      "Steel vambraces",
+      "Plate gauntlets",
+      "Armored belt",
+      "Steel cuisses",
+      "Fluted greaves",
+      "Steel sabatons"
+    ]
+  },
+  {
+    "code": "ARM-12",
+    "name": "Sentinel Warden Dragon-Knightess Plate",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_12",
+    "pieces": [
+      "Dragon helm",
+      "Scaled pauldrons",
+      "Scale cuirass",
+      "Gilt vambraces",
+      "Plate gauntlets",
+      "Scale tassets",
+      "Heavy cuisses",
+      "Layered greaves",
+      "Steel sabatons"
+    ]
+  },
+  {
+    "code": "ARM-13",
+    "name": "Amazonian Valkyrie Plate",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_13",
+    "pieces": [
+      "Winged helm",
+      "Gilded feathers",
+      "Golden cuirass",
+      "Gilt bracers",
+      "Leather gloves",
+      "Ornate belt",
+      "High cuisses",
+      "Gilt greaves",
+      "Gilt sabatons"
+    ]
+  },
+  {
+    "code": "ARM-14",
+    "name": "Crimson Succubus Corset Armor",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_14",
+    "pieces": [
+      "Horned circlet",
+      "Crimson spikes",
+      "Ruby corset",
+      "Silver bracers",
+      "Dark gloves",
+      "Split tassets",
+      "Strapped cuisses",
+      "Onyx greaves",
+      "Onyx boots"
+    ]
+  },
+  {
+    "code": "ARM-15",
+    "name": "Elven Blade-Dancer Silk & Silver",
+    "slot": "Suit",
+    "group": "Armor",
+    "sheet": "armor_15",
+    "pieces": [
+      "Elven tiara",
+      "Leaf pauldrons",
+      "Filigree bustier",
+      "Leaf bracers",
+      "Silk gloves",
+      "Silk tassets",
+      "Thigh guards",
+      "Silver greaves",
+      "Silver boots"
+    ]
+  }
+]

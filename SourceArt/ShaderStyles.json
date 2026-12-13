@@ -1,0 +1,213 @@
+{
+  "revision": 1,
+  "families": [
+    "Skin",
+    "Eyes",
+    "Hair",
+    "Metal",
+    "Cloth",
+    "Leather",
+    "Capes",
+    "Wings"
+  ],
+  "controls": {
+    "Strength": {
+      "label": "Style strength",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "Outline": {
+      "label": "Outline width",
+      "min": 0,
+      "max": 16,
+      "step": 1
+    },
+    "Shadow": {
+      "label": "Shadow strength",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "Saturation": {
+      "label": "Saturation",
+      "min": 0,
+      "max": 150,
+      "step": 5
+    },
+    "Brush": {
+      "label": "Brush strength",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "Pattern": {
+      "label": "Ink pattern",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "Coverage": {
+      "label": "Black coverage",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "Edge": {
+      "label": "Edge light",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    "Tint": {
+      "label": "Surface tint",
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  },
+  "styles": [
+    {
+      "id": "Realistic",
+      "label": "Realistic",
+      "curve": "PBR",
+      "pattern": "none",
+      "defaults": {}
+    },
+    {
+      "id": "Anime",
+      "label": "Anime",
+      "curve": "cel",
+      "pattern": "none",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 4,
+        "Shadow": 60,
+        "Saturation": 115
+      }
+    },
+    {
+      "id": "SuperheroComic",
+      "label": "Superhero Comic",
+      "curve": "comic",
+      "pattern": "dot",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 10,
+        "Shadow": 80,
+        "Saturation": 130,
+        "Pattern": 55
+      }
+    },
+    {
+      "id": "HandPainted",
+      "label": "Hand-Painted",
+      "curve": "gouache",
+      "pattern": "bristle",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 1,
+        "Shadow": 55,
+        "Saturation": 100,
+        "Brush": 65
+      }
+    },
+    {
+      "id": "NoirInk",
+      "label": "Noir Ink",
+      "curve": "binary",
+      "pattern": "none",
+      "defaults": {
+        "Outline": 5,
+        "Coverage": 50,
+        "Edge": 25
+      }
+    },
+    {
+      "id": "Manga",
+      "label": "Manga",
+      "curve": "tone",
+      "pattern": "dot",
+      "defaults": {
+        "Outline": 7,
+        "Shadow": 60,
+        "Pattern": 80
+      }
+    },
+    {
+      "id": "Cartoon",
+      "label": "Cartoon",
+      "curve": "round",
+      "pattern": "none",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 8,
+        "Shadow": 40,
+        "Saturation": 130
+      }
+    },
+    {
+      "id": "DarkFantasy",
+      "label": "Dark Fantasy",
+      "curve": "patina",
+      "pattern": "wear",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 2,
+        "Shadow": 80,
+        "Saturation": 65
+      }
+    },
+    {
+      "id": "Watercolor",
+      "label": "Watercolor",
+      "curve": "wash",
+      "pattern": "paper",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 2,
+        "Shadow": 35,
+        "Saturation": 100,
+        "Brush": 80
+      }
+    },
+    {
+      "id": "Clay",
+      "label": "Clay",
+      "curve": "sculpt",
+      "pattern": "none",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 0,
+        "Shadow": 50,
+        "Tint": 0
+      }
+    },
+    {
+      "id": "RetroPS1",
+      "label": "Retro PS1",
+      "curve": "palette",
+      "pattern": "dither",
+      "defaults": {
+        "Strength": 100,
+        "Outline": 0,
+        "Shadow": 60,
+        "Saturation": 105
+      }
+    }
+  ],
+  "fallbacks": [
+    "Disable multisampling for offscreen silhouettes",
+    "Preserve shading and selection without offscreen edges"
+  ],
+  "responses": {
+    "Skin": "soft face threshold",
+    "Eyes": "protect iris",
+    "Hair": "broad highlights",
+    "Metal": "hard glints",
+    "Cloth": "diffuse",
+    "Leather": "satin",
+    "Capes": "fabric grain",
+    "Wings": "preserve transmission"
+  }
+}

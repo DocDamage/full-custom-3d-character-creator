@@ -1,0 +1,5 @@
+Male Idle hem excursion cm -0.14 2.86 peak cm 3.67 cape triangles 11280 2481 1184 564
+Male Walk hem excursion cm 4.37 18.76 peak cm 21.82 cape triangles 11280 2481 1184 564
+Female Idle hem excursion cm -0.15 2.83 peak cm 3.63 cape triangles 11280 2482 1183 564
+Female Walk hem excursion cm 3.93 17.88 peak cm 21.67 cape triangles 11280 2482 1183 564
+PASS anchored yoke, Idle and Walk displacement, shaped buffers, LOD0–3 swaps, irregular steps, root jumps, pause, disable and removal.

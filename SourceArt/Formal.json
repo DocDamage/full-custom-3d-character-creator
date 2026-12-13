@@ -1,0 +1,173 @@
+[
+  {
+    "code": "DRES-01",
+    "name": "Celestial sorceress",
+    "profile": "Female",
+    "slot": "Suit",
+    "group": "Evening gowns",
+    "sheet": "armor_16",
+    "pieces": [
+      "Celestial diadem",
+      "Shoulder chains",
+      "Starlight bodice",
+      "Detached sleeves",
+      "Jewelled cuffs",
+      "Orbital belt",
+      "Split overskirt",
+      "Nightfall lining",
+      "Evening slippers"
+    ]
+  },
+  {
+    "code": "DRES-02",
+    "name": "Blade-dancer silk",
+    "profile": "Female",
+    "slot": "Suit",
+    "group": "Evening gowns",
+    "sheet": "armor_17",
+    "pieces": [
+      "Bronze diadem",
+      "Embroidered collar",
+      "Silk bodice",
+      "Ribbon sleeves",
+      "Wrist bracers",
+      "Tassel belt",
+      "Draped overskirt",
+      "Scarlet lining",
+      "Gold sandals"
+    ]
+  },
+  {
+    "code": "DRES-03",
+    "name": "Elven moonlight gala",
+    "profile": "Female",
+    "slot": "Suit",
+    "group": "Evening gowns",
+    "sheet": "armor_18",
+    "pieces": [
+      "Elven tiara",
+      "Leaf collar",
+      "Pearl bodice",
+      "Leaf sleeves",
+      "Filigree cuffs",
+      "Moonstone girdle",
+      "Gala panels",
+      "Mist lining",
+      "Silver slippers"
+    ]
+  },
+  {
+    "code": "MENS-01",
+    "name": "Classic black tie",
+    "profile": "Male",
+    "slot": "Suit",
+    "group": "Formalwear",
+    "sheet": "armor_19",
+    "pieces": [
+      "Silk top hat",
+      "Notched lapels",
+      "Dinner jacket",
+      "French cuffs",
+      "Bow tie and studs",
+      "Satin cummerbund",
+      "Tuxedo trousers",
+      "Pleated dress shirt",
+      "Patent Oxfords"
+    ]
+  },
+  {
+    "code": "MENS-02",
+    "name": "Tailored three-piece",
+    "profile": "Male",
+    "slot": "Suit",
+    "group": "Formalwear",
+    "sheet": "armor_20",
+    "pieces": [
+      "Wool fedora",
+      "Peak lapels",
+      "Suit blazer",
+      "Cuff links",
+      "Silk necktie",
+      "Leather belt",
+      "Suit trousers",
+      "Shirt and vest",
+      "Leather brogues"
+    ]
+  },
+  {
+    "code": "MENS-03",
+    "name": "Victorian gentleman",
+    "profile": "Male",
+    "slot": "Suit",
+    "group": "Formalwear",
+    "sheet": "armor_21",
+    "pieces": [
+      "Tall top hat",
+      "Velvet lapels",
+      "Long frock coat",
+      "Leather cuffs",
+      "Silk cravat",
+      "Pocket watch chain",
+      "Tailored trousers",
+      "Brocade waistcoat",
+      "Spat shoes"
+    ]
+  },
+  {
+    "code": "MENS-04",
+    "name": "Royal ceremonial",
+    "profile": "Male",
+    "slot": "Suit",
+    "group": "Formalwear",
+    "sheet": "armor_22",
+    "pieces": [
+      "Gold circlet",
+      "Fringed epaulettes",
+      "Velvet doublet",
+      "Gilt cuffs",
+      "Ceremonial sash",
+      "Jewelled belt",
+      "Riding breeches",
+      "Ruffled silk shirt",
+      "Riding boots"
+    ]
+  },
+  {
+    "code": "MENS-05",
+    "name": "Modern smart casual",
+    "profile": "Male",
+    "slot": "Suit",
+    "group": "Formalwear",
+    "sheet": "armor_23",
+    "pieces": [
+      "Sunglasses",
+      "Shawl lapels",
+      "Camel overcoat",
+      "Chronograph",
+      "Cashmere scarf",
+      "Leather belt",
+      "Slim slacks",
+      "Knit turtleneck",
+      "Suede loafers"
+    ]
+  },
+  {
+    "code": "MENS-06",
+    "name": "Neo-formal tech suit",
+    "profile": "Male",
+    "slot": "Suit",
+    "group": "Formalwear",
+    "sheet": "armor_24",
+    "pieces": [
+      "Optic glasses",
+      "Luminous lapels",
+      "Neodynamic jacket",
+      "Tech wrist cuffs",
+      "Collar clasp",
+      "Magnetic belt",
+      "Technical trousers",
+      "Metallic vest",
+      "Polished boots"
+    ]
+  }
+]

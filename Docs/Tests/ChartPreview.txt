@@ -1,0 +1,3 @@
+PASS Male reference, sportswear, LOD counts, all 40 renders, undo/redo, HCC fields and byte round trip, custom state, armor, cape toggle, guard on/off and unchanged input bytes
+PASS Female reference, sportswear, LOD counts, all 40 renders, undo/redo, HCC fields and byte round trip, custom state, armor, cape toggle, guard on/off and unchanged input bytes
+PASS zero external requests or uncaught browser errors

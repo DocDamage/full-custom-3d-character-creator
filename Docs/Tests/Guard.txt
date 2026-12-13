@@ -1,0 +1,29 @@
+LOD0 before skinning. Endpoint percentages refer to applied morph weight.
+Female original wardrobe neutral and 134 individual endpoints unchanged
+Female Dawn 134 endpoints, 0 adjusted, 0 reversed triangles
+Female Samurai ThighSize 1 applied 29.18% limited by SamuraiBelt
+Female Samurai 134 endpoints, 1 adjusted, 0 reversed triangles
+Female Obsidian ForearmSize 1 applied 26.00% limited by ObsidianHands
+Female Obsidian Muscle 1 applied 44.43% limited by ObsidianShoulders
+Female Obsidian UpperArmSize 1 applied 47.04% limited by ObsidianShoulders
+Female Obsidian 134 endpoints, 3 adjusted, 0 reversed triangles
+Female Mirror ForearmSize 1 applied 26.00% limited by MirrorHands
+Female Mirror Muscle 1 applied 44.43% limited by MirrorShoulders
+Female Mirror UpperArmSize 1 applied 47.04% limited by MirrorShoulders
+Female Mirror 134 endpoints, 3 adjusted, 0 reversed triangles
+Female 400 of 400 matrix pairs unchanged
+Female stress test scale order Base OutfitA OutfitB OutfitSport Dawn Samurai Obsidian Mirror
+Female body -1 mass -1 reversals 38141 to 0 scales 0.77138 0.77138 0.75897 0.77138 0.59658 0.58802 0.59490 0.59490
+Female body -1 mass 1 reversals 13410 to 0 scales 0.82502 0.82502 0.78819 0.82502 0.62300 0.76248 0.78752 0.78752
+Female body 1 mass -1 reversals 1830 to 0 scales 1.00000 0.90342 0.75496 1.00000 0.38839 0.29029 0.44152 0.44152
+Female body 1 mass 1 reversals 3107 to 0 scales 0.90725 0.80050 0.68214 0.90725 0.27412 0.22856 0.29820 0.29820
+Male original wardrobe neutral and 134 individual endpoints unchanged
+Male Dawn 134 endpoints, 0 adjusted, 0 reversed triangles
+Male Samurai 134 endpoints, 0 adjusted, 0 reversed triangles
+Male 400 of 400 matrix pairs unchanged
+Male stress test scale order Base OutfitA OutfitB OutfitSport Dawn Samurai
+Male body -1 mass -1 reversals 24736 to 0 scales 0.76248 0.76248 0.76248 0.76248 0.65785 0.55824
+Male body -1 mass 1 reversals 9942 to 0 scales 0.78603 0.80745 0.82645 0.78603 0.70216 0.67130
+Male body 1 mass -1 reversals 616 to 0 scales 1.00000 1.00000 1.00000 1.00000 0.38837 0.38439
+Male body 1 mass 1 reversals 1010 to 0 scales 1.00000 1.00000 1.00000 1.00000 0.27839 0.30991
+PASS 56 stress cases. Reversed triangle instances before 92792 after 0. Identical scale at LOD0, 1, 2 and 3.

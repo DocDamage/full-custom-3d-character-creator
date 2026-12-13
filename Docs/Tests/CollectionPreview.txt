@@ -1,0 +1,6 @@
+Female_Samurai {'BackGear': 63588, 'Belt': 8755, 'Chest': 12849, 'Feet': 41788, 'Hands': 4542, 'Head': 5121, 'Legs': 10692, 'Shoulders': 6456}
+Female_Obsidian {'Belt': 10118, 'Cape': 59732, 'Chest': 13981, 'Feet': 30958, 'Hands': 6696, 'Legs': 15103, 'Shoulders': 4923}
+Female_Mirror {'Belt': 10692, 'Chest': 13939, 'Feet': 32858, 'Hands': 6650, 'Legs': 14888, 'Shoulders': 5181}
+Male_Samurai {'BackGear': 64787, 'Belt': 8346, 'Chest': 13094, 'Feet': 43691, 'Hands': 5394, 'Head': 5140, 'Legs': 10279, 'Shoulders': 6422}
+PASS 29 visible slot changes, four assemblies, browser saves, reloads, mixed pieces, profile restrictions, motion controls and offline operation
+PASS Male 20 / 05 Samurai walk, 8 slots, offline

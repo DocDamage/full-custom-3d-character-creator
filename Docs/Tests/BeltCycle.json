@@ -1,0 +1,16 @@
+{
+  "profile": "Female",
+  "pose": "05-05",
+  "clip": "A_Female_Walk",
+  "frames": [
+    1,
+    31
+  ],
+  "pieces": [
+    "MirrorBelt",
+    "ObsidianBelt"
+  ],
+  "masterSha256": "e68867bf15c0c7bbdd7e70192ace88e553c5ced38ab3e5bb46d8fe007f3a83df",
+  "checks": 124,
+  "contacts": []
+}

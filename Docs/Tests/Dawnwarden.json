@@ -1,0 +1,1520 @@
+{
+  "blender": "4.3.2",
+  "scope": "Blender source and FBX measurements. Combined stress cases include opposing keys. Contact samples use the neutral body and trail leather on the editable rig. Skin excludes SkinCovered. Counts include contacts under trim and exclude armor-to-armor contacts. They do not establish visible clipping or Unreal compatibility.",
+  "profiles": {
+    "Male": {
+      "masterSha256": "f6cc5204acac2cb1371a354021c75c0a74a3e6333a7a2424dcd6b5e050e8cf27",
+      "sourceSha256": "666d86a5e4d11dd4d5f83018d960cceb8d2b27845bf4ba46399379e78ae83aae",
+      "bones": 163,
+      "isolatedEndpoints": 346,
+      "parts": {
+        "DawnHead": {
+          "sha256": "cb8f0686ab2eb8c8b0374397c24b06b54853bfc6dc49edd1104b89350d70cfb6",
+          "vertices": 2359,
+          "triangles": 4420,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnCloth",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 16,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        },
+        "DawnShoulders": {
+          "sha256": "fb9ad45ac1a0bbe20bdaea6cd36151ba395bdbf870e66b596a25ce3f62ec1c03",
+          "vertices": 2902,
+          "triangles": 5264,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 12,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0001373291015625,
+          "isolatedEndpoints": 46,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnCape": {
+          "sha256": "b3f8d9067f64ae7abd58ea64ea3362bc914bb78ae6218b1fde56279553c1a428",
+          "vertices": 6305,
+          "triangles": 11280,
+          "materialSlots": [
+            "DawnEdge",
+            "DawnGold",
+            "DawnCloth",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 8.392333984375e-05,
+          "isolatedEndpoints": 70,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnChest": {
+          "sha256": "f67c9c816334dc686232257a61b2e2425078d1882c92788156f1fa96ef58ce4c",
+          "vertices": 4130,
+          "triangles": 7204,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 9.918212890625e-05,
+          "isolatedEndpoints": 72,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnBackGear": {
+          "sha256": "2b422db8d0e9d845ab27a3a76f8f2a0daf920eef9cf954c4a21632926825a5c5",
+          "vertices": 1412,
+          "triangles": 2376,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 0,
+          "importStressCasesWithReversals": 0
+        },
+        "DawnHands": {
+          "sha256": "63ada952d7846580ddc71c62a623e329bf239b7f05f7d8924d88789a038d48df",
+          "vertices": 2432,
+          "triangles": 4744,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 26,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 3.0517578125e-05,
+          "isolatedEndpoints": 30,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        },
+        "DawnBelt": {
+          "sha256": "6f6a6262d4cf04cffb4b02fdf52a8c38f87eaed5651603afda7dca8e4996db87",
+          "vertices": 2238,
+          "triangles": 3706,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnCloth",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 1.52587890625e-05,
+          "isolatedEndpoints": 45,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnLegs": {
+          "sha256": "c9148cf512710b3d325394c4c4fbaa6085e3c3817f9a4bcf75983df04ca32340",
+          "vertices": 4984,
+          "triangles": 9784,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 10,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 6.103515625e-05,
+          "isolatedEndpoints": 39,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 4,
+          "importStressCasesWithReversals": 4
+        },
+        "DawnFeet": {
+          "sha256": "9f7a321493e94e82c8134d14d08aa869f57c45578176b760ad363e233fd6dd15",
+          "vertices": 2664,
+          "triangles": 5264,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 34,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        }
+      },
+      "contactSamples": {
+        "Rest": {
+          "frames": [
+            1
+          ],
+          "pairs": {
+            "DawnHead": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnShoulders": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnCape": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnChest": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnBackGear": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnHands": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnBelt": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnLegs": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnFeet": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            }
+          }
+        },
+        "Idle": {
+          "frames": [
+            1,
+            13,
+            25,
+            37,
+            49,
+            61,
+            73,
+            85,
+            97
+          ],
+          "pairs": {
+            "DawnHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnCape": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "Walk": {
+          "frames": [
+            1,
+            4,
+            8,
+            12,
+            16,
+            19,
+            23,
+            27,
+            31
+          ],
+          "pairs": {
+            "DawnHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnCape": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Female": {
+      "masterSha256": "5cb595cca3671c1328149cadfb010c7150dc5a83af7b20b0126803d67096bf66",
+      "sourceSha256": "c2077200a0d5c05807afc50108eda7d2eafabdaab951af1abcb4eba092fe8332",
+      "bones": 163,
+      "isolatedEndpoints": 344,
+      "parts": {
+        "DawnHead": {
+          "sha256": "5d1c437a1f8bc4bc400709bfa50208858514e570cd0cec2b5d67a6583d3d4d42",
+          "vertices": 2359,
+          "triangles": 4420,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnCloth",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 16,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        },
+        "DawnShoulders": {
+          "sha256": "8dbf5deb5fc107338b303cc448b4825e22285988e61cbb809577c5a13251ad9c",
+          "vertices": 2902,
+          "triangles": 5264,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 15,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0001220703125,
+          "isolatedEndpoints": 44,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnCape": {
+          "sha256": "a1c6f361bbe5b4ded4041fa5c0ec9387c44e159a9dd290f76b66924a0ea575ed",
+          "vertices": 6305,
+          "triangles": 11280,
+          "materialSlots": [
+            "DawnEdge",
+            "DawnGold",
+            "DawnCloth",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 7.62939453125e-05,
+          "isolatedEndpoints": 70,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnChest": {
+          "sha256": "fff4ae8bdc72ff9297bb7669d9957c4167250c68aa4bb9a5f1a8f02a3c68fda2",
+          "vertices": 4130,
+          "triangles": 7204,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 9.1552734375e-05,
+          "isolatedEndpoints": 72,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnBackGear": {
+          "sha256": "6628a7269b3244bcaa9b10ac737a1f49282e74f955d432ae01773f72e29fbf62",
+          "vertices": 1412,
+          "triangles": 2376,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 0,
+          "importStressCasesWithReversals": 0
+        },
+        "DawnHands": {
+          "sha256": "a4b9c39faa7a39b2a1bc66e1e5b7fe95c108050abcf4d979a28a664cb3424917",
+          "vertices": 2432,
+          "triangles": 4744,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 26,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.8e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 1.52587890625e-05,
+          "isolatedEndpoints": 30,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        },
+        "DawnBelt": {
+          "sha256": "6b0ed1b3064e825ae7cbbc60c79ac5373c520f371e7e629a47609f7f2067d99d",
+          "vertices": 2238,
+          "triangles": 3706,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnCloth",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 4.57763671875e-05,
+          "isolatedEndpoints": 45,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "DawnLegs": {
+          "sha256": "4383051cc8ab8682324f741a00b5736893256990dbd4432c11cd2595fb943400",
+          "vertices": 4984,
+          "triangles": 9784,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 13,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 3.0517578125e-05,
+          "isolatedEndpoints": 39,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 4,
+          "importStressCasesWithReversals": 4
+        },
+        "DawnFeet": {
+          "sha256": "cd61d016b24ac4c81ec6ddb09f179ceac80bcfa1177edbdb39b1644cb45d366d",
+          "vertices": 2664,
+          "triangles": 5264,
+          "materialSlots": [
+            "DawnSteel",
+            "DawnEdge",
+            "DawnGold",
+            "DawnHide",
+            "DawnStone",
+            "DawnLining"
+          ],
+          "weightedBones": 34,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 4,
+          "importStressCasesWithReversals": 4
+        }
+      },
+      "contactSamples": {
+        "Rest": {
+          "frames": [
+            1
+          ],
+          "pairs": {
+            "DawnHead": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnShoulders": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnCape": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnChest": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnBackGear": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnHands": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnBelt": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnLegs": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "DawnFeet": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            }
+          }
+        },
+        "Idle": {
+          "frames": [
+            1,
+            13,
+            25,
+            37,
+            49,
+            61,
+            73,
+            85,
+            97
+          ],
+          "pairs": {
+            "DawnHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnCape": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "Walk": {
+          "frames": [
+            1,
+            4,
+            8,
+            12,
+            16,
+            19,
+            23,
+            27,
+            31
+          ],
+          "pairs": {
+            "DawnHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnCape": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "DawnFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

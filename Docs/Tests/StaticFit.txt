@@ -1,0 +1,5 @@
+Direct keys, Male. Contact in 0/3 neutral, 0/336 isolated, 346/9240 pairs, 9/12 full combinations.
+Direct keys, Female. Contact in 0/3 neutral, 0/336 isolated, 400/9240 pairs, 8/12 full combinations.
+Native projection, Male. Contact in 0/3 neutral, 0/336 isolated, 209/9240 pairs, 7/12 full combinations.
+Native projection, Female. Contact in 0/3 neutral, 0/336 isolated, 195/9240 pairs, 8/12 full combinations.
+The full wardrobe.py stress scan returns a failure when it finds any contact. See RawFit.json and ProjectedFit.json for every affected test and the triangle-pair counts.

@@ -1,0 +1,8 @@
+PASS Female_Mirror.glb Idle 6 parts, 163 bones, moving meshes, body height 1.589 m
+PASS Female_Mirror.glb Walk 6 parts, 163 bones, moving meshes, body height 1.559 m
+PASS Female_Obsidian.glb Idle 7 parts, 163 bones, moving meshes, body height 1.589 m
+PASS Female_Obsidian.glb Walk 7 parts, 163 bones, moving meshes, body height 1.559 m
+PASS Female_Samurai.glb Idle 8 parts, 163 bones, moving meshes, body height 1.589 m
+PASS Female_Samurai.glb Walk 8 parts, 163 bones, moving meshes, body height 1.559 m
+PASS Male_Samurai.glb Idle 8 parts, 163 bones, moving meshes, body height 1.73 m
+PASS Male_Samurai.glb Walk 8 parts, 163 bones, moving meshes, body height 1.695 m

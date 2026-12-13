@@ -1,0 +1,13 @@
+{
+  "samples": 324,
+  "scope": "Skinned LOD0 preview using actual sport coverage and arm adjustment, 9 frames per clip and chart pair, 01/05/20 per region",
+  "columns": [
+    "profile",
+    "clip",
+    "chest",
+    "pelvis",
+    "frame",
+    "trianglePairs"
+  ],
+  "contacts": []
+}

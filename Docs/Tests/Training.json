@@ -1,0 +1,34 @@
+{
+  "matrixSha256": "dc549d3f15173106650c7957c4d29190a1afd15fd4b813cd7fa837274170091e",
+  "catalogSha256": "882a42a53d354c3d8d82090ae30e8157f8017e6124facb39d4c52c8eab95cf4c",
+  "profiles": {
+    "Male": {
+      "chartSha256": "70e927433b064361978e0bbaf0c5f0553a6139707190dd3224dd5510fb10dbd8",
+      "masterSha256": "f6cc5204acac2cb1371a354021c75c0a74a3e6333a7a2424dcd6b5e050e8cf27",
+      "fbxSha256": "d0166e1d2416eaca69d9b18fd025c4fca40f17ef6a6d8359df56dcf507aa8e6c",
+      "contacts": [],
+      "reversals": [],
+      "armorContacts": [],
+      "armorReversals": [],
+      "positions": 400,
+      "armorStates": 400,
+      "keys": 83,
+      "maxInfluences": 4,
+      "fbxErrorCm": 8.392333984375e-05
+    },
+    "Female": {
+      "chartSha256": "dc549d3f15173106650c7957c4d29190a1afd15fd4b813cd7fa837274170091e",
+      "masterSha256": "5cb595cca3671c1328149cadfb010c7150dc5a83af7b20b0126803d67096bf66",
+      "fbxSha256": "69f22b1728fe83449c96e7d48b5517ed8c18e4c73168ac8024c0732bddb7e0e7",
+      "contacts": [],
+      "reversals": [],
+      "armorContacts": [],
+      "armorReversals": [],
+      "positions": 400,
+      "armorStates": 400,
+      "keys": 82,
+      "maxInfluences": 4,
+      "fbxErrorCm": 0.00011444091796875
+    }
+  }
+}

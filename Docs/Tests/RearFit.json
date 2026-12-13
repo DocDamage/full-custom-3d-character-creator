@@ -1,0 +1,1361 @@
+{
+  "blender": "4.3.2",
+  "insetCm": 2.0,
+  "hipHeightFraction": 0.495,
+  "lowerHeightFraction": 0.455,
+  "signedWeights": {
+    "-100": -1.0,
+    "-75": -0.50390625,
+    "-50": -0.21875,
+    "-25": -0.07421875,
+    "0": 0.0,
+    "25": 0.07421875,
+    "50": 0.21875,
+    "75": 0.50390625,
+    "100": 1.0
+  },
+  "legacy": {
+    "Male": {
+      "masterSha256": "0fb795988af2c5b3b5790687b823ecbc53537510c3a5d68286aaf0cb7d6e1ee3",
+      "restHeightCm": 173.04000854492188,
+      "samples": {
+        "-100": {
+          "Body": {
+            "backCm": 1.179596185684204,
+            "reversals": 0,
+            "gainCm": -8.817734479904175
+          },
+          "Base": {
+            "backCm": 1.4010765552520752,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -9.387253522872925
+          },
+          "OutfitA": {
+            "backCm": 1.4632084369659424,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -9.54702353477478
+          },
+          "OutfitB": {
+            "backCm": 1.5199388265609741,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -9.69290030002594
+          }
+        },
+        "-75": {
+          "Body": {
+            "backCm": 5.554018974304199,
+            "reversals": 0,
+            "gainCm": -4.44331169128418
+          },
+          "Base": {
+            "backCm": 6.058034896850586,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.730295181274414
+          },
+          "OutfitA": {
+            "backCm": 6.199427604675293,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.81080436706543
+          },
+          "OutfitB": {
+            "backCm": 6.328526496887207,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.884312629699707
+          }
+        },
+        "-50": {
+          "Body": {
+            "backCm": 8.068450927734375,
+            "reversals": 0,
+            "gainCm": -1.928879737854004
+          },
+          "Base": {
+            "backCm": 8.734868049621582,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -2.053462028503418
+          },
+          "OutfitA": {
+            "backCm": 8.921820640563965,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -2.088411331176758
+          },
+          "OutfitB": {
+            "backCm": 9.092516899108887,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -2.1203222274780273
+          }
+        },
+        "-25": {
+          "Body": {
+            "backCm": 9.342889785766602,
+            "reversals": 0,
+            "gainCm": -0.6544408798217773
+          },
+          "Base": {
+            "backCm": 10.091619491577148,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6967105865478516
+          },
+          "OutfitA": {
+            "backCm": 10.301663398742676,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.7085685729980469
+          },
+          "OutfitB": {
+            "backCm": 10.493444442749023,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.7193946838378906
+          }
+        },
+        "0": {
+          "Body": {
+            "backCm": 9.997330665588379,
+            "hipWidthCm": 35.307403564453125,
+            "lowerBackCm": 6.123106002807617,
+            "reversals": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "Base": {
+            "backCm": 10.788330078125,
+            "hipWidthCm": 37.00559997558594,
+            "lowerBackCm": 7.219474792480469,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitA": {
+            "backCm": 11.010231971740723,
+            "hipWidthCm": 37.46833801269531,
+            "lowerBackCm": 7.38593864440918,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitB": {
+            "backCm": 11.212839126586914,
+            "hipWidthCm": 37.890830993652344,
+            "lowerBackCm": 7.59474515914917,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          }
+        },
+        "25": {
+          "Body": {
+            "backCm": 11.255057334899902,
+            "hipWidthCm": 35.4600830078125,
+            "lowerBackCm": 6.951736927032471,
+            "reversals": 0,
+            "gainCm": 1.2577266693115234,
+            "widthGainCm": 0.152679443359375,
+            "lowerGainCm": 0.8286309242248535
+          },
+          "Base": {
+            "backCm": 12.103363037109375,
+            "hipWidthCm": 37.14862060546875,
+            "lowerBackCm": 8.071052551269531,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.315032958984375,
+            "widthGainCm": 0.1430206298828125,
+            "lowerGainCm": 0.8515777587890625
+          },
+          "OutfitA": {
+            "backCm": 12.325987815856934,
+            "hipWidthCm": 37.60547637939453,
+            "lowerBackCm": 8.242619514465332,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.315755844116211,
+            "widthGainCm": 0.13713836669921875,
+            "lowerGainCm": 0.8566808700561523
+          },
+          "OutfitB": {
+            "backCm": 12.52924919128418,
+            "hipWidthCm": 38.02252197265625,
+            "lowerBackCm": 8.451677322387695,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.3164100646972656,
+            "widthGainCm": 0.13169097900390625,
+            "lowerGainCm": 0.8569321632385254
+          }
+        },
+        "50": {
+          "Body": {
+            "backCm": 13.704315185546875,
+            "hipWidthCm": 35.86211395263672,
+            "lowerBackCm": 8.656325340270996,
+            "widthCm": 11.39307975769043,
+            "heightCm": 11.525527954101562,
+            "reversals": 0,
+            "gainCm": 3.706984519958496,
+            "widthGainCm": 0.5547103881835938,
+            "lowerGainCm": 2.533219337463379
+          },
+          "Base": {
+            "backCm": 14.664215087890625,
+            "hipWidthCm": 37.511932373046875,
+            "lowerBackCm": 9.828120231628418,
+            "widthCm": 12.286581039428711,
+            "heightCm": 12.036003112792969,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.875885009765625,
+            "widthGainCm": 0.5063323974609375,
+            "lowerGainCm": 2.608645439147949
+          },
+          "OutfitA": {
+            "backCm": 14.888246536254883,
+            "hipWidthCm": 37.94788360595703,
+            "lowerBackCm": 10.010984420776367,
+            "widthCm": 12.392980575561523,
+            "heightCm": 12.291465759277344,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.87801456451416,
+            "widthGainCm": 0.47954559326171875,
+            "lowerGainCm": 2.6250457763671875
+          },
+          "OutfitB": {
+            "backCm": 15.092782020568848,
+            "hipWidthCm": 38.34467315673828,
+            "lowerBackCm": 10.221793174743652,
+            "widthCm": 12.471102714538574,
+            "heightCm": 12.130393981933594,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.8799428939819336,
+            "widthGainCm": 0.4538421630859375,
+            "lowerGainCm": 2.6270480155944824
+          }
+        },
+        "75": {
+          "Body": {
+            "backCm": 18.788984298706055,
+            "hipWidthCm": 37.27217102050781,
+            "lowerBackCm": 12.37886905670166,
+            "widthCm": 10.964559555053711,
+            "heightCm": 10.16680908203125,
+            "reversals": 0,
+            "gainCm": 8.791653633117676,
+            "widthGainCm": 1.9647674560546875,
+            "lowerGainCm": 6.255763053894043
+          },
+          "Base": {
+            "backCm": 19.725954055786133,
+            "hipWidthCm": 38.732032775878906,
+            "lowerBackCm": 13.692621231079102,
+            "widthCm": 11.799206733703613,
+            "heightCm": 10.792106628417969,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.937623977661133,
+            "widthGainCm": 1.7264328002929688,
+            "lowerGainCm": 6.473146438598633
+          },
+          "OutfitA": {
+            "backCm": 19.943513870239258,
+            "hipWidthCm": 39.10990905761719,
+            "lowerBackCm": 13.904088973999023,
+            "widthCm": 11.898286819458008,
+            "heightCm": 10.89556884765625,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.933281898498535,
+            "widthGainCm": 1.641571044921875,
+            "lowerGainCm": 6.518150329589844
+          },
+          "OutfitB": {
+            "backCm": 20.150564193725586,
+            "hipWidthCm": 39.44993591308594,
+            "lowerBackCm": 14.121511459350586,
+            "widthCm": 11.971388816833496,
+            "heightCm": 10.841880798339844,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.937725067138672,
+            "widthGainCm": 1.5591049194335938,
+            "lowerGainCm": 6.526766300201416
+          }
+        },
+        "100": {
+          "Body": {
+            "backCm": 27.83025550842285,
+            "hipWidthCm": 41.23809814453125,
+            "lowerBackCm": 19.92152214050293,
+            "widthCm": 10.578245162963867,
+            "heightCm": 9.317459106445312,
+            "reversals": 0,
+            "gainCm": 17.832924842834473,
+            "widthGainCm": 5.930694580078125,
+            "lowerGainCm": 13.798416137695312
+          },
+          "Base": {
+            "backCm": 28.773958206176758,
+            "hipWidthCm": 42.414329528808594,
+            "lowerBackCm": 21.467998504638672,
+            "widthCm": 11.10158634185791,
+            "heightCm": 9.907608032226562,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 17.985628128051758,
+            "widthGainCm": 5.408729553222656,
+            "lowerGainCm": 14.248523712158203
+          },
+          "OutfitA": {
+            "backCm": 28.98761749267578,
+            "hipWidthCm": 42.69892883300781,
+            "lowerBackCm": 21.70090103149414,
+            "widthCm": 11.138864517211914,
+            "heightCm": 9.944183349609375,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 17.97738552093506,
+            "widthGainCm": 5.2305908203125,
+            "lowerGainCm": 14.314962387084961
+          },
+          "OutfitB": {
+            "backCm": 29.182472229003906,
+            "hipWidthCm": 42.94551467895508,
+            "lowerBackCm": 21.924560546875,
+            "widthCm": 11.173158645629883,
+            "heightCm": 9.977005004882812,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 17.969633102416992,
+            "widthGainCm": 5.054683685302734,
+            "lowerGainCm": 14.32981538772583
+          }
+        }
+      }
+    },
+    "Female": {
+      "masterSha256": "64941f8f58a42a3984544a53b7d7a41874485fd2746bc1d326d5a9f658b93509",
+      "restHeightCm": 158.97865295410156,
+      "samples": {
+        "-100": {
+          "Body": {
+            "backCm": 1.0717201232910156,
+            "reversals": 0,
+            "gainCm": -8.070280075073242
+          },
+          "Base": {
+            "backCm": 1.2725801467895508,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -8.586776733398438
+          },
+          "OutfitA": {
+            "backCm": 1.3313484191894531,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -8.737897872924805
+          },
+          "OutfitB": {
+            "backCm": 1.3816699981689453,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -8.867294311523438
+          }
+        },
+        "-75": {
+          "Body": {
+            "backCm": 5.075335502624512,
+            "reversals": 0,
+            "gainCm": -4.066664695739746
+          },
+          "Base": {
+            "backCm": 5.532426357269287,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.326930522918701
+          },
+          "OutfitA": {
+            "backCm": 5.666164875030518,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.40308141708374
+          },
+          "OutfitB": {
+            "backCm": 5.780679225921631,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.468285083770752
+          }
+        },
+        "-50": {
+          "Body": {
+            "backCm": 7.376626491546631,
+            "reversals": 0,
+            "gainCm": -1.765373706817627
+          },
+          "Base": {
+            "backCm": 7.98099946975708,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -1.8783574104309082
+          },
+          "OutfitA": {
+            "backCm": 8.157831192016602,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -1.9114151000976562
+          },
+          "OutfitB": {
+            "backCm": 8.309244155883789,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -1.9397201538085938
+          }
+        },
+        "-25": {
+          "Body": {
+            "backCm": 8.543033599853516,
+            "reversals": 0,
+            "gainCm": -0.5989665985107422
+          },
+          "Base": {
+            "backCm": 9.222057342529297,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6372995376586914
+          },
+          "OutfitA": {
+            "backCm": 9.420730590820312,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6485157012939453
+          },
+          "OutfitB": {
+            "backCm": 9.590845108032227,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6581192016601562
+          }
+        },
+        "0": {
+          "Body": {
+            "backCm": 9.142000198364258,
+            "hipWidthCm": 35.76719665527344,
+            "lowerBackCm": 4.9499921798706055,
+            "reversals": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "Base": {
+            "backCm": 9.859356880187988,
+            "hipWidthCm": 36.933319091796875,
+            "lowerBackCm": 6.2904486656188965,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitA": {
+            "backCm": 10.069246292114258,
+            "hipWidthCm": 37.38425064086914,
+            "lowerBackCm": 6.562593936920166,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitB": {
+            "backCm": 10.248964309692383,
+            "hipWidthCm": 37.79589080810547,
+            "lowerBackCm": 6.811146259307861,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          }
+        },
+        "25": {
+          "Body": {
+            "backCm": 10.301077842712402,
+            "hipWidthCm": 35.837989807128906,
+            "lowerBackCm": 5.802944660186768,
+            "reversals": 0,
+            "gainCm": 1.1590776443481445,
+            "widthGainCm": 0.07079315185546875,
+            "lowerGainCm": 0.8529524803161621
+          },
+          "Base": {
+            "backCm": 11.076451301574707,
+            "hipWidthCm": 37.04656219482422,
+            "lowerBackCm": 7.153141975402832,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.2170944213867188,
+            "widthGainCm": 0.11324310302734375,
+            "lowerGainCm": 0.8626933097839355
+          },
+          "OutfitA": {
+            "backCm": 11.285996437072754,
+            "hipWidthCm": 37.49056625366211,
+            "lowerBackCm": 7.428483486175537,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.216750144958496,
+            "widthGainCm": 0.10631561279296875,
+            "lowerGainCm": 0.8658895492553711
+          },
+          "OutfitB": {
+            "backCm": 11.465635299682617,
+            "hipWidthCm": 37.89588165283203,
+            "lowerBackCm": 7.679521560668945,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.2166709899902344,
+            "widthGainCm": 0.0999908447265625,
+            "lowerGainCm": 0.868375301361084
+          }
+        },
+        "50": {
+          "Body": {
+            "backCm": 12.658193588256836,
+            "hipWidthCm": 36.256309509277344,
+            "lowerBackCm": 7.561700344085693,
+            "widthCm": 10.734475135803223,
+            "heightCm": 11.105903625488281,
+            "reversals": 0,
+            "gainCm": 3.516193389892578,
+            "widthGainCm": 0.48911285400390625,
+            "lowerGainCm": 2.611708164215088
+          },
+          "Base": {
+            "backCm": 13.446582794189453,
+            "hipWidthCm": 37.26710510253906,
+            "lowerBackCm": 8.941137313842773,
+            "widthCm": 11.185744285583496,
+            "heightCm": 11.746612548828125,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.587225914001465,
+            "widthGainCm": 0.3337860107421875,
+            "lowerGainCm": 2.650688648223877
+          },
+          "OutfitA": {
+            "backCm": 13.65545654296875,
+            "hipWidthCm": 37.697608947753906,
+            "lowerBackCm": 9.22390365600586,
+            "widthCm": 11.141819953918457,
+            "heightCm": 12.087471008300781,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.586210250854492,
+            "widthGainCm": 0.3133583068847656,
+            "lowerGainCm": 2.6613097190856934
+          },
+          "OutfitB": {
+            "backCm": 13.834941864013672,
+            "hipWidthCm": 38.09061050415039,
+            "lowerBackCm": 9.473970413208008,
+            "widthCm": 11.098621368408203,
+            "heightCm": 11.971855163574219,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.585977554321289,
+            "widthGainCm": 0.2947196960449219,
+            "lowerGainCm": 2.6628241539001465
+          }
+        },
+        "75": {
+          "Body": {
+            "backCm": 17.308719635009766,
+            "hipWidthCm": 37.19715881347656,
+            "lowerBackCm": 11.429229736328125,
+            "widthCm": 10.5144681930542,
+            "heightCm": 10.478439331054688,
+            "reversals": 0,
+            "gainCm": 8.166719436645508,
+            "widthGainCm": 1.429962158203125,
+            "lowerGainCm": 6.4792375564575195
+          },
+          "Base": {
+            "backCm": 18.12278938293457,
+            "hipWidthCm": 38.07257080078125,
+            "lowerBackCm": 12.769158363342285,
+            "widthCm": 10.479389190673828,
+            "heightCm": 10.5465087890625,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.263432502746582,
+            "widthGainCm": 1.139251708984375,
+            "lowerGainCm": 6.478709697723389
+          },
+          "OutfitA": {
+            "backCm": 18.330337524414062,
+            "hipWidthCm": 38.43291473388672,
+            "lowerBackCm": 13.026946067810059,
+            "widthCm": 10.382927894592285,
+            "heightCm": 10.72613525390625,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.261091232299805,
+            "widthGainCm": 1.0486640930175781,
+            "lowerGainCm": 6.464352130889893
+          },
+          "OutfitB": {
+            "backCm": 18.509521484375,
+            "hipWidthCm": 38.759735107421875,
+            "lowerBackCm": 13.260858535766602,
+            "widthCm": 10.309816360473633,
+            "heightCm": 10.691070556640625,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.260557174682617,
+            "widthGainCm": 0.9638442993164062,
+            "lowerGainCm": 6.44971227645874
+          }
+        },
+        "100": {
+          "Body": {
+            "backCm": 25.46646499633789,
+            "hipWidthCm": 39.36018371582031,
+            "lowerBackCm": 19.358226776123047,
+            "widthCm": 10.496516227722168,
+            "heightCm": 10.013771057128906,
+            "reversals": 0,
+            "gainCm": 16.324464797973633,
+            "widthGainCm": 3.592987060546875,
+            "lowerGainCm": 14.408234596252441
+          },
+          "Base": {
+            "backCm": 26.3060359954834,
+            "hipWidthCm": 40.4844856262207,
+            "lowerBackCm": 20.25417137145996,
+            "widthCm": 10.09724235534668,
+            "heightCm": 10.178497314453125,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 16.44667911529541,
+            "widthGainCm": 3.551166534423828,
+            "lowerGainCm": 13.963722705841064
+          },
+          "OutfitA": {
+            "backCm": 26.515750885009766,
+            "hipWidthCm": 40.70021438598633,
+            "lowerBackCm": 20.52191925048828,
+            "widthCm": 9.909868240356445,
+            "heightCm": 10.269554138183594,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 16.446504592895508,
+            "widthGainCm": 3.3159637451171875,
+            "lowerGainCm": 13.959325313568115
+          },
+          "OutfitB": {
+            "backCm": 26.707012176513672,
+            "hipWidthCm": 40.888816833496094,
+            "lowerBackCm": 20.767417907714844,
+            "widthCm": 9.74002456665039,
+            "heightCm": 10.247932434082031,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 16.45804786682129,
+            "widthGainCm": 3.092926025390625,
+            "lowerGainCm": 13.956271648406982
+          }
+        }
+      }
+    }
+  },
+  "current": {
+    "Male": {
+      "masterSha256": "666d86a5e4d11dd4d5f83018d960cceb8d2b27845bf4ba46399379e78ae83aae",
+      "restHeightCm": 173.04000854492188,
+      "samples": {
+        "-100": {
+          "Body": {
+            "backCm": 1.179596185684204,
+            "reversals": 0,
+            "gainCm": -8.817734479904175
+          },
+          "Base": {
+            "backCm": 1.4010765552520752,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -9.387253522872925
+          },
+          "OutfitA": {
+            "backCm": 1.4632084369659424,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -9.54702353477478
+          },
+          "OutfitB": {
+            "backCm": 1.5199388265609741,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -9.69290030002594
+          }
+        },
+        "-75": {
+          "Body": {
+            "backCm": 5.554018974304199,
+            "reversals": 0,
+            "gainCm": -4.44331169128418
+          },
+          "Base": {
+            "backCm": 6.058034896850586,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.730295181274414
+          },
+          "OutfitA": {
+            "backCm": 6.199427604675293,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.81080436706543
+          },
+          "OutfitB": {
+            "backCm": 6.328526496887207,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.884312629699707
+          }
+        },
+        "-50": {
+          "Body": {
+            "backCm": 8.068450927734375,
+            "reversals": 0,
+            "gainCm": -1.928879737854004
+          },
+          "Base": {
+            "backCm": 8.734868049621582,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -2.053462028503418
+          },
+          "OutfitA": {
+            "backCm": 8.921820640563965,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -2.088411331176758
+          },
+          "OutfitB": {
+            "backCm": 9.092516899108887,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -2.1203222274780273
+          }
+        },
+        "-25": {
+          "Body": {
+            "backCm": 9.342889785766602,
+            "reversals": 0,
+            "gainCm": -0.6544408798217773
+          },
+          "Base": {
+            "backCm": 10.091619491577148,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6967105865478516
+          },
+          "OutfitA": {
+            "backCm": 10.301663398742676,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.7085685729980469
+          },
+          "OutfitB": {
+            "backCm": 10.493444442749023,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.7193946838378906
+          }
+        },
+        "0": {
+          "Body": {
+            "backCm": 9.997330665588379,
+            "hipWidthCm": 35.307403564453125,
+            "lowerBackCm": 6.123106002807617,
+            "reversals": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "Base": {
+            "backCm": 10.788330078125,
+            "hipWidthCm": 37.00559997558594,
+            "lowerBackCm": 7.219474792480469,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitA": {
+            "backCm": 11.010231971740723,
+            "hipWidthCm": 37.46833801269531,
+            "lowerBackCm": 7.38593864440918,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitB": {
+            "backCm": 11.212839126586914,
+            "hipWidthCm": 37.890830993652344,
+            "lowerBackCm": 7.59474515914917,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          }
+        },
+        "25": {
+          "Body": {
+            "backCm": 10.55422306060791,
+            "hipWidthCm": 35.88865661621094,
+            "lowerBackCm": 6.707616329193115,
+            "reversals": 0,
+            "gainCm": 0.5568923950195312,
+            "widthGainCm": 0.5812530517578125,
+            "lowerGainCm": 0.584510326385498
+          },
+          "Base": {
+            "backCm": 11.371620178222656,
+            "hipWidthCm": 37.58171844482422,
+            "lowerBackCm": 7.798398017883301,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.5832901000976562,
+            "widthGainCm": 0.5761184692382812,
+            "lowerGainCm": 0.578923225402832
+          },
+          "OutfitA": {
+            "backCm": 11.593897819519043,
+            "hipWidthCm": 38.036521911621094,
+            "lowerBackCm": 7.972007751464844,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.5836658477783203,
+            "widthGainCm": 0.5681838989257812,
+            "lowerGainCm": 0.5860691070556641
+          },
+          "OutfitB": {
+            "backCm": 11.796846389770508,
+            "hipWidthCm": 38.450927734375,
+            "lowerBackCm": 8.180764198303223,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.5840072631835938,
+            "widthGainCm": 0.5600967407226562,
+            "lowerGainCm": 0.5860190391540527
+          }
+        },
+        "50": {
+          "Body": {
+            "backCm": 11.63869857788086,
+            "hipWidthCm": 37.17793273925781,
+            "lowerBackCm": 7.896894454956055,
+            "widthCm": 12.013762474060059,
+            "heightCm": 13.115692138671875,
+            "reversals": 0,
+            "gainCm": 1.6413679122924805,
+            "widthGainCm": 1.8705291748046875,
+            "lowerGainCm": 1.7737884521484375
+          },
+          "Base": {
+            "backCm": 12.507501602172852,
+            "hipWidthCm": 38.90747833251953,
+            "lowerBackCm": 8.987432479858398,
+            "widthCm": 13.424666404724121,
+            "heightCm": 14.299720764160156,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.7191715240478516,
+            "widthGainCm": 1.9018783569335938,
+            "lowerGainCm": 1.7679576873779297
+          },
+          "OutfitA": {
+            "backCm": 12.730509757995605,
+            "hipWidthCm": 39.35112762451172,
+            "lowerBackCm": 9.176998138427734,
+            "widthCm": 13.571918487548828,
+            "heightCm": 14.851219177246094,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.7202777862548828,
+            "widthGainCm": 1.8827896118164062,
+            "lowerGainCm": 1.7910594940185547
+          },
+          "OutfitB": {
+            "backCm": 12.934123992919922,
+            "hipWidthCm": 39.75248336791992,
+            "lowerBackCm": 9.387377738952637,
+            "widthCm": 13.689997673034668,
+            "heightCm": 14.489372253417969,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.7212848663330078,
+            "widthGainCm": 1.8616523742675781,
+            "lowerGainCm": 1.7926325798034668
+          }
+        },
+        "75": {
+          "Body": {
+            "backCm": 13.877802848815918,
+            "hipWidthCm": 40.304443359375,
+            "lowerBackCm": 10.447776794433594,
+            "widthCm": 12.687163352966309,
+            "heightCm": 12.410072326660156,
+            "reversals": 0,
+            "gainCm": 3.880472183227539,
+            "widthGainCm": 4.997039794921875,
+            "lowerGainCm": 4.324670791625977
+          },
+          "Base": {
+            "backCm": 14.771705627441406,
+            "hipWidthCm": 41.84649658203125,
+            "lowerBackCm": 11.575778007507324,
+            "widthCm": 13.790431022644043,
+            "heightCm": 13.575088500976562,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.9833755493164062,
+            "widthGainCm": 4.8408966064453125,
+            "lowerGainCm": 4.3563032150268555
+          },
+          "OutfitA": {
+            "backCm": 14.991863250732422,
+            "hipWidthCm": 42.26787567138672,
+            "lowerBackCm": 11.791101455688477,
+            "widthCm": 13.88770580291748,
+            "heightCm": 13.811256408691406,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.981631278991699,
+            "widthGainCm": 4.799537658691406,
+            "lowerGainCm": 4.405162811279297
+          },
+          "OutfitB": {
+            "backCm": 15.19279670715332,
+            "hipWidthCm": 42.64411544799805,
+            "lowerBackCm": 12.00493335723877,
+            "widthCm": 13.973167419433594,
+            "heightCm": 13.714668273925781,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.9799575805664062,
+            "widthGainCm": 4.753284454345703,
+            "lowerGainCm": 4.4101881980896
+          }
+        },
+        "100": {
+          "Body": {
+            "backCm": 18.025493621826172,
+            "hipWidthCm": 45.75489807128906,
+            "lowerBackCm": 15.258002281188965,
+            "widthCm": 13.253188133239746,
+            "heightCm": 11.699440002441406,
+            "reversals": 0,
+            "gainCm": 8.028162956237793,
+            "widthGainCm": 10.447494506835938,
+            "lowerGainCm": 9.134896278381348
+          },
+          "Base": {
+            "backCm": 18.942270278930664,
+            "hipWidthCm": 47.77002716064453,
+            "lowerBackCm": 16.558176040649414,
+            "widthCm": 14.125714302062988,
+            "heightCm": 13.051437377929688,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.153940200805664,
+            "widthGainCm": 10.764427185058594,
+            "lowerGainCm": 9.338701248168945
+          },
+          "OutfitA": {
+            "backCm": 19.1667423248291,
+            "hipWidthCm": 48.18172836303711,
+            "lowerBackCm": 16.797014236450195,
+            "widthCm": 14.200250625610352,
+            "heightCm": 13.129203796386719,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.156510353088379,
+            "widthGainCm": 10.713390350341797,
+            "lowerGainCm": 9.411075592041016
+          },
+          "OutfitB": {
+            "backCm": 19.371538162231445,
+            "hipWidthCm": 48.53586959838867,
+            "lowerBackCm": 17.018030166625977,
+            "widthCm": 14.266096115112305,
+            "heightCm": 13.13104248046875,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 8.158699035644531,
+            "widthGainCm": 10.645038604736328,
+            "lowerGainCm": 9.423285007476807
+          }
+        }
+      }
+    },
+    "Female": {
+      "masterSha256": "c2077200a0d5c05807afc50108eda7d2eafabdaab951af1abcb4eba092fe8332",
+      "restHeightCm": 158.97865295410156,
+      "samples": {
+        "-100": {
+          "Body": {
+            "backCm": 1.0717201232910156,
+            "reversals": 0,
+            "gainCm": -8.070280075073242
+          },
+          "Base": {
+            "backCm": 1.2725801467895508,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -8.586776733398438
+          },
+          "OutfitA": {
+            "backCm": 1.3313484191894531,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -8.737897872924805
+          },
+          "OutfitB": {
+            "backCm": 1.3816699981689453,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -8.867294311523438
+          }
+        },
+        "-75": {
+          "Body": {
+            "backCm": 5.075335502624512,
+            "reversals": 0,
+            "gainCm": -4.066664695739746
+          },
+          "Base": {
+            "backCm": 5.532426357269287,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.326930522918701
+          },
+          "OutfitA": {
+            "backCm": 5.666164875030518,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.40308141708374
+          },
+          "OutfitB": {
+            "backCm": 5.780679225921631,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -4.468285083770752
+          }
+        },
+        "-50": {
+          "Body": {
+            "backCm": 7.376626491546631,
+            "reversals": 0,
+            "gainCm": -1.765373706817627
+          },
+          "Base": {
+            "backCm": 7.98099946975708,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -1.8783574104309082
+          },
+          "OutfitA": {
+            "backCm": 8.157831192016602,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -1.9114151000976562
+          },
+          "OutfitB": {
+            "backCm": 8.309244155883789,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -1.9397201538085938
+          }
+        },
+        "-25": {
+          "Body": {
+            "backCm": 8.543033599853516,
+            "reversals": 0,
+            "gainCm": -0.5989665985107422
+          },
+          "Base": {
+            "backCm": 9.222057342529297,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6372995376586914
+          },
+          "OutfitA": {
+            "backCm": 9.420730590820312,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6485157012939453
+          },
+          "OutfitB": {
+            "backCm": 9.590845108032227,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": -0.6581192016601562
+          }
+        },
+        "0": {
+          "Body": {
+            "backCm": 9.142000198364258,
+            "hipWidthCm": 35.76719665527344,
+            "lowerBackCm": 4.9499921798706055,
+            "reversals": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "Base": {
+            "backCm": 9.859356880187988,
+            "hipWidthCm": 36.933319091796875,
+            "lowerBackCm": 6.2904486656188965,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitA": {
+            "backCm": 10.069246292114258,
+            "hipWidthCm": 37.38425064086914,
+            "lowerBackCm": 6.562593936920166,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          },
+          "OutfitB": {
+            "backCm": 10.248964309692383,
+            "hipWidthCm": 37.79589080810547,
+            "lowerBackCm": 6.811146259307861,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.0,
+            "widthGainCm": 0.0,
+            "lowerGainCm": 0.0
+          }
+        },
+        "25": {
+          "Body": {
+            "backCm": 9.679082870483398,
+            "hipWidthCm": 36.28432083129883,
+            "lowerBackCm": 5.651178359985352,
+            "reversals": 0,
+            "gainCm": 0.5370826721191406,
+            "widthGainCm": 0.5171241760253906,
+            "lowerGainCm": 0.7011861801147461
+          },
+          "Base": {
+            "backCm": 10.419026374816895,
+            "hipWidthCm": 37.48289489746094,
+            "lowerBackCm": 6.957376480102539,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.5596694946289062,
+            "widthGainCm": 0.5495758056640625,
+            "lowerGainCm": 0.6669278144836426
+          },
+          "OutfitA": {
+            "backCm": 10.628690719604492,
+            "hipWidthCm": 37.91855239868164,
+            "lowerBackCm": 7.2319111824035645,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.5594444274902344,
+            "widthGainCm": 0.5343017578125,
+            "lowerGainCm": 0.6693172454833984
+          },
+          "OutfitB": {
+            "backCm": 10.808329582214355,
+            "hipWidthCm": 38.31553649902344,
+            "lowerBackCm": 7.482748508453369,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 0.5593652725219727,
+            "widthGainCm": 0.5196456909179688,
+            "lowerGainCm": 0.6716022491455078
+          }
+        },
+        "50": {
+          "Body": {
+            "backCm": 10.731234550476074,
+            "hipWidthCm": 37.74391174316406,
+            "lowerBackCm": 7.06439208984375,
+            "widthCm": 11.856550216674805,
+            "heightCm": 12.658798217773438,
+            "reversals": 0,
+            "gainCm": 1.5892343521118164,
+            "widthGainCm": 1.976715087890625,
+            "lowerGainCm": 2.1143999099731445
+          },
+          "Base": {
+            "backCm": 11.508909225463867,
+            "hipWidthCm": 38.599063873291016,
+            "lowerBackCm": 8.32897663116455,
+            "widthCm": 12.457230567932129,
+            "heightCm": 13.485755920410156,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.649552345275879,
+            "widthGainCm": 1.6657447814941406,
+            "lowerGainCm": 2.0385279655456543
+          },
+          "OutfitA": {
+            "backCm": 11.718134880065918,
+            "hipWidthCm": 38.99382781982422,
+            "lowerBackCm": 8.589282035827637,
+            "widthCm": 12.47452163696289,
+            "heightCm": 14.024055480957031,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.6488885879516602,
+            "widthGainCm": 1.6095771789550781,
+            "lowerGainCm": 2.0266880989074707
+          },
+          "OutfitB": {
+            "backCm": 11.89762020111084,
+            "hipWidthCm": 39.35062026977539,
+            "lowerBackCm": 8.825569152832031,
+            "widthCm": 12.458674430847168,
+            "heightCm": 13.82861328125,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 1.648655891418457,
+            "widthGainCm": 1.5547294616699219,
+            "lowerGainCm": 2.01442289352417
+          }
+        },
+        "75": {
+          "Body": {
+            "backCm": 12.9795560836792,
+            "hipWidthCm": 40.627105712890625,
+            "lowerBackCm": 10.049052238464355,
+            "widthCm": 12.377763748168945,
+            "heightCm": 12.530891418457031,
+            "reversals": 0,
+            "gainCm": 3.8375558853149414,
+            "widthGainCm": 4.8599090576171875,
+            "lowerGainCm": 5.09906005859375
+          },
+          "Base": {
+            "backCm": 13.720682144165039,
+            "hipWidthCm": 41.519989013671875,
+            "lowerBackCm": 11.059597969055176,
+            "widthCm": 12.799581527709961,
+            "heightCm": 13.340415954589844,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.861325263977051,
+            "widthGainCm": 4.586669921875,
+            "lowerGainCm": 4.769149303436279
+          },
+          "OutfitA": {
+            "backCm": 13.911691665649414,
+            "hipWidthCm": 41.85679244995117,
+            "lowerBackCm": 11.317068099975586,
+            "widthCm": 12.799930572509766,
+            "heightCm": 13.767326354980469,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.8424453735351562,
+            "widthGainCm": 4.472541809082031,
+            "lowerGainCm": 4.75447416305542
+          },
+          "OutfitB": {
+            "backCm": 14.096696853637695,
+            "hipWidthCm": 42.156097412109375,
+            "lowerBackCm": 11.550960540771484,
+            "widthCm": 12.714558601379395,
+            "heightCm": 13.594520568847656,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 3.8477325439453125,
+            "widthGainCm": 4.360206604003906,
+            "lowerGainCm": 4.739814281463623
+          }
+        },
+        "100": {
+          "Body": {
+            "backCm": 16.937122344970703,
+            "hipWidthCm": 45.65398025512695,
+            "lowerBackCm": 15.027968406677246,
+            "widthCm": 13.164472579956055,
+            "heightCm": 12.663497924804688,
+            "reversals": 0,
+            "gainCm": 7.795122146606445,
+            "widthGainCm": 9.886783599853516,
+            "lowerGainCm": 10.07797622680664
+          },
+          "Base": {
+            "backCm": 17.68839454650879,
+            "hipWidthCm": 46.80577850341797,
+            "lowerBackCm": 16.047590255737305,
+            "widthCm": 13.304529190063477,
+            "heightCm": 13.153495788574219,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 7.829037666320801,
+            "widthGainCm": 9.872459411621094,
+            "lowerGainCm": 9.757141590118408
+          },
+          "OutfitA": {
+            "backCm": 17.897245407104492,
+            "hipWidthCm": 47.032432556152344,
+            "lowerBackCm": 16.273231506347656,
+            "widthCm": 13.073406219482422,
+            "heightCm": 13.341621398925781,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 7.827999114990234,
+            "widthGainCm": 9.648181915283203,
+            "lowerGainCm": 9.71063756942749
+          },
+          "OutfitB": {
+            "backCm": 18.09610939025879,
+            "hipWidthCm": 47.222721099853516,
+            "lowerBackCm": 16.480226516723633,
+            "widthCm": 12.829538345336914,
+            "heightCm": 13.285919189453125,
+            "reversals": 0,
+            "contactPairs": 0,
+            "gainCm": 7.847145080566406,
+            "widthGainCm": 9.426830291748047,
+            "lowerGainCm": 9.669080257415771
+          }
+        }
+      }
+    }
+  }
+}

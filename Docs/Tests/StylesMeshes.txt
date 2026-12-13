@@ -1,0 +1,17 @@
+PASS exported and reloaded meshes {
+  "Hair": {
+    "count": 60,
+    "triangles": 2751406,
+    "bytes": 77736980
+  },
+  "Cape": {
+    "count": 60,
+    "triangles": 1600944,
+    "bytes": 58775288
+  },
+  "Wings": {
+    "count": 60,
+    "triangles": 1323200,
+    "bytes": 38768084
+  }
+}

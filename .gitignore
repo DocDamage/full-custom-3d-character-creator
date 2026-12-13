@@ -1,0 +1,12 @@
+Binaries/
+Build/Receipts/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.VC.db
+*.blend1
+node_modules/
+__pycache__/
+*.pyc

@@ -1,0 +1,15 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Human Character Creator",
+  "Description": "Appearance data, modular preview and editor validation",
+  "Category": "Characters",
+  "CanContainContent": true,
+  "Plugins": [{"Name":"ProceduralMeshComponent","Enabled":true}],
+  "Modules": [
+    {"Name":"CharacterCreatorRuntime","Type":"Runtime","LoadingPhase":"Default"},
+    {"Name":"CharacterCreatorUI","Type":"Runtime","LoadingPhase":"Default"},
+    {"Name":"CharacterCreatorEditor","Type":"Editor","LoadingPhase":"PostEngineInit"}
+  ]
+}

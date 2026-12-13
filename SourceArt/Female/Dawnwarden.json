@@ -1,0 +1,790 @@
+{
+  "profile": "Female",
+  "sourceSha256": "c2077200a0d5c05807afc50108eda7d2eafabdaab951af1abcb4eba092fe8332",
+  "palette": {
+    "DawnSteel": [
+      [
+        0.082,
+        0.151,
+        0.24
+      ],
+      0.345,
+      0.74
+    ],
+    "DawnEdge": [
+      [
+        0.47,
+        0.59,
+        0.7
+      ],
+      0.28,
+      0.8
+    ],
+    "DawnGold": [
+      [
+        0.92,
+        0.496,
+        0.123
+      ],
+      0.292,
+      0.76
+    ],
+    "DawnCloth": [
+      [
+        0.29,
+        0.009,
+        0.035
+      ],
+      0.81,
+      0
+    ],
+    "DawnHide": [
+      [
+        0.085,
+        0.026,
+        0.016
+      ],
+      0.57,
+      0.06
+    ],
+    "DawnStone": [
+      [
+        0.007,
+        0.65,
+        0.54
+      ],
+      0.16,
+      0.28
+    ],
+    "DawnLining": [
+      [
+        0.016,
+        0.023,
+        0.033
+      ],
+      0.75,
+      0.09
+    ]
+  },
+  "finishes": {
+    "Frost": {
+      "DawnSteel": [
+        [
+          0.37,
+          0.53,
+          0.64
+        ],
+        0.345,
+        0.74
+      ],
+      "DawnEdge": [
+        [
+          0.79,
+          0.87,
+          0.93
+        ],
+        0.28,
+        0.8
+      ],
+      "DawnGold": [
+        [
+          0.24,
+          0.47,
+          0.56
+        ],
+        0.292,
+        0.76
+      ],
+      "DawnCloth": [
+        [
+          0.004,
+          0.083,
+          0.155
+        ],
+        0.81,
+        0
+      ],
+      "DawnHide": [
+        [
+          0.042,
+          0.06,
+          0.09
+        ],
+        0.57,
+        0.06
+      ],
+      "DawnStone": [
+        [
+          0.18,
+          0.87,
+          1.0
+        ],
+        0.16,
+        0.28
+      ],
+      "DawnLining": [
+        [
+          0.008,
+          0.027,
+          0.051
+        ],
+        0.75,
+        0.09
+      ]
+    },
+    "Ember": {
+      "DawnSteel": [
+        [
+          0.06,
+          0.049,
+          0.045
+        ],
+        0.345,
+        0.74
+      ],
+      "DawnEdge": [
+        [
+          0.37,
+          0.183,
+          0.095
+        ],
+        0.28,
+        0.8
+      ],
+      "DawnGold": [
+        [
+          0.84,
+          0.317,
+          0.097
+        ],
+        0.292,
+        0.76
+      ],
+      "DawnCloth": [
+        [
+          0.065,
+          0.017,
+          0.014
+        ],
+        0.81,
+        0
+      ],
+      "DawnHide": [
+        [
+          0.078,
+          0.024,
+          0.008
+        ],
+        0.57,
+        0.06
+      ],
+      "DawnStone": [
+        [
+          1.0,
+          0.135,
+          0.013
+        ],
+        0.16,
+        0.28
+      ],
+      "DawnLining": [
+        [
+          0.014,
+          0.01,
+          0.019
+        ],
+        0.75,
+        0.09
+      ]
+    }
+  },
+  "fbx": {
+    "SK_Female_DawnChest.fbx": {
+      "vertices": 4130,
+      "triangles": 7204,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -18.83281135559082,
+          -23.1190185546875,
+          88.55110168457031
+        ],
+        [
+          18.83281135559082,
+          12.718292236328125,
+          140.10910034179688
+        ]
+      ],
+      "sha256": "fff4ae8bdc72ff9297bb7669d9957c4167250c68aa4bb9a5f1a8f02a3c68fda2"
+    },
+    "SK_Female_DawnBelt.fbx": {
+      "vertices": 2238,
+      "triangles": 3706,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnCloth",
+        "DawnHide",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -22.845111846923828,
+          -27.634729385375977,
+          57.2323112487793
+        ],
+        [
+          22.84511375427246,
+          12.573854446411133,
+          93.0184097290039
+        ]
+      ],
+      "sha256": "6b0ed1b3064e825ae7cbbc60c79ac5373c520f371e7e629a47609f7f2067d99d"
+    },
+    "SK_Female_DawnBackGear.fbx": {
+      "vertices": 1412,
+      "triangles": 2376,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnHide",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "Muscle",
+        "MuscleSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall"
+      ],
+      "bounds_cm": [
+        [
+          -10.206429481506348,
+          6.724797248840332,
+          102.999267578125
+        ],
+        [
+          10.206429481506348,
+          22.8999080657959,
+          131.07791137695312
+        ]
+      ],
+      "sha256": "6628a7269b3244bcaa9b10ac737a1f49282e74f955d432ae01773f72e29fbf62"
+    },
+    "SK_Female_DawnCape.fbx": {
+      "vertices": 6305,
+      "triangles": 11280,
+      "materials": [
+        "DawnEdge",
+        "DawnGold",
+        "DawnCloth",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -33.70347595214844,
+          -16.613269805908203,
+          19.713348388671875
+        ],
+        [
+          33.70347595214844,
+          33.38551712036133,
+          139.96636962890625
+        ]
+      ],
+      "sha256": "a1c6f361bbe5b4ded4041fa5c0ec9387c44e159a9dd290f76b66924a0ea575ed"
+    },
+    "SK_Female_DawnHands.fbx": {
+      "vertices": 2432,
+      "triangles": 4744,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnHide",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ForearmSize",
+        "ForearmSizeSmall",
+        "HandSize",
+        "HandSizeSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ForearmLength",
+        "ForearmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "WristSize",
+        "WristSizeSmall"
+      ],
+      "bounds_cm": [
+        [
+          -47.38254165649414,
+          -23.083385467529297,
+          92.25450134277344
+        ],
+        [
+          47.38254165649414,
+          -0.06123507767915726,
+          113.06558227539062
+        ]
+      ],
+      "sha256": "a4b9c39faa7a39b2a1bc66e1e5b7fe95c108050abcf4d979a28a664cb3424917"
+    },
+    "SK_Female_DawnLegs.fbx": {
+      "vertices": 4984,
+      "triangles": 9784,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnHide",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "HipSize",
+        "HipSizeSmall",
+        "Muscle",
+        "MuscleSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -23.769245147705078,
+          -17.244098663330078,
+          11.629998207092285
+        ],
+        [
+          23.769245147705078,
+          6.9047369956970215,
+          66.61204528808594
+        ]
+      ],
+      "sha256": "4383051cc8ab8682324f741a00b5736893256990dbd4432c11cd2595fb943400"
+    },
+    "SK_Female_DawnFeet.fbx": {
+      "vertices": 2664,
+      "triangles": 5264,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnHide",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "Muscle",
+        "MuscleSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "AnkleSize",
+        "AnkleSizeSmall"
+      ],
+      "bounds_cm": [
+        [
+          -24.3799991607666,
+          -23.930004119873047,
+          -1.280001163482666
+        ],
+        [
+          24.3799991607666,
+          3.580000162124634,
+          11.380001068115234
+        ]
+      ],
+      "sha256": "cd61d016b24ac4c81ec6ddb09f179ceac80bcfa1177edbdb39b1644cb45d366d"
+    },
+    "SK_Female_DawnHead.fbx": {
+      "vertices": 2359,
+      "triangles": 4420,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnCloth",
+        "DawnHide",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "Muscle",
+        "MuscleSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall"
+      ],
+      "bounds_cm": [
+        [
+          -10.019231796264648,
+          -16.57131576538086,
+          138.67709350585938
+        ],
+        [
+          10.019231796264648,
+          15.366769790649414,
+          167.7381591796875
+        ]
+      ],
+      "sha256": "5d1c437a1f8bc4bc400709bfa50208858514e570cd0cec2b5d67a6583d3d4d42"
+    },
+    "SK_Female_DawnShoulders.fbx": {
+      "vertices": 2902,
+      "triangles": 5264,
+      "materials": [
+        "DawnSteel",
+        "DawnEdge",
+        "DawnGold",
+        "DawnStone",
+        "DawnLining"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -33.12677764892578,
+          -13.518722534179688,
+          117.29595947265625
+        ],
+        [
+          33.12677764892578,
+          10.684457778930664,
+          138.3722686767578
+        ]
+      ],
+      "sha256": "8dbf5deb5fc107338b303cc448b4825e22285988e61cbb809577c5a13251ad9c"
+    }
+  },
+  "masterSha256": "5cb595cca3671c1328149cadfb010c7150dc5a83af7b20b0126803d67096bf66"
+}

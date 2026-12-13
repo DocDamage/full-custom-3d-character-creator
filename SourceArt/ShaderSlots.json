@@ -1,0 +1,293 @@
+{
+ "Base": [
+  "BaseKnit",
+  "BaseBinding"
+ ],
+ "Body": [
+  "Skin",
+  "SkinCovered"
+ ],
+ "Brows": [
+  "Brows"
+ ],
+ "DawnBackGear": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnHide",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnBelt": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnCloth",
+  "DawnHide",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnCape": [
+  "DawnEdge",
+  "DawnGold",
+  "DawnCloth",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnChest": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnFeet": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnHide",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnHands": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnHide",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnHead": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnCloth",
+  "DawnHide",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnLegs": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnHide",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "DawnShoulders": [
+  "DawnSteel",
+  "DawnEdge",
+  "DawnGold",
+  "DawnStone",
+  "DawnLining"
+ ],
+ "Eyes": [
+  "Eyes"
+ ],
+ "Hair": [
+  "HairRoot",
+  "HairTip"
+ ],
+ "Lashes": [
+  "Lashes"
+ ],
+ "OutfitA": [
+  "DayShirt",
+  "DayTrousers",
+  "DayTrim",
+  "DayShoes"
+ ],
+ "OutfitB": [
+  "TrailLeather",
+  "TrailTwill",
+  "TrailBrass",
+  "TrailBoots"
+ ],
+ "OutfitSport": [
+  "SportShorts",
+  "SportTank",
+  "SportBand",
+  "SportPiping"
+ ],
+ "SamuraiBackGear": [
+  "SamuraiLacquer",
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiHide",
+  "SamuraiWine"
+ ],
+ "SamuraiBelt": [
+  "SamuraiLacquer",
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiHide",
+  "SamuraiIvory",
+  "SamuraiWine",
+  "SamuraiCord"
+ ],
+ "SamuraiChest": [
+  "SamuraiLacquer",
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiCord"
+ ],
+ "SamuraiFeet": [
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiHide",
+  "SamuraiSilk",
+  "SamuraiCord"
+ ],
+ "SamuraiHands": [
+  "SamuraiLacquer",
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiHide",
+  "SamuraiSilk",
+  "SamuraiCord"
+ ],
+ "SamuraiHead": [
+  "SamuraiLacquer",
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiHide",
+  "SamuraiIvory",
+  "SamuraiCord"
+ ],
+ "SamuraiLegs": [
+  "SamuraiLacquer",
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiIvory",
+  "SamuraiSilk",
+  "SamuraiCord"
+ ],
+ "SamuraiShoulders": [
+  "SamuraiLacquer",
+  "SamuraiIron",
+  "SamuraiGold",
+  "SamuraiBraid",
+  "SamuraiIvory",
+  "SamuraiSilk",
+  "SamuraiCord"
+ ],
+ "Teeth": [
+  "Teeth"
+ ],
+ "Tongue": [
+  "Tongue"
+ ],
+ "MirrorBelt": [
+  "MirrorSteel",
+  "MirrorEdge",
+  "MirrorGold",
+  "MirrorQuilt",
+  "MirrorHide",
+  "MirrorStud",
+  "MirrorLeather",
+  "MirrorSeam"
+ ],
+ "MirrorChest": [
+  "MirrorSteel",
+  "MirrorEdge",
+  "MirrorGold",
+  "MirrorStud",
+  "MirrorLining",
+  "MirrorSeam"
+ ],
+ "MirrorFeet": [
+  "MirrorSteel",
+  "MirrorEdge",
+  "MirrorStud",
+  "MirrorLining",
+  "MirrorLeather",
+  "MirrorSeam"
+ ],
+ "MirrorHands": [
+  "MirrorSteel",
+  "MirrorEdge",
+  "MirrorGold",
+  "MirrorHide",
+  "MirrorStud",
+  "MirrorLining",
+  "MirrorSeam"
+ ],
+ "MirrorLegs": [
+  "MirrorSteel",
+  "MirrorEdge",
+  "MirrorGold",
+  "MirrorHide",
+  "MirrorStud",
+  "MirrorLining",
+  "MirrorLeather",
+  "MirrorSeam"
+ ],
+ "MirrorShoulders": [
+  "MirrorSteel",
+  "MirrorEdge",
+  "MirrorGold",
+  "MirrorLining"
+ ],
+ "ObsidianBelt": [
+  "ObsidianSteel",
+  "ObsidianEdge",
+  "ObsidianGold",
+  "ObsidianQuilt",
+  "ObsidianHide",
+  "ObsidianStud",
+  "ObsidianLeather",
+  "ObsidianSeam"
+ ],
+ "ObsidianCape": [
+  "ObsidianLining",
+  "ObsidianSeam"
+ ],
+ "ObsidianChest": [
+  "ObsidianSteel",
+  "ObsidianEdge",
+  "ObsidianGold",
+  "ObsidianStud",
+  "ObsidianLining",
+  "ObsidianSeam"
+ ],
+ "ObsidianFeet": [
+  "ObsidianSteel",
+  "ObsidianEdge",
+  "ObsidianStud",
+  "ObsidianLining",
+  "ObsidianLeather",
+  "ObsidianSeam"
+ ],
+ "ObsidianHands": [
+  "ObsidianSteel",
+  "ObsidianEdge",
+  "ObsidianGold",
+  "ObsidianHide",
+  "ObsidianStud",
+  "ObsidianLining",
+  "ObsidianSeam"
+ ],
+ "ObsidianLegs": [
+  "ObsidianSteel",
+  "ObsidianEdge",
+  "ObsidianGold",
+  "ObsidianHide",
+  "ObsidianStud",
+  "ObsidianLining",
+  "ObsidianLeather",
+  "ObsidianSeam"
+ ],
+ "ObsidianShoulders": [
+  "ObsidianSteel",
+  "ObsidianEdge",
+  "ObsidianGold",
+  "ObsidianLining"
+ ]
+}

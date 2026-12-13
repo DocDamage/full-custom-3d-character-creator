@@ -1,0 +1,1298 @@
+[
+  {
+    "code": "SW1-01",
+    "name": "Pilgrim sword",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 0
+  },
+  {
+    "code": "SW1-02",
+    "name": "Oathkeeper",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 1
+  },
+  {
+    "code": "SW1-03",
+    "name": "Windward sabre",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 2
+  },
+  {
+    "code": "SW1-04",
+    "name": "Highland greatsword",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 3
+  },
+  {
+    "code": "SW1-05",
+    "name": "Twin moons",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 4
+  },
+  {
+    "code": "SW1-06",
+    "name": "Serpentine flame",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 5
+  },
+  {
+    "code": "SW1-07",
+    "name": "Twilight dagger",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 6
+  },
+  {
+    "code": "SW1-08",
+    "name": "Sun disc",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 7
+  },
+  {
+    "code": "SW1-09",
+    "name": "Ranger dirk",
+    "slot": "Prop",
+    "group": "Hero · Blades",
+    "sheet": "swords_1",
+    "cell": 8
+  },
+  {
+    "code": "SW2-01",
+    "name": "Bone oath",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 0
+  },
+  {
+    "code": "SW2-02",
+    "name": "Cursed thorn",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 1
+  },
+  {
+    "code": "SW2-03",
+    "name": "Harpy talon",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 2
+  },
+  {
+    "code": "SW2-04",
+    "name": "Ivory colossus",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 3
+  },
+  {
+    "code": "SW2-05",
+    "name": "Spine king",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 4
+  },
+  {
+    "code": "SW2-06",
+    "name": "Ghost flame",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 5
+  },
+  {
+    "code": "SW2-07",
+    "name": "Briar dagger",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 6
+  },
+  {
+    "code": "SW2-08",
+    "name": "Grinning moon",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 7
+  },
+  {
+    "code": "SW2-09",
+    "name": "Wraith dirk",
+    "slot": "Prop",
+    "group": "Horror · Blades",
+    "sheet": "swords_2",
+    "cell": 8
+  },
+  {
+    "code": "SW3-01",
+    "name": "Plasma dawn",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 0
+  },
+  {
+    "code": "SW3-02",
+    "name": "Polar ion",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 1
+  },
+  {
+    "code": "SW3-03",
+    "name": "Mirror sabre",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 2
+  },
+  {
+    "code": "SW3-04",
+    "name": "Solar greatsword",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 3
+  },
+  {
+    "code": "SW3-05",
+    "name": "Split comet",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 4
+  },
+  {
+    "code": "SW3-06",
+    "name": "Photon wave",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 5
+  },
+  {
+    "code": "SW3-07",
+    "name": "Crystal pulse",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 6
+  },
+  {
+    "code": "SW3-08",
+    "name": "Ruby disc",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 7
+  },
+  {
+    "code": "SW3-09",
+    "name": "Azul dirk",
+    "slot": "Prop",
+    "group": "Sci-fi · Blades",
+    "sheet": "swords_3",
+    "cell": 8
+  },
+  {
+    "code": "AX1-01",
+    "name": "Woodland axe",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 0
+  },
+  {
+    "code": "AX1-02",
+    "name": "Blacksmith crescent",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 1
+  },
+  {
+    "code": "AX1-03",
+    "name": "Gryphon crest",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 2
+  },
+  {
+    "code": "AX1-04",
+    "name": "Great oak",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 3
+  },
+  {
+    "code": "AX1-05",
+    "name": "Twin crescents",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 4
+  },
+  {
+    "code": "AX1-06",
+    "name": "Longwatch",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 5
+  },
+  {
+    "code": "AX1-07",
+    "name": "Carved crescent",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 6
+  },
+  {
+    "code": "AX1-08",
+    "name": "Silver wings",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 7
+  },
+  {
+    "code": "AX1-09",
+    "name": "Bound charm",
+    "slot": "Prop",
+    "group": "Hero · Axes",
+    "sheet": "axes_1",
+    "cell": 8
+  },
+  {
+    "code": "AX2-01",
+    "name": "Bone cleaver",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 0
+  },
+  {
+    "code": "AX2-02",
+    "name": "Grave crescent",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 1
+  },
+  {
+    "code": "AX2-03",
+    "name": "Ravager",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 2
+  },
+  {
+    "code": "AX2-04",
+    "name": "Ossuary",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 3
+  },
+  {
+    "code": "AX2-05",
+    "name": "Twin skull",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 4
+  },
+  {
+    "code": "AX2-06",
+    "name": "Warden spine",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 5
+  },
+  {
+    "code": "AX2-07",
+    "name": "Hooked moon",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 6
+  },
+  {
+    "code": "AX2-08",
+    "name": "Reaper wings",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 7
+  },
+  {
+    "code": "AX2-09",
+    "name": "Amber fang",
+    "slot": "Prop",
+    "group": "Horror · Axes",
+    "sheet": "axes_2",
+    "cell": 8
+  },
+  {
+    "code": "AX3-01",
+    "name": "Plasma crescent",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 0
+  },
+  {
+    "code": "AX3-02",
+    "name": "Blazing dusk",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 1
+  },
+  {
+    "code": "AX3-03",
+    "name": "Thermal sun",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 2
+  },
+  {
+    "code": "AX3-04",
+    "name": "Polar giant",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 3
+  },
+  {
+    "code": "AX3-05",
+    "name": "Twin novas",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 4
+  },
+  {
+    "code": "AX3-06",
+    "name": "Arc sentinel",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 5
+  },
+  {
+    "code": "AX3-07",
+    "name": "Fire crest",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 6
+  },
+  {
+    "code": "AX3-08",
+    "name": "Plasma wings",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 7
+  },
+  {
+    "code": "AX3-09",
+    "name": "Azure charm",
+    "slot": "Prop",
+    "group": "Sci-fi · Axes",
+    "sheet": "axes_3",
+    "cell": 8
+  },
+  {
+    "code": "ST1-01",
+    "name": "Royal spear",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 0
+  },
+  {
+    "code": "ST1-02",
+    "name": "Forest sentinel",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 1
+  },
+  {
+    "code": "ST1-03",
+    "name": "Dawn lance",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 2
+  },
+  {
+    "code": "ST1-04",
+    "name": "Arcane staff",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 3
+  },
+  {
+    "code": "ST1-05",
+    "name": "Elderwood staff",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 4
+  },
+  {
+    "code": "ST1-06",
+    "name": "Runic staff",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 5
+  },
+  {
+    "code": "ST1-07",
+    "name": "Silver lily",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 6
+  },
+  {
+    "code": "ST1-08",
+    "name": "Crystal knot",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 7
+  },
+  {
+    "code": "ST1-09",
+    "name": "Sable thorn",
+    "slot": "Prop",
+    "group": "Hero · Spears & staves",
+    "sheet": "spears_and_staves_1",
+    "cell": 8
+  },
+  {
+    "code": "ST2-01",
+    "name": "Spinal spear",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 0
+  },
+  {
+    "code": "ST2-02",
+    "name": "Barbed ivory",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 1
+  },
+  {
+    "code": "ST2-03",
+    "name": "Trident of echoes",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 2
+  },
+  {
+    "code": "ST2-04",
+    "name": "Oracle eye",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 3
+  },
+  {
+    "code": "ST2-05",
+    "name": "Skull staff",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 4
+  },
+  {
+    "code": "ST2-06",
+    "name": "Thorns of dusk",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 5
+  },
+  {
+    "code": "ST2-07",
+    "name": "Pale thistle",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 6
+  },
+  {
+    "code": "ST2-08",
+    "name": "Waking eye",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 7
+  },
+  {
+    "code": "ST2-09",
+    "name": "Tomb thorn",
+    "slot": "Prop",
+    "group": "Horror · Spears & staves",
+    "sheet": "spears_and_staves_2",
+    "cell": 8
+  },
+  {
+    "code": "ST3-01",
+    "name": "Arc spear",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 0
+  },
+  {
+    "code": "ST3-02",
+    "name": "Magnetic comet",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 1
+  },
+  {
+    "code": "ST3-03",
+    "name": "Prism trident",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 2
+  },
+  {
+    "code": "ST3-04",
+    "name": "Plasma staff",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 3
+  },
+  {
+    "code": "ST3-05",
+    "name": "Gravity staff",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 4
+  },
+  {
+    "code": "ST3-06",
+    "name": "Rune circuit",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 5
+  },
+  {
+    "code": "ST3-07",
+    "name": "Starlight crest",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 6
+  },
+  {
+    "code": "ST3-08",
+    "name": "Plasma nexus",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 7
+  },
+  {
+    "code": "ST3-09",
+    "name": "Ground star",
+    "slot": "Prop",
+    "group": "Sci-fi · Spears & staves",
+    "sheet": "spears_and_staves_3",
+    "cell": 8
+  },
+  {
+    "code": "BW1-01",
+    "name": "Hearth bow",
+    "slot": "Prop",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 0
+  },
+  {
+    "code": "BW1-02",
+    "name": "Elven longbow",
+    "slot": "Prop",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 1
+  },
+  {
+    "code": "BW1-03",
+    "name": "Ironweb bow",
+    "slot": "Prop",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 2
+  },
+  {
+    "code": "BW1-04",
+    "name": "Travel quiver",
+    "slot": "Quiver",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 3
+  },
+  {
+    "code": "BW1-05",
+    "name": "Scout quiver",
+    "slot": "Quiver",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 4
+  },
+  {
+    "code": "BW1-06",
+    "name": "Iron quiver",
+    "slot": "Quiver",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 5
+  },
+  {
+    "code": "BW1-07",
+    "name": "Hawk feather",
+    "slot": "Prop",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 6
+  },
+  {
+    "code": "BW1-08",
+    "name": "Swallow feather",
+    "slot": "Prop",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 7
+  },
+  {
+    "code": "BW1-09",
+    "name": "Silver trio",
+    "slot": "Prop",
+    "group": "Hero · Archery",
+    "sheet": "bow_arrow_quiver_1",
+    "cell": 8
+  },
+  {
+    "code": "BW2-01",
+    "name": "Bone bow",
+    "slot": "Prop",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 0
+  },
+  {
+    "code": "BW2-02",
+    "name": "Wraith longbow",
+    "slot": "Prop",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 1
+  },
+  {
+    "code": "BW2-03",
+    "name": "Thorn bow",
+    "slot": "Prop",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 2
+  },
+  {
+    "code": "BW2-04",
+    "name": "Rib quiver",
+    "slot": "Quiver",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 3
+  },
+  {
+    "code": "BW2-05",
+    "name": "Relic quiver",
+    "slot": "Quiver",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 4
+  },
+  {
+    "code": "BW2-06",
+    "name": "Oath quiver",
+    "slot": "Quiver",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 5
+  },
+  {
+    "code": "BW2-07",
+    "name": "Ivory feather",
+    "slot": "Prop",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 6
+  },
+  {
+    "code": "BW2-08",
+    "name": "Cinder feather",
+    "slot": "Prop",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 7
+  },
+  {
+    "code": "BW2-09",
+    "name": "Thorn trio",
+    "slot": "Prop",
+    "group": "Horror · Archery",
+    "sheet": "bow_arrow_quiver_2",
+    "cell": 8
+  },
+  {
+    "code": "BW3-01",
+    "name": "Plasma bow",
+    "slot": "Prop",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 0
+  },
+  {
+    "code": "BW3-02",
+    "name": "Photon longbow",
+    "slot": "Prop",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 1
+  },
+  {
+    "code": "BW3-03",
+    "name": "Orbit bow",
+    "slot": "Prop",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 2
+  },
+  {
+    "code": "BW3-04",
+    "name": "Beacon quiver",
+    "slot": "Quiver",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 3
+  },
+  {
+    "code": "BW3-05",
+    "name": "Pulse quiver",
+    "slot": "Quiver",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 4
+  },
+  {
+    "code": "BW3-06",
+    "name": "Vector quiver",
+    "slot": "Quiver",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 5
+  },
+  {
+    "code": "BW3-07",
+    "name": "Pulse feather",
+    "slot": "Prop",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 6
+  },
+  {
+    "code": "BW3-08",
+    "name": "Ion feather",
+    "slot": "Prop",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 7
+  },
+  {
+    "code": "BW3-09",
+    "name": "Stellar trio",
+    "slot": "Prop",
+    "group": "Sci-fi · Archery",
+    "sheet": "bow_arrow_quiver_3",
+    "cell": 8
+  },
+  {
+    "code": "FX1-01",
+    "name": "Night spark",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 0
+  },
+  {
+    "code": "FX1-02",
+    "name": "Silver halo",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 1
+  },
+  {
+    "code": "FX1-03",
+    "name": "Slate sprite",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 2
+  },
+  {
+    "code": "FX1-04",
+    "name": "Iron comet",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 3
+  },
+  {
+    "code": "FX1-05",
+    "name": "Dusk breaker",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 4
+  },
+  {
+    "code": "FX1-06",
+    "name": "Shadow fin",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 5
+  },
+  {
+    "code": "FX1-07",
+    "name": "Midnight eclipse",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 6
+  },
+  {
+    "code": "FX1-08",
+    "name": "Grey meteor",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 7
+  },
+  {
+    "code": "FX1-09",
+    "name": "Onyx titan",
+    "slot": "Prop",
+    "group": "Hero · Blasters",
+    "sheet": "guns_1",
+    "cell": 8
+  },
+  {
+    "code": "FX2-01",
+    "name": "Fanged spark",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 0
+  },
+  {
+    "code": "FX2-02",
+    "name": "Ivory halo",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 1
+  },
+  {
+    "code": "FX2-03",
+    "name": "Parasite",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 2
+  },
+  {
+    "code": "FX2-04",
+    "name": "Seer comet",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 3
+  },
+  {
+    "code": "FX2-05",
+    "name": "Grim eclipse",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 4
+  },
+  {
+    "code": "FX2-06",
+    "name": "Living fin",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 5
+  },
+  {
+    "code": "FX2-07",
+    "name": "Bone meteor",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 6
+  },
+  {
+    "code": "FX2-08",
+    "name": "Hex breaker",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 7
+  },
+  {
+    "code": "FX2-09",
+    "name": "Watcher titan",
+    "slot": "Prop",
+    "group": "Horror · Blasters",
+    "sheet": "guns_2",
+    "cell": 8
+  },
+  {
+    "code": "FX3-01",
+    "name": "Plasma spark",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 0
+  },
+  {
+    "code": "FX3-02",
+    "name": "Ion halo",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 1
+  },
+  {
+    "code": "FX3-03",
+    "name": "Laser sprite",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 2
+  },
+  {
+    "code": "FX3-04",
+    "name": "Flux comet",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 3
+  },
+  {
+    "code": "FX3-05",
+    "name": "Nova breaker",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 4
+  },
+  {
+    "code": "FX3-06",
+    "name": "Pulse fin",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 5
+  },
+  {
+    "code": "FX3-07",
+    "name": "Beam eclipse",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 6
+  },
+  {
+    "code": "FX3-08",
+    "name": "Aurora meteor",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 7
+  },
+  {
+    "code": "FX3-09",
+    "name": "Magnetic titan",
+    "slot": "Prop",
+    "group": "Sci-fi · Blasters",
+    "sheet": "guns_3",
+    "cell": 8
+  },
+  {
+    "code": "GE1-01",
+    "name": "Pilgrim scabbard",
+    "slot": "Sheath",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 0
+  },
+  {
+    "code": "GE1-02",
+    "name": "Giant sheath",
+    "slot": "Sheath",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 1
+  },
+  {
+    "code": "GE1-03",
+    "name": "Scout sheath",
+    "slot": "Sheath",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 2
+  },
+  {
+    "code": "GE1-04",
+    "name": "Adventurer belt",
+    "slot": "GearBelt",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 3
+  },
+  {
+    "code": "GE1-05",
+    "name": "Pathfinder harness",
+    "slot": "Harness",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 4
+  },
+  {
+    "code": "GE1-06",
+    "name": "Canvas belt",
+    "slot": "GearBelt",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 5
+  },
+  {
+    "code": "GE1-07",
+    "name": "Wayfarer pouch",
+    "slot": "Pouch",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 6
+  },
+  {
+    "code": "GE1-08",
+    "name": "Tanner twin pouches",
+    "slot": "Pouch",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 7
+  },
+  {
+    "code": "GE1-09",
+    "name": "Courier satchel",
+    "slot": "Pouch",
+    "group": "Hero · Travel gear",
+    "sheet": "scabbards_belts_pouches_1",
+    "cell": 8
+  },
+  {
+    "code": "GE2-01",
+    "name": "Bone scabbard",
+    "slot": "Sheath",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 0
+  },
+  {
+    "code": "GE2-02",
+    "name": "Flayed sheath",
+    "slot": "Sheath",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 1
+  },
+  {
+    "code": "GE2-03",
+    "name": "Sinew sheath",
+    "slot": "Sheath",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 2
+  },
+  {
+    "code": "GE2-04",
+    "name": "Stitched belt",
+    "slot": "GearBelt",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 3
+  },
+  {
+    "code": "GE2-05",
+    "name": "Rib harness",
+    "slot": "Harness",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 4
+  },
+  {
+    "code": "GE2-06",
+    "name": "Spinal belt",
+    "slot": "GearBelt",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 5
+  },
+  {
+    "code": "GE2-07",
+    "name": "Toothy pouch",
+    "slot": "Pouch",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 6
+  },
+  {
+    "code": "GE2-08",
+    "name": "Bone twin pouches",
+    "slot": "Pouch",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 7
+  },
+  {
+    "code": "GE2-09",
+    "name": "Relic satchel",
+    "slot": "Pouch",
+    "group": "Horror · Travel gear",
+    "sheet": "scabbards_belts_pouches_2",
+    "cell": 8
+  },
+  {
+    "code": "GE3-01",
+    "name": "Magnetic scabbard",
+    "slot": "Sheath",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 0
+  },
+  {
+    "code": "GE3-02",
+    "name": "Orbit sheath",
+    "slot": "Sheath",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 1
+  },
+  {
+    "code": "GE3-03",
+    "name": "Vector sheath",
+    "slot": "Sheath",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 2
+  },
+  {
+    "code": "GE3-04",
+    "name": "Modular belt",
+    "slot": "GearBelt",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 3
+  },
+  {
+    "code": "GE3-05",
+    "name": "Exo harness",
+    "slot": "Harness",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 4
+  },
+  {
+    "code": "GE3-06",
+    "name": "Carbon belt",
+    "slot": "GearBelt",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 5
+  },
+  {
+    "code": "GE3-07",
+    "name": "Power cell pouch",
+    "slot": "Pouch",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 6
+  },
+  {
+    "code": "GE3-08",
+    "name": "Tech twin pouches",
+    "slot": "Pouch",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 7
+  },
+  {
+    "code": "GE3-09",
+    "name": "Transit satchel",
+    "slot": "Pouch",
+    "group": "Sci-fi · Travel gear",
+    "sheet": "scabbards_belts_pouches_3",
+    "cell": 8
+  }
+]

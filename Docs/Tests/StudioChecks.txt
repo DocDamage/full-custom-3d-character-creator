@@ -1,0 +1,62 @@
+Viewport [702, 763]
+Realistic
+Anime
+SuperheroComic
+HandPainted
+NoirInk
+Manga
+Cartoon
+DarkFantasy
+Watercolor
+Clay
+RetroPS1
+PASS eleven styles on one walking frame. Exact baseline and scarlet save restored.
+Pick Detail · Samurai Belt / Front knot
+PASS pick, select, color, clear, undo, redo, one history item per drag and cross-style memory
+PASS two independent irises, lining, whole cape, clasp exclusion, right wing, dormancy and restore
+PASS male styles across detail levels 0–3
+Female 1837 mesh sections so far; 2534 active mask IDs
+Male 3651 mesh sections so far; 2733 active mask IDs
+Unseen 0 []
+PASS 280 head presets, 180 hair, cloak and wing designs, 246 vault designs. 324 mounted props across two profiles, including 252 hand attachments at four walk times each.
+PASS 60 wing pairs and 30 tails, 1307 joints, 794947 weighted vertices, 3921 seamless tracks. Smallest sampled peak excursion 5.61 cm. Neutral return, mirrored wing, mount, body and independent playback checks passed.
+30 native tail paths verified.
+PASS portable C++ attachment motion for 90 GLBs, 150 articulated components, 794947 weighted vertices. Finite positions and normals, full pose reset.
+PASS catalog validation, profile support, ranges, slots, coverage and conflicts
+PASS canonical round trip, keys, every truncation, 10000 seeded byte mutations
+PASS maximum-size supported preset and above-limit rejection
+PASS schema and catalog migration, rename, retire, initialization and rollback
+PASS session edits, locks, undo/redo, resets and 1000 seeded round trips
+PASS queue coalescing, stale callbacks, failures and 10 cycles of 50 swaps
+PASS LFU/LRU cache, pinning, eviction, overflow and 10000 bounded inserts
+PASS 36757 checks (portable C++ only)
+PASS portable reader decoded all 180 GLB files, 5675550 triangles, tested normals, pivots, truncation and invalid header rejection
+PASS style selection, hood, helmet, hair, setting dependencies and undo on both profiles
+PASS 120 browser saves parsed and re-encoded byte-for-byte by C++
+PASS 222 mounted accessories and 596794 triangles
+PASS byte equality on 503 JS to C++ vault saves, slot validation, conflict handling and undo
+PASS strict validation, 2130 truncations, independent avatars, undo/redo, dormant choices, stale callbacks and cache keys
+PASS 11 styles, 768 longest IDs and all tweaks in 36860 bytes, migrated catalog 4, strict malformed inputs and same-seed draws, exact JS → C++ → JS bytes
+Waiting for the editor
+Editor ready
+Loaded
+Exporting unreal
+CL_Aeriel_Unreal.glb 187 bones, 167145 triangles, 5 embedded images
+Exporting mixamo
+Mixamo OBJ 27631 vertices, width / height 0.9569857336189482
+Exporting godot
+CL_Armor_Godot.glb 163 bones, 68395 triangles, 5 embedded images
+PASS offline export of fitted characters, kit ZIP, rigging, clip switch, T pose and profile changes
+PASS CL_Aeriel_Unity.glb 187 joints, 2 actions
+PASS CL_Aeriel_Unreal.glb 187 joints, 2 actions
+PASS CL_Armor_Godot.glb 163 joints, 0 actions
+PASS SK_CL_Aeriel_Unity.fbx 187 joints, 2 actions
+PASS A_Female_Idle_Armature.fbx 187 joints, 1 actions
+PASS A_Female_Walk_Armature.fbx 187 joints, 1 actions
+PASS SK_CL_Aeriel_Unreal.fbx 187 joints, 0 actions
+PASS CL_Aeriel_Mixamo_T.obj [1.5214029550552368, 1.5897865295410156, 0.2985335886478424]
+PASS catalog, native controls, heads and shader definitions match source data
+PASS 19 pins and standalone HLSL fragment shader, 15744 SPIR-V bytes
+Godot 4.7.2 imported the equipped GLB, 187 joints, 18 mesh pieces, Idle and Walk.
+The Windows-only build audit could not run here. Unreal, Unity, Mixamo service, Windows launcher and target hardware performance remain unverified.
+The separate animation proof uses the same rigs with simplified lighting in a reduced scene.

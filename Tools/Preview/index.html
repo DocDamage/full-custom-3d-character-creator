@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Character Lab · Fit Studio · Shaders, motion &amp; export</title>
+<style>/*CSS*/</style></head>
+<body>
+<header>
+<div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m16 2 13 7v14l-13 7-13-7V9zM3 9l13 7 13-7M16 16v14M9 12v8l7 4 7-4v-8M10 6l13 7"/></svg><span>Character Lab</span></div>
+<div class="crumb">STUDIO &nbsp; / &nbsp; <b id="family">FEMALE</b></div>
+<div class="fill"></div><span role="status" id="status">Opening studio…</span>
+<button id="open">Open preset</button><input type="file" accept=".hcc" hidden id="file">
+<button id="export">Export 3D</button>
+<button class="primary" id="save" aria-label="Save preset">Save preset <span>↓</span></button>
+</header>
+<main>
+<aside id="left">
+<h4>Body profile</h4>
+<div class="switch" id="profiles"><button>Female</button><button>Male</button></div>
+<h4>Customize</h4>
+<nav id="menu"></nav>
+<div class="fill"></div>
+<div class="lower"><label for="fit">Fit reference</label>
+<select id="fit"><option disabled>Custom</option><option>Average</option><option>Slim</option><option>Athletic</option><option>Muscular</option><option>Heavy</option><option>Broad</option></select>
+</div>
+</aside>
+<section id="stage">
+<div class="switch floating" id="views"><button>Full body</button><button>Chest</button><button>Rear view</button><button>Face</button><button>Isometric</button></div>
+<div id="angles" class="switch"><button title="Face forward">Front</button><button>Side</button><button>Back</button></div>
+<button id="snapshot" title="Download a PNG of the current view" aria-label="Save image"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 7h4l2-3h6l2 3h4v13H3z"/><circle cx="12" cy="13" r="4"/></svg></button>
+<details id="display"><summary title="Mesh detail, shape protection and cape">LOD <b id="level">0</b></summary>
+<div><label for="lod">Mesh detail</label><select id="lod"><option value="auto">Auto</option><option value="0">0 · Full</option><option value="1">1 · High</option><option value="2">2 · Medium</option><option value="3">3 · Low</option></select>
+<small id="triangleCount"></small>
+<label title="Reduce combined shape weights if triangles would reverse. Presets keep your requested values."><input type="checkbox" id="guard" checked> Guard extreme shapes</label>
+<label title="Equip the cape and select Idle or Walk"><input type="checkbox" id="cloth" checked> Simulate cape</label>
+</div></details>
+<span id="guardBadge" hidden title="The preview reduced the combined deformation to prevent folded triangles. Your saved values are unchanged."></span>
+<div id="loading"><span></span>Loading anatomy</div>
+<div class="reveal" id="compareBadge" hidden>Saved state</div>
+<span id="pickBadge" hidden></span>
+<div id="below">
+<div class="switch" id="motion"><button class="sel">Rest</button><button>Idle</button><button>Walk</button></div>
+<button id="light" title="Switch studio lighting">☼ &nbsp;Studio</button>
+<button id="wire" title="Toggle wireframe">Mesh</button>
+</div></section>
+<aside id="right">
+<div class="row"><h2 id="category"></h2><div class="fill"></div><button class="quiet" id="resetCat">Reset</button></div>
+<input id="search" type="search" placeholder="Search controls" aria-label="Search all controls">
+<div id="jump" role="group" aria-label="Jump to body section" hidden></div>
+<div id="tip">Fine near the center · Extreme at the ends</div>
+<div id="neckline" hidden>Daywear has a lower neckline for viewing cleavage.
+<button id="wearDay">Wear Daywear</button></div>
+<div id="depth" class="switch"><button>Basic</button><button>Advanced</button></div>
+<div id="headTools" hidden>
+  <div class="row"><select id="headGroup" aria-label="Head group"></select><output id="headCount"></output></div>
+  <input type="search" id="headQuery" placeholder="Find a head by code or group" aria-label="Find a head by code or group">
+  <div class="row" id="headFocus"><span id="headTitle"></span><button id="headHair">Hair</button></div>
+</div>
+<div id="styleTools" hidden></div>
+<div id="controls"></div>
+<div class="lower"><div class="row"><label for="seed">Seed</label><input id="seed" type="number" value="42" min="0" max="4294967295" step="1"><button id="roll">Randomize</button></div></div>
+</aside>
+</main>
+<footer><button id="undo" aria-label="Undo" title="Ctrl Z">↶ &nbsp;Undo</button><button id="redo" aria-label="Redo" title="Ctrl Shift Z">↷ &nbsp;Redo</button><button id="compare">Compare</button>
+<span class="fill hint">Drag to orbit &nbsp; · &nbsp; Scroll to zoom &nbsp; · &nbsp; Right drag to pan</span>
+<button id="reset">Reset all</button><label for="name">Preset</label><input id="name" maxlength="64" value="Hero" spellcheck="false">
+</footer>
+<dialog id="chartRef"><form method="dialog"><div class="row"><strong id="chartTitle"></strong><span class="fill"></span><button>Close</button></div></form><img alt="Original 20-step front and rear proportion reference"></dialog>
+<noscript>JavaScript and WebGL 2 are required. Open this file in a current desktop browser.</noscript>
+<!--LICENSE-->
+<script>/*DATA*/</script><script>/*LOGIC*/</script></body></html>

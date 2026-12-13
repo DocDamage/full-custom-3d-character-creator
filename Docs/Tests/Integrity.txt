@@ -1,0 +1,20 @@
+Verified SHA-256 for 1503 manifest entries
+Verified HCC 2 catalog 5, 11 shader styles and 2733 unique targets
+Verified catalog 3 to 4 changes, 280 unique heads and complete coverage of five sheets
+PASS 57 FBX bindings, 800 chart combinations, 56400 rest checks and 9396 motion checks
+PASS 246 designs on 48 source sheets, 261 GLBs with native payloads and both fitting fields
+Male verified Dawnwarden master, 9 armor FBX files, fit keys and 3 finishes
+Male verified collection master, 8 armor FBX files, fit keys and palettes
+Male verified 201 rear size positions and 603 garment checks
+Male verified 400 pairs, 3600 regional bounds, sportswear FBX, armor and clothing reports
+Male combined stress cases with turned triangles 185
+Male verified 4 original meshes, 2 motion files, 6 fit references and declared body channels
+Female verified Dawnwarden master, 9 armor FBX files, fit keys and 3 finishes
+Female verified collection master, 21 armor FBX files, fit keys and palettes
+Female verified 201 rear size positions and 603 garment checks
+Female verified 400 pairs, 3600 regional bounds, sportswear FBX, armor and clothing reports
+Female combined stress cases with turned triangles 216
+Female verified 4 original meshes, 2 motion files, 6 fit references and declared body channels
+Animated garment contacts by shape test (known limitation) {'samples': 756, 'neutral': 8, 'heavy': 108, 'lean': 54, 'slimReference': 52, 'heavyReference': 0, 'massMin': 108, 'massMax': 108}
+PASS project descriptors, Python syntax and static runtime dependency screen
+Unreal compilation, import and Windows packaging require the installed toolchain.

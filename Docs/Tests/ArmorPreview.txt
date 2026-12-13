@@ -1,0 +1,3 @@
+Female pixels changed on toggle {'Head': 2187, 'Shoulders': 3963, 'Chest': 9263, 'Hands': 3354, 'Legs': 14001, 'Belt': 8524, 'Feet': 29428, 'Cape': 45767, 'BackGear': 2398}
+Male pixels changed on toggle {'Head': 2216, 'Shoulders': 4059, 'Chest': 9638, 'Hands': 3837, 'Legs': 13382, 'Belt': 8422, 'Feet': 27507, 'Cape': 45634, 'BackGear': 2401}
+PASS both profiles, 18 rendered changes, finishes, 6-piece edits, history, save/reopen, invalid gear, motion selection, references, catalogs 1-3, offline operation

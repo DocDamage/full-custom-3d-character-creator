@@ -1,0 +1,86 @@
+PASS PowerShell 7.4.19 parsed Tools/Build.ps1 and verified 57 source mesh digests on Linux.
++ g++ -std=c++20 -O2 -Wall -Wextra -Werror -pedantic -fno-exceptions -fno-rtti -IPlugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public Tests/Matrix.cpp -o /tmp/hccMatrix_Matrix
++ /tmp/hccMatrix_Matrix
+PASS Female 1600 armor and chart combinations, layer changes and preset round trips
+PASS Female 400 distinct pairs in both edit orders, exact presets, custom edits, history, profile switch and wardrobe masks
+PASS Male 800 armor and chart combinations, layer changes and preset round trips
+PASS Male 400 distinct pairs in both edit orders, exact presets, custom edits, history, profile switch and wardrobe masks
+PASS 800 native size combinations
+PASS catalog validation, profile support, ranges, slots, coverage and conflicts
+PASS canonical round trip, keys, every truncation, 10000 seeded byte mutations
+PASS maximum-size supported preset and above-limit rejection
+PASS schema and catalog migration, rename, retire, initialization and rollback
+PASS session edits, locks, undo/redo, resets and 1000 seeded round trips
+PASS queue coalescing, stale callbacks, failures and 10 cycles of 50 swaps
+PASS LFU/LRU cache, pinning, eviction, overflow and 10000 bounded inserts
+PASS 36757 checks (portable C++ only)
+PASS Female 2001 Beauty positions, regional controls and camera landmarks
+PASS Female signed controls, 132 shape weights, combinations, stature, history and catalog 1/2 migration
+PASS Female 512 armor combinations x 3 finishes, hair, layering, history and strict presets
+PASS Female 448 collection subsets, profile restrictions, mixed gear, tints and undo
+PASS Female catalog controls, equipment and 6 fit recipes
+PASS Male 2001 Beauty positions, regional controls and camera landmarks
+PASS Male signed controls, 132 shape weights, combinations, stature, history and catalog 1/2 migration
+PASS Male 512 armor combinations x 3 finishes, hair, layering, history and strict presets
+PASS Male 256 collection subsets, profile restrictions, mixed gear, tints and undo
+PASS Male catalog controls, equipment and 6 fit recipes
+PASS Presets/Female_Athletic.hcc (Female)
+PASS Presets/Female_Average.hcc (Female)
+PASS Presets/Female_Broad.hcc (Female)
+PASS Presets/Female_Heavy.hcc (Female)
+PASS Presets/Female_Muscular.hcc (Female)
+PASS Presets/Female_Slim.hcc (Female)
+PASS Presets/Male_Athletic.hcc (Male)
+PASS Presets/Male_Average.hcc (Male)
+PASS Presets/Male_Broad.hcc (Male)
+PASS Presets/Male_Heavy.hcc (Male)
+PASS Presets/Male_Muscular.hcc (Male)
+PASS Presets/Male_Slim.hcc (Male)
+PASS Examples/Look_Female_Caricature.hcc (Female)
+PASS Examples/Look_Female_Dawnwarden.hcc (Female)
+PASS Examples/Look_Female_Ember.hcc (Female)
+PASS Examples/Look_Female_Sculpt.hcc (Female)
+PASS Examples/Look_Male_Caricature.hcc (Male)
+PASS Examples/Look_Male_Dawnwarden.hcc (Male)
+PASS Examples/Look_Male_Ember.hcc (Male)
+PASS Examples/Look_Male_Sculpt.hcc (Male)
+PASS Tests/Legacy_Travel.hcc (Male, migrated)
+PASS Tests/Look_Travel.hcc (Male)
+PASS Tests/Sizing_Travel.hcc (Male, migrated)
+PASS Female 2001 Beauty positions, regional controls and camera landmarks
+PASS Female signed controls, 132 shape weights, combinations, stature, history and catalog 1/2 migration
+PASS Female 512 armor combinations x 3 finishes, hair, layering, history and strict presets
+PASS Female 448 collection subsets, profile restrictions, mixed gear, tints and undo
+PASS Female catalog controls, equipment and 6 fit recipes
+PASS Male 2001 Beauty positions, regional controls and camera landmarks
+PASS Male signed controls, 132 shape weights, combinations, stature, history and catalog 1/2 migration
+PASS Male 512 armor combinations x 3 finishes, hair, layering, history and strict presets
+PASS Male 256 collection subsets, profile restrictions, mixed gear, tints and undo
+PASS Male catalog controls, equipment and 6 fit recipes
+PASS Examples/Look_Female_Caricature.hcc (Female)
+PASS Examples/Look_Female_Dawnwarden.hcc (Female)
+PASS Examples/Look_Female_Ember.hcc (Female)
+PASS Examples/Look_Female_Mirror.hcc (Female)
+PASS Examples/Look_Female_Obsidian.hcc (Female)
+PASS Examples/Look_Female_Samurai.hcc (Female)
+PASS Examples/Look_Female_Sculpt.hcc (Female)
+PASS Examples/Look_Male_Caricature.hcc (Male)
+PASS Examples/Look_Male_Dawnwarden.hcc (Male)
+PASS Examples/Look_Male_Ember.hcc (Male)
+PASS Examples/Look_Male_Samurai.hcc (Male)
+PASS Examples/Look_Male_Sculpt.hcc (Male)
+PASS Presets/Female_Athletic.hcc (Female)
+PASS Presets/Female_Average.hcc (Female)
+PASS Presets/Female_Broad.hcc (Female)
+PASS Presets/Female_Heavy.hcc (Female)
+PASS Presets/Female_Muscular.hcc (Female)
+PASS Presets/Female_Slim.hcc (Female)
+PASS Presets/Male_Athletic.hcc (Male)
+PASS Presets/Male_Average.hcc (Male)
+PASS Presets/Male_Broad.hcc (Male)
+PASS Presets/Male_Heavy.hcc (Male)
+PASS Presets/Male_Muscular.hcc (Male)
+PASS Presets/Male_Slim.hcc (Male)
+PASS Tests/Legacy_Travel.hcc (Male, migrated)
+PASS Tests/Look_Travel.hcc (Male)
+PASS Tests/Sizing_Travel.hcc (Male, migrated)

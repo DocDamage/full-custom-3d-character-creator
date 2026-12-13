@@ -1,0 +1,5 @@
+Loaded offline app
+Hair and gallery controls passed
+Capes rendered
+Wings rendered
+PASS offline gallery filters, dye, source turnaround, profile switch, hood, armor, wings, undo/redo, save/reopen, motion controls and combined edits.

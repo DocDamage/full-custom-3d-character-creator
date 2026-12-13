@@ -1,0 +1,12 @@
+{
+ "Male": {
+  "masterSha256": "666d86a5e4d11dd4d5f83018d960cceb8d2b27845bf4ba46399379e78ae83aae",
+  "checked": 6,
+  "overlaps": []
+ },
+ "Female": {
+  "masterSha256": "c2077200a0d5c05807afc50108eda7d2eafabdaab951af1abcb4eba092fe8332",
+  "checked": 6,
+  "overlaps": []
+ }
+}

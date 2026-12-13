@@ -1,0 +1,3 @@
+PASS concurrent Flap and Wag in Walk and Rest, 119 distinct tracks and selective stopping.
+PASS 60 wing pairs and 30 tails, 1307 joints, 794947 weighted vertices, 3921 seamless tracks. Smallest sampled peak excursion 5.61 cm. Neutral return, mirrored wing, mount, body and independent playback checks passed.
+PASS portable C++ attachment motion for 90 GLBs, 150 articulated components, 794947 weighted vertices. Finite positions and normals, full pose reset.

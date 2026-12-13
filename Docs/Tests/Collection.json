@@ -1,0 +1,2403 @@
+{
+  "blender": "4.3.2",
+  "scope": "Blender source and FBX measurements. Combined stress cases include opposing keys. Contact samples use the neutral body and trail leather on the editable rig. Skin excludes SkinCovered. Counts include contacts under trim and exclude armor-to-armor contacts. They do not establish visible clipping or Unreal compatibility.",
+  "profiles": {
+    "Male": {
+      "masterSha256": "baeb4e422550c6b4959bcf2963ad7d4897a473252013dbc7612f67136ae01654",
+      "sourceSha256": "666d86a5e4d11dd4d5f83018d960cceb8d2b27845bf4ba46399379e78ae83aae",
+      "bones": 163,
+      "isolatedEndpoints": 281,
+      "parts": {
+        "SamuraiHead": {
+          "sha256": "e1c7539fb92e6cc1a5523471ff5142a5e5c33c977c0e6cf3dfa893ac27843dea",
+          "vertices": 4852,
+          "triangles": 7890,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiIvory",
+            "SamuraiCord"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 1.33514404296875e-05,
+          "isolatedEndpoints": 16,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiShoulders": {
+          "sha256": "db4ab4cb693d26edba0d0e3297c8f948b2a99bf3a223ce0aebb4f82788265efc",
+          "vertices": 3974,
+          "triangles": 5352,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiIvory",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 1.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0001373291015625,
+          "isolatedEndpoints": 48,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiChest": {
+          "sha256": "2e96541c966a163763ba25e08bafcb7e4258bc08df69c4cc3a841ed3972dc5d8",
+          "vertices": 5343,
+          "triangles": 7872,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiCord"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.00011444091796875,
+          "isolatedEndpoints": 68,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiBackGear": {
+          "sha256": "42f6288c134e92b1f7550b7d6cead2d7e4a142cd01a0aa49299c0b1cab773dd5",
+          "vertices": 2008,
+          "triangles": 3468,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiWine"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 0,
+          "importStressCasesWithReversals": 0
+        },
+        "SamuraiHands": {
+          "sha256": "d2463dee1f7c6c32c5ee86b64b06e0a2c66c8e02f42569307d1b0b15966adbb8",
+          "vertices": 8086,
+          "triangles": 15864,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 50,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 3.0517578125e-05,
+          "isolatedEndpoints": 33,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiBelt": {
+          "sha256": "38a70bcecc0a17aeed1ea30d7e94f3a342e8cad0cc2f316ecb72c0cdc5dc9cbe",
+          "vertices": 5821,
+          "triangles": 7736,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiIvory",
+            "SamuraiWine",
+            "SamuraiCord"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 9.1552734375e-05,
+          "isolatedEndpoints": 47,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiLegs": {
+          "sha256": "3107598cbe6f5e0ad12f5ca463b658d3c5b897067d87cf50e48bad8083229777",
+          "vertices": 5228,
+          "triangles": 10024,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiIvory",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 10,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 6.866455078125e-05,
+          "isolatedEndpoints": 41,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        },
+        "SamuraiFeet": {
+          "sha256": "bd47d4f1b0acee97828b2cf99579e39118a5603dddc975c0d37f6ef019897832",
+          "vertices": 1792,
+          "triangles": 3568,
+          "materialSlots": [
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 34,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 0.001088857650756836,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        }
+      },
+      "contactSamples": {
+        "Rest": {
+          "frames": [
+            1
+          ],
+          "pairs": {
+            "SamuraiHead": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiShoulders": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiChest": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiBackGear": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiHands": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiBelt": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiLegs": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiFeet": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            }
+          }
+        },
+        "Idle": {
+          "frames": [
+            1,
+            13,
+            25,
+            37,
+            49,
+            61,
+            73,
+            85,
+            97
+          ],
+          "pairs": {
+            "SamuraiHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "Walk": {
+          "frames": [
+            1,
+            4,
+            8,
+            12,
+            16,
+            19,
+            23,
+            27,
+            31
+          ],
+          "pairs": {
+            "SamuraiHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Female": {
+      "masterSha256": "e68867bf15c0c7bbdd7e70192ace88e553c5ced38ab3e5bb46d8fe007f3a83df",
+      "sourceSha256": "c2077200a0d5c05807afc50108eda7d2eafabdaab951af1abcb4eba092fe8332",
+      "bones": 163,
+      "isolatedEndpoints": 845,
+      "parts": {
+        "SamuraiHead": {
+          "sha256": "6f9f09cd46e7d50ece150dfd9ab86b2b6038f9339d750c896deca26489d6aba1",
+          "vertices": 4852,
+          "triangles": 7890,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiIvory",
+            "SamuraiCord"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 1.239776611328125e-05,
+          "isolatedEndpoints": 16,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiShoulders": {
+          "sha256": "1fd23b840e3290168a4e0d97786f3dfcbadf06cbb6065de0f1b89163486ccf3b",
+          "vertices": 3974,
+          "triangles": 5352,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiIvory",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 1.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0001220703125,
+          "isolatedEndpoints": 48,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "ObsidianShoulders": {
+          "sha256": "9ae0e6c9816320d470d7b041da6bc9396a4230a07cfe90da3b3312a853a90a10",
+          "vertices": 3862,
+          "triangles": 6812,
+          "materialSlots": [
+            "ObsidianSteel",
+            "ObsidianEdge",
+            "ObsidianGold",
+            "ObsidianLining"
+          ],
+          "weightedBones": 16,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0001220703125,
+          "isolatedEndpoints": 51,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "MirrorShoulders": {
+          "sha256": "d107b3e3a44f7d926f6a3d8a5fdf771a34cc3f6a655246d4871a2d8c3e63753e",
+          "vertices": 3862,
+          "triangles": 6812,
+          "materialSlots": [
+            "MirrorSteel",
+            "MirrorEdge",
+            "MirrorGold",
+            "MirrorLining"
+          ],
+          "weightedBones": 16,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0001220703125,
+          "isolatedEndpoints": 51,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "ObsidianCape": {
+          "sha256": "d23dc12c1211d7375652984c5d2c3823644a99829fbe3ab73503e1bcbeb64a38",
+          "vertices": 6154,
+          "triangles": 11392,
+          "materialSlots": [
+            "ObsidianLining",
+            "ObsidianSeam"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 1.9073486328125e-05,
+          "isolatedEndpoints": 48,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiChest": {
+          "sha256": "2a220f024fef16a4124ff5e1f7f9c80a4f34deeb4a937017dbc293708484fd89",
+          "vertices": 5343,
+          "triangles": 7872,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiCord"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 9.1552734375e-05,
+          "isolatedEndpoints": 68,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "ObsidianChest": {
+          "sha256": "8a9ca30767f18154d973f7cbbc1ffedbb67edce6502a98e8c7aa73b5a3258aa4",
+          "vertices": 8330,
+          "triangles": 15174,
+          "materialSlots": [
+            "ObsidianSteel",
+            "ObsidianEdge",
+            "ObsidianGold",
+            "ObsidianStud",
+            "ObsidianLining",
+            "ObsidianSeam"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 9.1552734375e-05,
+          "isolatedEndpoints": 72,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "MirrorChest": {
+          "sha256": "abbdffa6134f9b9d6baddbb7bf4fb66596b9820f572107ca513d939c4ca1c666",
+          "vertices": 8330,
+          "triangles": 15174,
+          "materialSlots": [
+            "MirrorSteel",
+            "MirrorEdge",
+            "MirrorGold",
+            "MirrorStud",
+            "MirrorLining",
+            "MirrorSeam"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 9.1552734375e-05,
+          "isolatedEndpoints": 72,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiBackGear": {
+          "sha256": "a05d61124adac90695f5f788bb778bc6b98714df528d44dd8e059c16e614bb58",
+          "vertices": 2008,
+          "triangles": 3468,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiWine"
+          ],
+          "weightedBones": 1,
+          "maxInfluences": 1,
+          "maxWeightSumError": 0.0,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 0.0,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 0,
+          "importStressCasesWithReversals": 0
+        },
+        "SamuraiHands": {
+          "sha256": "22d6849931bf3f1127403a37ab63630fbf792f59dc493bf6ef39d7b0f5bbbb65",
+          "vertices": 8092,
+          "triangles": 15872,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 53,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 1.52587890625e-05,
+          "isolatedEndpoints": 33,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 4,
+          "importStressCasesWithReversals": 4
+        },
+        "ObsidianHands": {
+          "sha256": "b0025b3e127375009dca550b740b67779a8e2565c156036286d93d0c67904221",
+          "vertices": 8096,
+          "triangles": 15872,
+          "materialSlots": [
+            "ObsidianSteel",
+            "ObsidianEdge",
+            "ObsidianGold",
+            "ObsidianHide",
+            "ObsidianStud",
+            "ObsidianLining",
+            "ObsidianSeam"
+          ],
+          "weightedBones": 53,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 3.4332275390625e-05,
+          "isolatedEndpoints": 33,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "MirrorHands": {
+          "sha256": "d60674461575f5ca8d4b2498f6e0db741165315a7fbccddf5c36983ed66cd44b",
+          "vertices": 8096,
+          "triangles": 15872,
+          "materialSlots": [
+            "MirrorSteel",
+            "MirrorEdge",
+            "MirrorGold",
+            "MirrorHide",
+            "MirrorStud",
+            "MirrorLining",
+            "MirrorSeam"
+          ],
+          "weightedBones": 53,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 3.4332275390625e-05,
+          "isolatedEndpoints": 33,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiBelt": {
+          "sha256": "f57c8a30a3b5f3339852ba5ab15c194fcd66f5ea2429fe553e8241764441b87d",
+          "vertices": 5821,
+          "triangles": 7736,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiIvory",
+            "SamuraiWine",
+            "SamuraiCord"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 8.392333984375e-05,
+          "isolatedEndpoints": 47,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "ObsidianBelt": {
+          "sha256": "3fb94a939a96a51c298a5c28d9722fa520428f98149afc4e0945fd9d8b529b22",
+          "vertices": 3992,
+          "triangles": 7000,
+          "materialSlots": [
+            "ObsidianSteel",
+            "ObsidianEdge",
+            "ObsidianGold",
+            "ObsidianQuilt",
+            "ObsidianHide",
+            "ObsidianStud",
+            "ObsidianLeather",
+            "ObsidianSeam"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 8.392333984375e-05,
+          "isolatedEndpoints": 47,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "MirrorBelt": {
+          "sha256": "439708cb00d8312aefdd5b26cb59169b4f536f16b59416577f2eeaca7a003a51",
+          "vertices": 3992,
+          "triangles": 7000,
+          "materialSlots": [
+            "MirrorSteel",
+            "MirrorEdge",
+            "MirrorGold",
+            "MirrorQuilt",
+            "MirrorHide",
+            "MirrorStud",
+            "MirrorLeather",
+            "MirrorSeam"
+          ],
+          "weightedBones": 3,
+          "maxInfluences": 2,
+          "maxWeightSumError": 3e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 8.392333984375e-05,
+          "isolatedEndpoints": 47,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiLegs": {
+          "sha256": "4572a975ac2b5d68f5e3ce204c77495457f7fd223a1c64222db0b09308f97061",
+          "vertices": 5228,
+          "triangles": 10024,
+          "materialSlots": [
+            "SamuraiLacquer",
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiIvory",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 13,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 5.7220458984375e-05,
+          "isolatedEndpoints": 41,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        },
+        "ObsidianLegs": {
+          "sha256": "77dd9e8c9901aea2d12e13ea2e186441101910c25645bf7d0f398b36d04655f7",
+          "vertices": 3700,
+          "triangles": 7216,
+          "materialSlots": [
+            "ObsidianSteel",
+            "ObsidianEdge",
+            "ObsidianGold",
+            "ObsidianHide",
+            "ObsidianStud",
+            "ObsidianLining",
+            "ObsidianLeather",
+            "ObsidianSeam"
+          ],
+          "weightedBones": 13,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 7.62939453125e-06,
+          "isolatedEndpoints": 41,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "MirrorLegs": {
+          "sha256": "8abb22ade7198475fcd361afad9cf32941f7a9cd91e09ab0737b95f8b4e96e78",
+          "vertices": 3700,
+          "triangles": 7216,
+          "materialSlots": [
+            "MirrorSteel",
+            "MirrorEdge",
+            "MirrorGold",
+            "MirrorHide",
+            "MirrorStud",
+            "MirrorLining",
+            "MirrorLeather",
+            "MirrorSeam"
+          ],
+          "weightedBones": 13,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 7.62939453125e-06,
+          "isolatedEndpoints": 41,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 5,
+          "importStressCasesWithReversals": 5
+        },
+        "SamuraiFeet": {
+          "sha256": "16a534afdaecf1e71cb2bddaad5bd1bfd9deb6225f293e399011a12a72f9681c",
+          "vertices": 1792,
+          "triangles": 3568,
+          "materialSlots": [
+            "SamuraiIron",
+            "SamuraiGold",
+            "SamuraiBraid",
+            "SamuraiHide",
+            "SamuraiSilk",
+            "SamuraiCord"
+          ],
+          "weightedBones": 34,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 1.9073486328125e-05,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 2,
+          "importStressCasesWithReversals": 2
+        },
+        "ObsidianFeet": {
+          "sha256": "5c9192eb76d6795879c711996790655fece2d6240be8cdc080fe1715e1841f85",
+          "vertices": 2044,
+          "triangles": 4064,
+          "materialSlots": [
+            "ObsidianSteel",
+            "ObsidianEdge",
+            "ObsidianStud",
+            "ObsidianLining",
+            "ObsidianLeather",
+            "ObsidianSeam"
+          ],
+          "weightedBones": 34,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 1.9073486328125e-05,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 4,
+          "importStressCasesWithReversals": 4
+        },
+        "MirrorFeet": {
+          "sha256": "d3a4807777b317d26d4fd503bd131478003d3e030c8c5252b17bd45b51a62c10",
+          "vertices": 2044,
+          "triangles": 4064,
+          "materialSlots": [
+            "MirrorSteel",
+            "MirrorEdge",
+            "MirrorStud",
+            "MirrorLining",
+            "MirrorLeather",
+            "MirrorSeam"
+          ],
+          "weightedBones": 34,
+          "maxInfluences": 4,
+          "maxWeightSumError": 4.5e-08,
+          "maxSkinWeightChange": 0.0,
+          "maxBindElementError": 6.103515625e-05,
+          "maxBasisOrShapeCoordinateErrorCm": 1.9073486328125e-05,
+          "isolatedEndpoints": 14,
+          "combinedStressCases": 5,
+          "sourceStressCasesWithReversals": 4,
+          "importStressCasesWithReversals": 4
+        }
+      },
+      "contactSamples": {
+        "Rest": {
+          "frames": [
+            1
+          ],
+          "pairs": {
+            "SamuraiHead": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiShoulders": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "ObsidianShoulders": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "MirrorShoulders": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "ObsidianCape": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiChest": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "ObsidianChest": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "MirrorChest": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiBackGear": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiHands": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "ObsidianHands": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "MirrorHands": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiBelt": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "ObsidianBelt": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "MirrorBelt": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiLegs": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "ObsidianLegs": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "MirrorLegs": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "SamuraiFeet": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "ObsidianFeet": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            },
+            "MirrorFeet": {
+              "skin": [
+                0
+              ],
+              "outfit": [
+                0
+              ]
+            }
+          }
+        },
+        "Idle": {
+          "frames": [
+            1,
+            13,
+            25,
+            37,
+            49,
+            61,
+            73,
+            85,
+            97
+          ],
+          "pairs": {
+            "SamuraiHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianCape": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        },
+        "Walk": {
+          "frames": [
+            1,
+            4,
+            8,
+            12,
+            16,
+            19,
+            23,
+            27,
+            31
+          ],
+          "pairs": {
+            "SamuraiHead": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorShoulders": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianCape": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorChest": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBackGear": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorHands": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorBelt": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorLegs": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "SamuraiFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "ObsidianFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            },
+            "MirrorFeet": {
+              "skin": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "outfit": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

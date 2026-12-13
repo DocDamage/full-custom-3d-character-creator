@@ -1,0 +1,2541 @@
+{
+  "profile": "Male",
+  "blender": "4.3.2",
+  "neutral": {
+    "targets/macrodetails/african-male-young.target": 0.3333333333333333,
+    "targets/macrodetails/asian-male-young.target": 0.3333333333333333,
+    "targets/macrodetails/caucasian-male-young.target": 0.3333333333333333
+  },
+  "morphs": {
+    "BuildLean": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BuildHeavy": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BellySize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BellySizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "WaistSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "WaistSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ChestSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ChestSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "HipSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "HipSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ShoulderWidth": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ShoulderWidthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "Muscle": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "MuscleSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "UpperArmSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "UpperArmSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ForearmSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ForearmSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ThighSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ThighSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "CalfSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "CalfSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "NeckSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "NeckSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "Glutes": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GlutesSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "HandSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "HandSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "FingerLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "FingerLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "FootSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "FootSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ToeLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ToeLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "HeadSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "HeadSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "NeckLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "NeckLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "TorsoLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "TorsoLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "UpperArmLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "UpperArmLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ForearmLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ForearmLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ThighLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ThighLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ShinLength": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ShinLengthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "WristSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "WristSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "AnkleSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "AnkleSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastSize": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastSizeSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "EyeScale": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "EyeScaleSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "NoseScale": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "NoseScaleSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "MouthScale": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "MouthScaleSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "EarScale": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "EarScaleSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastCleavage": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastCleavageSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastSpacing": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastSpacingSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastWidth": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastWidthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastHeight": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastHeightSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastProjection": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastProjectionSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastLift": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastLiftSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastUpper": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastUpperSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastLower": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastLowerSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastRoundness": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastRoundnessSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastAngle": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastAngleSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastBalance": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastBalanceSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastLevel": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BreastLevelSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteCrease": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteCreaseSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteSpacing": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteSpacingSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteWidth": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteWidthSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteHeight": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteHeightSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteProjection": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteProjectionSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteLift": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteLiftSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteUpper": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteUpperSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteLower": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteLowerSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteRoundness": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteRoundnessSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteAngle": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteAngleSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteBalance": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteBalanceSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteLevel": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "GluteLevelSmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "Beauty": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "BeautySmall": {
+      "group": "Body",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {},
+      "basis": "sizing.py + chest.py / field-v3"
+    },
+    "ChinWidth": {
+      "group": "Head",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/chin/chin-width-incr.target": 0.52
+      }
+    },
+    "ChinHeight": {
+      "group": "Head",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/chin/chin-height-incr.target": 0.37
+      }
+    },
+    "ChinProjection": {
+      "group": "Head",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/chin/chin-prominent-incr.target": 0.4
+      }
+    },
+    "ChinCleft": {
+      "group": "Head",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/chin/chin-cleft-incr.target": 0.5
+      }
+    },
+    "TempleWidth": {
+      "group": "Head",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/forehead/forehead-temple-incr.target": 0.4
+      }
+    },
+    "Cheekbones": {
+      "group": "Head",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/cheek/l-cheek-bones-incr.target": 0.36,
+        "targets/cheek/r-cheek-bones-incr.target": 0.36
+      }
+    },
+    "CheekVolume": {
+      "group": "Head",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/cheek/l-cheek-volume-incr.target": 0.36,
+        "targets/cheek/r-cheek-volume-incr.target": 0.36
+      }
+    },
+    "NoseWidth": {
+      "group": "Nose",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/nose/nose-scale-horiz-incr.target": 0.42
+      }
+    },
+    "NoseLength": {
+      "group": "Nose",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/nose/nose-scale-vert-incr.target": 0.3
+      }
+    },
+    "NoseProjection": {
+      "group": "Nose",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/nose/nose-scale-depth-incr.target": 0.33
+      }
+    },
+    "NostrilWidth": {
+      "group": "Nose",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/nose/nose-nostrils-width-incr.target": 0.33
+      }
+    },
+    "NoseBridge": {
+      "group": "Nose",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/nose/nose-hump-incr.target": 0.33
+      }
+    },
+    "NoseTipUp": {
+      "group": "Nose",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/nose/nose-point-up.target": 0.276
+      }
+    },
+    "MouthWidth": {
+      "group": "Mouth",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/mouth/mouth-scale-horiz-incr.target": 0.264
+      }
+    },
+    "UpperLip": {
+      "group": "Mouth",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/mouth/mouth-upperlip-volume-incr.target": 0.312
+      }
+    },
+    "LowerLip": {
+      "group": "Mouth",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/mouth/mouth-lowerlip-volume-incr.target": 0.27
+      }
+    },
+    "Philtrum": {
+      "group": "Mouth",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/mouth/mouth-philtrum-volume-incr.target": 0.3
+      }
+    },
+    "EarSize": {
+      "group": "Ears",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/ears/l-ear-scale-incr.target": 0.32,
+        "targets/ears/r-ear-scale-incr.target": 0.32
+      }
+    },
+    "EarLobe": {
+      "group": "Ears",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/ears/l-ear-lobe-incr.target": 0.5,
+        "targets/ears/r-ear-lobe-incr.target": 0.5
+      }
+    },
+    "EarAngle": {
+      "group": "Ears",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/ears/l-ear-rot-forward.target": 0.38,
+        "targets/ears/r-ear-rot-forward.target": 0.38
+      }
+    },
+    "Smile": {
+      "group": "Expression",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/expression/units/african/mouth-corner-puller.target": 0.10800000000000001,
+        "targets/expression/units/asian/mouth-corner-puller.target": 0.10800000000000001,
+        "targets/expression/units/caucasian/mouth-corner-puller.target": 0.10800000000000001
+      }
+    },
+    "Frown": {
+      "group": "Expression",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/expression/units/african/mouth-depression-retraction.target": 0.09200000000000001,
+        "targets/expression/units/asian/mouth-depression-retraction.target": 0.09200000000000001,
+        "targets/expression/units/caucasian/mouth-depression-retraction.target": 0.09200000000000001
+      }
+    },
+    "LipPurse": {
+      "group": "Expression",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/expression/units/african/mouth-pursing.target": 0.072,
+        "targets/expression/units/asian/mouth-pursing.target": 0.072,
+        "targets/expression/units/caucasian/mouth-pursing.target": 0.072
+      }
+    },
+    "BrowRaise": {
+      "group": "Expression",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/expression/units/african/eyebrows-left-up.target": 0.22666666666666668,
+        "targets/expression/units/african/eyebrows-right-up.target": 0.22666666666666668,
+        "targets/expression/units/asian/eyebrows-left-up.target": 0.22666666666666668,
+        "targets/expression/units/asian/eyebrows-right-up.target": 0.22666666666666668,
+        "targets/expression/units/caucasian/eyebrows-left-up.target": 0.22666666666666668,
+        "targets/expression/units/caucasian/eyebrows-right-up.target": 0.22666666666666668
+      }
+    },
+    "Squint": {
+      "group": "Expression",
+      "min": 0,
+      "max": 1,
+      "default": 0,
+      "inputs": {
+        "targets/expression/units/african/eye-left-slit.target": 0.14333333333333334,
+        "targets/expression/units/african/eye-right-slit.target": 0.14333333333333334,
+        "targets/expression/units/asian/eye-left-slit.target": 0.14333333333333334,
+        "targets/expression/units/asian/eye-right-slit.target": 0.14333333333333334,
+        "targets/expression/units/caucasian/eye-left-slit.target": 0.14333333333333334,
+        "targets/expression/units/caucasian/eye-right-slit.target": 0.14333333333333334
+      }
+    }
+  },
+  "boneParents": {
+    "root": null,
+    "pelvis_L": "root",
+    "upperleg01_L": "pelvis_L",
+    "upperleg02_L": "upperleg01_L",
+    "lowerleg01_L": "upperleg02_L",
+    "lowerleg02_L": "lowerleg01_L",
+    "foot_L": "lowerleg02_L",
+    "toe1_1_L": "foot_L",
+    "toe1_2_L": "toe1_1_L",
+    "toe2_1_L": "foot_L",
+    "toe2_2_L": "toe2_1_L",
+    "toe2_3_L": "toe2_2_L",
+    "toe3_1_L": "foot_L",
+    "toe3_2_L": "toe3_1_L",
+    "toe3_3_L": "toe3_2_L",
+    "toe4_1_L": "foot_L",
+    "toe4_2_L": "toe4_1_L",
+    "toe4_3_L": "toe4_2_L",
+    "toe5_1_L": "foot_L",
+    "toe5_2_L": "toe5_1_L",
+    "toe5_3_L": "toe5_2_L",
+    "pelvis_R": "root",
+    "upperleg01_R": "pelvis_R",
+    "upperleg02_R": "upperleg01_R",
+    "lowerleg01_R": "upperleg02_R",
+    "lowerleg02_R": "lowerleg01_R",
+    "foot_R": "lowerleg02_R",
+    "toe1_1_R": "foot_R",
+    "toe1_2_R": "toe1_1_R",
+    "toe2_1_R": "foot_R",
+    "toe2_2_R": "toe2_1_R",
+    "toe2_3_R": "toe2_2_R",
+    "toe3_1_R": "foot_R",
+    "toe3_2_R": "toe3_1_R",
+    "toe3_3_R": "toe3_2_R",
+    "toe4_1_R": "foot_R",
+    "toe4_2_R": "toe4_1_R",
+    "toe4_3_R": "toe4_2_R",
+    "toe5_1_R": "foot_R",
+    "toe5_2_R": "toe5_1_R",
+    "toe5_3_R": "toe5_2_R",
+    "spine05": "root",
+    "spine04": "spine05",
+    "spine03": "spine04",
+    "spine02": "spine03",
+    "breast_L": "spine02",
+    "breast_R": "spine02",
+    "spine01": "spine02",
+    "clavicle_L": "spine01",
+    "shoulder01_L": "clavicle_L",
+    "upperarm01_L": "shoulder01_L",
+    "upperarm02_L": "upperarm01_L",
+    "lowerarm01_L": "upperarm02_L",
+    "lowerarm02_L": "lowerarm01_L",
+    "wrist_L": "lowerarm02_L",
+    "finger1_1_L": "wrist_L",
+    "finger1_2_L": "finger1_1_L",
+    "finger1_3_L": "finger1_2_L",
+    "metacarpal1_L": "wrist_L",
+    "finger2_1_L": "metacarpal1_L",
+    "finger2_2_L": "finger2_1_L",
+    "finger2_3_L": "finger2_2_L",
+    "metacarpal2_L": "wrist_L",
+    "finger3_1_L": "metacarpal2_L",
+    "finger3_2_L": "finger3_1_L",
+    "finger3_3_L": "finger3_2_L",
+    "metacarpal3_L": "wrist_L",
+    "finger4_1_L": "metacarpal3_L",
+    "finger4_2_L": "finger4_1_L",
+    "finger4_3_L": "finger4_2_L",
+    "metacarpal4_L": "wrist_L",
+    "finger5_1_L": "metacarpal4_L",
+    "finger5_2_L": "finger5_1_L",
+    "finger5_3_L": "finger5_2_L",
+    "clavicle_R": "spine01",
+    "shoulder01_R": "clavicle_R",
+    "upperarm01_R": "shoulder01_R",
+    "upperarm02_R": "upperarm01_R",
+    "lowerarm01_R": "upperarm02_R",
+    "lowerarm02_R": "lowerarm01_R",
+    "wrist_R": "lowerarm02_R",
+    "finger1_1_R": "wrist_R",
+    "finger1_2_R": "finger1_1_R",
+    "finger1_3_R": "finger1_2_R",
+    "metacarpal1_R": "wrist_R",
+    "finger2_1_R": "metacarpal1_R",
+    "finger2_2_R": "finger2_1_R",
+    "finger2_3_R": "finger2_2_R",
+    "metacarpal2_R": "wrist_R",
+    "finger3_1_R": "metacarpal2_R",
+    "finger3_2_R": "finger3_1_R",
+    "finger3_3_R": "finger3_2_R",
+    "metacarpal3_R": "wrist_R",
+    "finger4_1_R": "metacarpal3_R",
+    "finger4_2_R": "finger4_1_R",
+    "finger4_3_R": "finger4_2_R",
+    "metacarpal4_R": "wrist_R",
+    "finger5_1_R": "metacarpal4_R",
+    "finger5_2_R": "finger5_1_R",
+    "finger5_3_R": "finger5_2_R",
+    "neck01": "spine01",
+    "neck02": "neck01",
+    "neck03": "neck02",
+    "head": "neck03",
+    "jaw": "head",
+    "special04": "jaw",
+    "oris02": "special04",
+    "oris01": "oris02",
+    "oris06_L": "special04",
+    "oris07_L": "oris06_L",
+    "oris06_R": "special04",
+    "oris07_R": "oris06_R",
+    "tongue00": "jaw",
+    "tongue01": "tongue00",
+    "tongue02": "tongue01",
+    "tongue03": "tongue02",
+    "tongue04": "tongue03",
+    "tongue07_L": "tongue03",
+    "tongue07_R": "tongue03",
+    "tongue06_L": "tongue02",
+    "tongue06_R": "tongue02",
+    "tongue05_L": "tongue01",
+    "tongue05_R": "tongue01",
+    "levator02_L": "head",
+    "levator03_L": "levator02_L",
+    "levator04_L": "levator03_L",
+    "levator05_L": "levator04_L",
+    "levator02_R": "head",
+    "levator03_R": "levator02_R",
+    "levator04_R": "levator03_R",
+    "levator05_R": "levator04_R",
+    "special01": "head",
+    "oris04_L": "special01",
+    "oris03_L": "oris04_L",
+    "oris04_R": "special01",
+    "oris03_R": "oris04_R",
+    "oris06": "special01",
+    "oris05": "oris06",
+    "special03": "head",
+    "levator06_L": "special03",
+    "levator06_R": "special03",
+    "special06_L": "head",
+    "special05_L": "special06_L",
+    "eye_L": "special05_L",
+    "orbicularis03_L": "special05_L",
+    "orbicularis04_L": "special05_L",
+    "special06_R": "head",
+    "special05_R": "special06_R",
+    "eye_R": "special05_R",
+    "orbicularis03_R": "special05_R",
+    "orbicularis04_R": "special05_R",
+    "temporalis01_L": "head",
+    "oculi02_L": "temporalis01_L",
+    "oculi01_L": "oculi02_L",
+    "temporalis01_R": "head",
+    "oculi02_R": "temporalis01_R",
+    "oculi01_R": "oculi02_R",
+    "temporalis02_L": "head",
+    "risorius02_L": "temporalis02_L",
+    "risorius03_L": "risorius02_L",
+    "temporalis02_R": "head",
+    "risorius02_R": "temporalis02_R",
+    "risorius03_R": "risorius02_R"
+  },
+  "components": {
+    "Body": {
+      "vertices": 13380,
+      "triangles": 26756,
+      "materials": [
+        "Skin",
+        "SkinCovered"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ForearmSize",
+        "ForearmSizeSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "HandSize",
+        "HandSizeSmall",
+        "FingerLength",
+        "FingerLengthSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ForearmLength",
+        "ForearmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "WristSize",
+        "WristSizeSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "EyeScale",
+        "EyeScaleSmall",
+        "NoseScale",
+        "NoseScaleSmall",
+        "MouthScale",
+        "MouthScaleSmall",
+        "EarScale",
+        "EarScaleSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall",
+        "Beauty",
+        "BeautySmall",
+        "ChinWidth",
+        "ChinHeight",
+        "ChinProjection",
+        "ChinCleft",
+        "TempleWidth",
+        "Cheekbones",
+        "CheekVolume",
+        "NoseWidth",
+        "NoseLength",
+        "NoseProjection",
+        "NostrilWidth",
+        "NoseBridge",
+        "NoseTipUp",
+        "MouthWidth",
+        "UpperLip",
+        "LowerLip",
+        "Philtrum",
+        "EarSize",
+        "EarLobe",
+        "EarAngle",
+        "Smile",
+        "Frown",
+        "LipPurse",
+        "BrowRaise",
+        "Squint"
+      ],
+      "bounds_cm": [
+        [
+          -56.62700271606445,
+          -37.723663330078125,
+          -2.331117201492816e-07
+        ],
+        [
+          56.62700271606445,
+          9.997330665588379,
+          173.04002380371094
+        ]
+      ]
+    },
+    "Eyes": {
+      "vertices": 552,
+      "triangles": 1060,
+      "materials": [
+        "Eyes"
+      ],
+      "keys": [
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "EyeScale",
+        "EyeScaleSmall",
+        "NoseScale",
+        "NoseScaleSmall",
+        "Beauty",
+        "BeautySmall"
+      ],
+      "bounds_cm": [
+        [
+          -4.462033271789551,
+          -14.118876457214355,
+          160.74993896484375
+        ],
+        [
+          4.462033271789551,
+          -11.872330665588379,
+          163.6572265625
+        ]
+      ]
+    },
+    "Brows": {
+      "vertices": 124,
+      "triangles": 192,
+      "materials": [
+        "Brows"
+      ],
+      "keys": [
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "EyeScale",
+        "EyeScaleSmall",
+        "NoseScale",
+        "NoseScaleSmall",
+        "Beauty",
+        "BeautySmall",
+        "TempleWidth",
+        "NoseWidth",
+        "NoseBridge",
+        "EarSize",
+        "BrowRaise",
+        "Squint"
+      ],
+      "bounds_cm": [
+        [
+          -5.890893459320068,
+          -15.138483047485352,
+          162.54653930664062
+        ],
+        [
+          5.89089298248291,
+          -12.1679048538208,
+          163.48191833496094
+        ]
+      ]
+    },
+    "Lashes": {
+      "vertices": 250,
+      "triangles": 368,
+      "materials": [
+        "Lashes"
+      ],
+      "keys": [
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "EyeScale",
+        "EyeScaleSmall",
+        "NoseScale",
+        "NoseScaleSmall",
+        "Beauty",
+        "BeautySmall",
+        "Squint"
+      ],
+      "bounds_cm": [
+        [
+          -4.818000316619873,
+          -14.769674301147461,
+          161.26333618164062
+        ],
+        [
+          4.817999839782715,
+          -13.339997291564941,
+          162.6409912109375
+        ]
+      ]
+    },
+    "Teeth": {
+      "vertices": 3868,
+      "triangles": 7120,
+      "materials": [
+        "Teeth"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "Muscle",
+        "MuscleSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "EyeScale",
+        "NoseScale",
+        "NoseScaleSmall",
+        "MouthScale",
+        "MouthScaleSmall",
+        "Beauty",
+        "BeautySmall",
+        "MouthWidth"
+      ],
+      "bounds_cm": [
+        [
+          -3.0563716888427734,
+          -14.709870338439941,
+          151.88925170898438
+        ],
+        [
+          3.056370973587036,
+          -7.273758888244629,
+          156.8885498046875
+        ]
+      ]
+    },
+    "Tongue": {
+      "vertices": 226,
+      "triangles": 448,
+      "materials": [
+        "Tongue"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "Muscle",
+        "MuscleSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "EyeScale",
+        "MouthScale",
+        "MouthScaleSmall",
+        "Beauty",
+        "BeautySmall",
+        "ChinHeight"
+      ],
+      "bounds_cm": [
+        [
+          -2.2130000591278076,
+          -13.795660972595215,
+          153.35797119140625
+        ],
+        [
+          2.2130000591278076,
+          -6.793333053588867,
+          156.00465393066406
+        ]
+      ]
+    },
+    "Base": {
+      "vertices": 4835,
+      "triangles": 9504,
+      "materials": [
+        "BaseKnit",
+        "BaseBinding"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -26.318195343017578,
+          -15.673262596130371,
+          71.25684356689453
+        ],
+        [
+          26.318193435668945,
+          10.788330078125,
+          147.05850219726562
+        ]
+      ]
+    },
+    "OutfitA": {
+      "vertices": 9202,
+      "triangles": 18264,
+      "materials": [
+        "DayShirt",
+        "DayTrousers",
+        "DayTrim",
+        "DayShoes"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -31.244070053100586,
+          -22.43716812133789,
+          -0.8600005507469177
+        ],
+        [
+          31.24406623840332,
+          11.010231971740723,
+          148.03770446777344
+        ]
+      ]
+    },
+    "OutfitB": {
+      "vertices": 11217,
+      "triangles": 22080,
+      "materials": [
+        "TrailLeather",
+        "TrailTwill",
+        "TrailBrass",
+        "TrailBoots"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ForearmSize",
+        "ForearmSizeSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ForearmLength",
+        "ForearmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "WristSize",
+        "WristSizeSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall",
+        "Beauty",
+        "BeautySmall",
+        "ChinHeight"
+      ],
+      "bounds_cm": [
+        [
+          -47.502525329589844,
+          -22.43716812133789,
+          -0.8600005507469177
+        ],
+        [
+          47.50252151489258,
+          11.212839126586914,
+          149.61647033691406
+        ]
+      ]
+    },
+    "Hair": {
+      "vertices": 6433,
+      "triangles": 9616,
+      "materials": [
+        "HairRoot",
+        "HairTip"
+      ],
+      "keys": [
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "EyeScale",
+        "EyeScaleSmall",
+        "Beauty",
+        "BeautySmall",
+        "TempleWidth",
+        "EarSize",
+        "EarAngle"
+      ],
+      "bounds_cm": [
+        [
+          -7.658752918243408,
+          -14.057174682617188,
+          158.32687377929688
+        ],
+        [
+          7.646945476531982,
+          5.857969760894775,
+          174.66766357421875
+        ]
+      ]
+    }
+  },
+  "fbx": {
+    "SK_Male.fbx": {
+      "vertices": 23235,
+      "triangles": 45448,
+      "materials": [
+        "Skin",
+        "SkinCovered",
+        "Eyes",
+        "Brows",
+        "Lashes",
+        "Teeth",
+        "Tongue",
+        "BaseKnit",
+        "BaseBinding"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ForearmSize",
+        "ForearmSizeSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "HandSize",
+        "HandSizeSmall",
+        "FingerLength",
+        "FingerLengthSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ForearmLength",
+        "ForearmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "WristSize",
+        "WristSizeSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "EyeScale",
+        "EyeScaleSmall",
+        "NoseScale",
+        "NoseScaleSmall",
+        "MouthScale",
+        "MouthScaleSmall",
+        "EarScale",
+        "EarScaleSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall",
+        "Beauty",
+        "BeautySmall",
+        "ChinWidth",
+        "ChinHeight",
+        "ChinProjection",
+        "ChinCleft",
+        "TempleWidth",
+        "Cheekbones",
+        "CheekVolume",
+        "NoseWidth",
+        "NoseLength",
+        "NoseProjection",
+        "NostrilWidth",
+        "NoseBridge",
+        "NoseTipUp",
+        "MouthWidth",
+        "UpperLip",
+        "LowerLip",
+        "Philtrum",
+        "EarSize",
+        "EarLobe",
+        "EarAngle",
+        "Smile",
+        "Frown",
+        "LipPurse",
+        "BrowRaise",
+        "Squint"
+      ],
+      "bounds_cm": [
+        [
+          -56.62700271606445,
+          -37.723663330078125,
+          -2.331117201492816e-07
+        ],
+        [
+          56.62700271606445,
+          10.788330078125,
+          173.04002380371094
+        ]
+      ],
+      "sha256": "9f07729d7be5936d47785aeff1dc729229bbcdef4629ab4ced541224724bc07a"
+    },
+    "SK_Male_OutfitA.fbx": {
+      "vertices": 9202,
+      "triangles": 18264,
+      "materials": [
+        "DayShirt",
+        "DayTrousers",
+        "DayTrim",
+        "DayShoes"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -31.244070053100586,
+          -22.43716812133789,
+          -0.8600005507469177
+        ],
+        [
+          31.24406623840332,
+          11.010231971740723,
+          148.03770446777344
+        ]
+      ],
+      "sha256": "88bb9dce732758642beb39bc8a2bb661ec6ecca8baf3f7341e8380a6b9aaf787"
+    },
+    "SK_Male_OutfitB.fbx": {
+      "vertices": 11217,
+      "triangles": 22080,
+      "materials": [
+        "TrailLeather",
+        "TrailTwill",
+        "TrailBrass",
+        "TrailBoots"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ForearmSize",
+        "ForearmSizeSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ForearmLength",
+        "ForearmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "WristSize",
+        "WristSizeSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall",
+        "Beauty",
+        "BeautySmall",
+        "ChinHeight"
+      ],
+      "bounds_cm": [
+        [
+          -47.502525329589844,
+          -22.43716812133789,
+          -0.8600005507469177
+        ],
+        [
+          47.50252151489258,
+          11.212839126586914,
+          149.61647033691406
+        ]
+      ],
+      "sha256": "a961b0cde9440319f13ee610efea4b41fda34ef9bec8434d732f9054fa61fef0"
+    },
+    "SK_Male_Hair.fbx": {
+      "vertices": 6433,
+      "triangles": 9616,
+      "materials": [
+        "HairRoot",
+        "HairTip"
+      ],
+      "keys": [
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "EyeScale",
+        "EyeScaleSmall",
+        "Beauty",
+        "BeautySmall",
+        "TempleWidth",
+        "EarSize",
+        "EarAngle"
+      ],
+      "bounds_cm": [
+        [
+          -7.658752918243408,
+          -14.057174682617188,
+          158.32687377929688
+        ],
+        [
+          7.646945476531982,
+          5.857969760894775,
+          174.66766357421875
+        ]
+      ],
+      "sha256": "d46695cf481223f789bb2a1e993118cd497d6a8eff8e656d82a17cc44d0c7ff0"
+    }
+  },
+  "actions": {
+    "A_Male_Idle": {
+      "frames": [
+        1,
+        97
+      ],
+      "fps": 30,
+      "loop": true
+    },
+    "A_Male_Walk": {
+      "frames": [
+        1,
+        31
+      ],
+      "fps": 30,
+      "loop": true
+    }
+  }
+}

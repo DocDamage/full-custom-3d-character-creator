@@ -1,0 +1,482 @@
+[
+  {
+    "code": "HN-01",
+    "name": "Classic curved fiend",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 0,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-02",
+    "name": "Curled ram horns",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 1,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-03",
+    "name": "Swept-back devil",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 2,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-04",
+    "name": "Crown of thorns / spikes",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 3,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-05",
+    "name": "Bull / minotaur horns",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 4,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-06",
+    "name": "Barbed demon horns",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 5,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-07",
+    "name": "Broken fiend horns",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 6,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-08",
+    "name": "Goat / Baphomet horns",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 7,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-09",
+    "name": "Asymmetrical twisted horns",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 8,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-10",
+    "name": "Hellbound crown horns",
+    "slot": "Horns",
+    "sheet": "horns_1",
+    "cell": 9,
+    "group": "Fiendish, demonic & devil"
+  },
+  {
+    "code": "HN-11",
+    "name": "Dragon horns",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 0,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-12",
+    "name": "Wyvern horned frill",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 1,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-13",
+    "name": "Horned lizard crest",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 2,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-14",
+    "name": "Ibex ridged horns",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 3,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-15",
+    "name": "Gazelle / antelope horns",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 4,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-16",
+    "name": "Bighorn sheep horns",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 5,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-17",
+    "name": "Deer / stag antlers",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 6,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-18",
+    "name": "Triceratops brow horns",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 7,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-19",
+    "name": "Rhino nasal / brow horn",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 8,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-20",
+    "name": "Boar tusks / head spurs",
+    "slot": "Horns",
+    "sheet": "horns_2",
+    "cell": 9,
+    "group": "Draconic, reptilian & beast"
+  },
+  {
+    "code": "HN-21",
+    "name": "Unicorn / alicorn horn",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 0,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-22",
+    "name": "Kirin horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 1,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-23",
+    "name": "Celestial halo horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 2,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-24",
+    "name": "Crystalline gem horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 3,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-25",
+    "name": "Elemental fire / magma horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 4,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-26",
+    "name": "Sylvan / bramble horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 5,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-27",
+    "name": "Cybernetic hydraulic horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 6,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-28",
+    "name": "Void / eldritch horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 7,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-29",
+    "name": "Oni horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 8,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "HN-30",
+    "name": "Insectoid mandible horns",
+    "slot": "Horns",
+    "sheet": "horns_3",
+    "cell": 9,
+    "group": "Mythic, elemental & cybernetic"
+  },
+  {
+    "code": "TL-01",
+    "name": "Feline / cat tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 0,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-02",
+    "name": "Fox / vulpine tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 1,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-03",
+    "name": "Wolf / lupine tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 2,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-04",
+    "name": "Leopard / cheetah tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 3,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-05",
+    "name": "Lion / leonin tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 4,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-06",
+    "name": "Bear / ursine tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 5,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-07",
+    "name": "Bovine / minotaur tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 6,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-08",
+    "name": "Equine / horse tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 7,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-09",
+    "name": "Squirrel / rodent tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 8,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-10",
+    "name": "Rat / marsupial tail",
+    "slot": "Tail",
+    "sheet": "tails_1",
+    "cell": 9,
+    "group": "Beast & feral"
+  },
+  {
+    "code": "TL-11",
+    "name": "Classic dragon tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 0,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-12",
+    "name": "Wyvern spiked tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 1,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-13",
+    "name": "Serpent / naga tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 2,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-14",
+    "name": "Horned lizard tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 3,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-15",
+    "name": "Crocodile / gator tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 4,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-16",
+    "name": "Merfolk caudal tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 5,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-17",
+    "name": "Shark / finned tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 6,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-18",
+    "name": "Dinosaur / raptor tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 7,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-19",
+    "name": "Amphibian / salamander",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 8,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-20",
+    "name": "Eel / sea-serpent tail",
+    "slot": "Tail",
+    "sheet": "tails_2",
+    "cell": 9,
+    "group": "Reptilian, draconic & aquatic"
+  },
+  {
+    "code": "TL-21",
+    "name": "Demon / spade tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 0,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-22",
+    "name": "Barbed fiend tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 1,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-23",
+    "name": "Scorpion / stinger tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 2,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-24",
+    "name": "Kitsune nine-tail segment",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 3,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-25",
+    "name": "Cybernetic hydraulic tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 4,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-26",
+    "name": "Xenomorph biomechanical",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 5,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-27",
+    "name": "Clockwork brass tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 6,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-28",
+    "name": "Elemental fire tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 7,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-29",
+    "name": "Eldritch tentacle tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 8,
+    "group": "Fiendish, mythic & cybernetic"
+  },
+  {
+    "code": "TL-30",
+    "name": "Phoenix feathered tail",
+    "slot": "Tail",
+    "sheet": "tails_3",
+    "cell": 9,
+    "group": "Fiendish, mythic & cybernetic"
+  }
+]

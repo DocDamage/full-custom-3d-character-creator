@@ -1,0 +1,611 @@
+{
+  "profile": "Male",
+  "sourceSha256": "666d86a5e4d11dd4d5f83018d960cceb8d2b27845bf4ba46399379e78ae83aae",
+  "palette": {
+    "SamuraiLacquer": [
+      [
+        0.012,
+        0.027,
+        0.062
+      ],
+      0.235,
+      0.52
+    ],
+    "SamuraiIron": [
+      [
+        0.055,
+        0.061,
+        0.089
+      ],
+      0.29,
+      0.79
+    ],
+    "SamuraiGold": [
+      [
+        0.94,
+        0.49,
+        0.088
+      ],
+      0.265,
+      0.81
+    ],
+    "SamuraiBraid": [
+      [
+        0.63,
+        0.023,
+        0.009
+      ],
+      0.52,
+      0.1
+    ],
+    "SamuraiHide": [
+      [
+        0.092,
+        0.028,
+        0.009
+      ],
+      0.56,
+      0
+    ],
+    "SamuraiIvory": [
+      [
+        0.88,
+        0.77,
+        0.5
+      ],
+      0.48,
+      0.1
+    ],
+    "SamuraiSilk": [
+      [
+        0.019,
+        0.031,
+        0.085
+      ],
+      0.76,
+      0
+    ],
+    "SamuraiWine": [
+      [
+        0.23,
+        0.006,
+        0.017
+      ],
+      0.71,
+      0
+    ],
+    "SamuraiCord": [
+      [
+        0.007,
+        0.006,
+        0.011
+      ],
+      0.75,
+      0
+    ]
+  },
+  "dyes": {
+    "Samurai": {
+      "TrailLeather": [
+        0.015,
+        0.022,
+        0.05
+      ],
+      "TrailTwill": [
+        0.016,
+        0.023,
+        0.035
+      ],
+      "TrailBoots": [
+        0.023,
+        0.015,
+        0.011
+      ]
+    }
+  },
+  "fbx": {
+    "SK_Male_SamuraiHead.fbx": {
+      "vertices": 4852,
+      "triangles": 7890,
+      "materials": [
+        "SamuraiLacquer",
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiHide",
+        "SamuraiIvory",
+        "SamuraiCord"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "Muscle",
+        "MuscleSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "HeadSize",
+        "HeadSizeSmall",
+        "NeckLength",
+        "NeckLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall"
+      ],
+      "bounds_cm": [
+        [
+          -23.166038513183594,
+          -22.58172035217285,
+          149.3335418701172
+        ],
+        [
+          23.166038513183594,
+          15.089089393615723,
+          182.13238525390625
+        ]
+      ],
+      "sha256": "e1c7539fb92e6cc1a5523471ff5142a5e5c33c977c0e6cf3dfa893ac27843dea"
+    },
+    "SK_Male_SamuraiShoulders.fbx": {
+      "vertices": 3974,
+      "triangles": 5352,
+      "materials": [
+        "SamuraiLacquer",
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiIvory",
+        "SamuraiSilk",
+        "SamuraiCord"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ForearmSize",
+        "ForearmSizeSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ForearmLength",
+        "ForearmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -48.27484130859375,
+          -16.036378860473633,
+          116.94152069091797
+        ],
+        [
+          48.27483367919922,
+          11.3414306640625,
+          151.180908203125
+        ]
+      ],
+      "sha256": "db4ab4cb693d26edba0d0e3297c8f948b2a99bf3a223ce0aebb4f82788265efc"
+    },
+    "SK_Male_SamuraiChest.fbx": {
+      "vertices": 5343,
+      "triangles": 7872,
+      "materials": [
+        "SamuraiLacquer",
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiCord"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "NeckSize",
+        "NeckSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "BreastSize",
+        "BreastSizeSmall",
+        "BreastCleavage",
+        "BreastCleavageSmall",
+        "BreastSpacing",
+        "BreastSpacingSmall",
+        "BreastWidth",
+        "BreastWidthSmall",
+        "BreastHeight",
+        "BreastHeightSmall",
+        "BreastProjection",
+        "BreastProjectionSmall",
+        "BreastLift",
+        "BreastLiftSmall",
+        "BreastUpper",
+        "BreastUpperSmall",
+        "BreastLower",
+        "BreastLowerSmall",
+        "BreastRoundness",
+        "BreastRoundnessSmall",
+        "BreastAngle",
+        "BreastAngleSmall",
+        "BreastBalance",
+        "BreastBalanceSmall",
+        "BreastLevel",
+        "BreastLevelSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -21.287508010864258,
+          -22.833921432495117,
+          98.20018768310547
+        ],
+        [
+          21.287508010864258,
+          14.898744583129883,
+          150.72511291503906
+        ]
+      ],
+      "sha256": "2e96541c966a163763ba25e08bafcb7e4258bc08df69c4cc3a841ed3972dc5d8"
+    },
+    "SK_Male_SamuraiBelt.fbx": {
+      "vertices": 5821,
+      "triangles": 7736,
+      "materials": [
+        "SamuraiLacquer",
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiHide",
+        "SamuraiIvory",
+        "SamuraiWine",
+        "SamuraiCord"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "HipSize",
+        "HipSizeSmall",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "GluteCrease",
+        "GluteCreaseSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteUpper",
+        "GluteUpperSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -25.867443084716797,
+          -26.42178726196289,
+          72.20465850830078
+        ],
+        [
+          25.867443084716797,
+          20.446624755859375,
+          100.22476959228516
+        ]
+      ],
+      "sha256": "38a70bcecc0a17aeed1ea30d7e94f3a342e8cad0cc2f316ecb72c0cdc5dc9cbe"
+    },
+    "SK_Male_SamuraiBackGear.fbx": {
+      "vertices": 2008,
+      "triangles": 3468,
+      "materials": [
+        "SamuraiLacquer",
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiHide",
+        "SamuraiWine"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "Muscle",
+        "MuscleSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall"
+      ],
+      "bounds_cm": [
+        [
+          3.7999587059020996,
+          9.32685661315918,
+          103.82400512695312
+        ],
+        [
+          35.229286193847656,
+          30.790739059448242,
+          204.6544189453125
+        ]
+      ],
+      "sha256": "42f6288c134e92b1f7550b7d6cead2d7e4a142cd01a0aa49299c0b1cab773dd5"
+    },
+    "SK_Male_SamuraiHands.fbx": {
+      "vertices": 8086,
+      "triangles": 15864,
+      "materials": [
+        "SamuraiLacquer",
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiHide",
+        "SamuraiSilk",
+        "SamuraiCord"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySizeSmall",
+        "WaistSize",
+        "WaistSizeSmall",
+        "ChestSize",
+        "ChestSizeSmall",
+        "HipSize",
+        "ShoulderWidth",
+        "ShoulderWidthSmall",
+        "Muscle",
+        "MuscleSmall",
+        "UpperArmSize",
+        "UpperArmSizeSmall",
+        "ForearmSize",
+        "ForearmSizeSmall",
+        "HandSize",
+        "HandSizeSmall",
+        "FingerLength",
+        "FingerLengthSmall",
+        "TorsoLength",
+        "TorsoLengthSmall",
+        "UpperArmLength",
+        "UpperArmLengthSmall",
+        "ForearmLength",
+        "ForearmLengthSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "WristSize",
+        "WristSizeSmall",
+        "BreastSize"
+      ],
+      "bounds_cm": [
+        [
+          -57.202308654785156,
+          -38.21904754638672,
+          92.17365264892578
+        ],
+        [
+          57.202308654785156,
+          6.72292947769165,
+          135.2499542236328
+        ]
+      ],
+      "sha256": "d2463dee1f7c6c32c5ee86b64b06e0a2c66c8e02f42569307d1b0b15966adbb8"
+    },
+    "SK_Male_SamuraiLegs.fbx": {
+      "vertices": 5228,
+      "triangles": 10024,
+      "materials": [
+        "SamuraiLacquer",
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiIvory",
+        "SamuraiSilk",
+        "SamuraiCord"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "BellySize",
+        "HipSize",
+        "HipSizeSmall",
+        "Muscle",
+        "MuscleSmall",
+        "ThighSize",
+        "ThighSizeSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "Glutes",
+        "GlutesSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ThighLength",
+        "ThighLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "AnkleSize",
+        "AnkleSizeSmall",
+        "GluteSpacing",
+        "GluteSpacingSmall",
+        "GluteWidth",
+        "GluteWidthSmall",
+        "GluteHeight",
+        "GluteHeightSmall",
+        "GluteProjection",
+        "GluteProjectionSmall",
+        "GluteLift",
+        "GluteLiftSmall",
+        "GluteLower",
+        "GluteLowerSmall",
+        "GluteRoundness",
+        "GluteRoundnessSmall",
+        "GluteAngle",
+        "GluteAngleSmall",
+        "GluteBalance",
+        "GluteBalanceSmall",
+        "GluteLevel",
+        "GluteLevelSmall"
+      ],
+      "bounds_cm": [
+        [
+          -26.483264923095703,
+          -15.190489768981934,
+          12.65000057220459
+        ],
+        [
+          26.483261108398438,
+          11.277176856994629,
+          75.44544219970703
+        ]
+      ],
+      "sha256": "3107598cbe6f5e0ad12f5ca463b658d3c5b897067d87cf50e48bad8083229777"
+    },
+    "SK_Male_SamuraiFeet.fbx": {
+      "vertices": 1792,
+      "triangles": 3568,
+      "materials": [
+        "SamuraiIron",
+        "SamuraiGold",
+        "SamuraiBraid",
+        "SamuraiHide",
+        "SamuraiSilk",
+        "SamuraiCord"
+      ],
+      "keys": [
+        "BuildLean",
+        "BuildHeavy",
+        "Muscle",
+        "MuscleSmall",
+        "CalfSize",
+        "CalfSizeSmall",
+        "FootSize",
+        "FootSizeSmall",
+        "ToeLength",
+        "ToeLengthSmall",
+        "ShinLength",
+        "ShinLengthSmall",
+        "AnkleSize",
+        "AnkleSizeSmall"
+      ],
+      "bounds_cm": [
+        [
+          -27.950002670288086,
+          -25.809999465942383,
+          -1.2800010442733765
+        ],
+        [
+          27.950000762939453,
+          6.599999904632568,
+          12.060002326965332
+        ]
+      ],
+      "sha256": "bd47d4f1b0acee97828b2cf99579e39118a5603dddc975c0d37f6ef019897832"
+    }
+  },
+  "masterSha256": "baeb4e422550c6b4959bcf2963ad7d4897a473252013dbc7612f67136ae01654"
+}

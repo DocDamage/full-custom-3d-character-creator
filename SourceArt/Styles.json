@@ -1,0 +1,1695 @@
+{
+ "items": [
+  {
+   "code": "FHS-01",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Textured pixie cut",
+   "sheet": 1,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "FHS-02",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Classic blunt bob",
+   "sheet": 1,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "FHS-03",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Asymmetrical crop",
+   "sheet": 1,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "FHS-04",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Wavy lob / long bob",
+   "sheet": 1,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "FHS-05",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Undercut bob",
+   "sheet": 1,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "FHS-06",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "French bob",
+   "sheet": 1,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "FHS-07",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Curly crop / short ringlets",
+   "sheet": 1,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "FHS-08",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Layered mullet / wolf cut",
+   "sheet": 1,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "FHS-09",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Textured shag",
+   "sheet": 1,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "FHS-10",
+   "slot": "Hair",
+   "group": "Short & medium",
+   "name": "Tapered natural crop",
+   "sheet": 1,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "FHL-01",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Long straight with bangs",
+   "sheet": 2,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "FHL-02",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Long layered straight",
+   "sheet": 2,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "FHL-03",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Loose beach waves",
+   "sheet": 2,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "FHL-04",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Classic long waves",
+   "sheet": 2,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "FHL-05",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Deep voluminous curls",
+   "sheet": 2,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "FHL-06",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Long spiral ringlets",
+   "sheet": 2,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "FHL-07",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Side-swept waves",
+   "sheet": 2,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "FHL-08",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Half-up half-down waves",
+   "sheet": 2,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "FHL-09",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Layered blowout",
+   "sheet": 2,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "FHL-10",
+   "slot": "Hair",
+   "group": "Long & flowing",
+   "name": "Extra long straight / waist length",
+   "sheet": 2,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "FHB-01",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "High sleek ponytail",
+   "sheet": 3,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "FHB-02",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "Braided crown updo",
+   "sheet": 3,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "FHB-03",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "High topknot bun",
+   "sheet": 3,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "FHB-04",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "Low messy chignon",
+   "sheet": 3,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "FHB-05",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "Box braids / long braids",
+   "sheet": 3,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "FHB-06",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "Space buns / double buns",
+   "sheet": 3,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "FHB-07",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "Double Dutch braids",
+   "sheet": 3,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "FHB-08",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "Cornrows into low bun",
+   "sheet": 3,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "FHB-09",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "High messy bun with wisps",
+   "sheet": 3,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "FHB-10",
+   "slot": "Hair",
+   "group": "Braids, buns & updos",
+   "name": "Dreadlock bun updo",
+   "sheet": 3,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "MHS-01",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Classic buzz cut",
+   "sheet": 4,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "MHS-02",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Classic side part",
+   "sheet": 4,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "MHS-03",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "High skin fade with textured crop",
+   "sheet": 4,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "MHS-04",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Short quiff with low fade",
+   "sheet": 4,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "MHS-05",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Pompadour with undercut",
+   "sheet": 4,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "MHS-06",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Slicked back undercut",
+   "sheet": 4,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "MHS-07",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Textured crew cut",
+   "sheet": 4,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "MHS-08",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Caesar cut",
+   "sheet": 4,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "MHS-09",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Curly high top fade",
+   "sheet": 4,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "MHS-10",
+   "slot": "Hair",
+   "group": "Short & fades",
+   "name": "Short curly drop fade",
+   "sheet": 4,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "MHL-01",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Medium messy shag",
+   "sheet": 5,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "MHL-02",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Medium curly mop",
+   "sheet": 5,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "MHL-03",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Classic slicked back",
+   "sheet": 5,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "MHL-04",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Curtains / 90s middle part",
+   "sheet": 5,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "MHL-05",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Man bun / top knot",
+   "sheet": 5,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "MHL-06",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Long layered waves",
+   "sheet": 5,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "MHL-07",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Surfer shag / shoulder waves",
+   "sheet": 5,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "MHL-08",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Half-up top knot",
+   "sheet": 5,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "MHL-09",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Medium layered fringe",
+   "sheet": 5,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "MHL-10",
+   "slot": "Hair",
+   "group": "Medium & long",
+   "name": "Long straight",
+   "sheet": 5,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "MHT-01",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Short dreadlocks / locs",
+   "sheet": 6,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "MHT-02",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Long dreadlocks",
+   "sheet": 6,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "MHT-03",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Cornrows",
+   "sheet": 6,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "MHT-04",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Braided undercut / man bun braids",
+   "sheet": 6,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "MHT-05",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Two-strand twists with fade",
+   "sheet": 6,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "MHT-06",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Medium afro twists",
+   "sheet": 6,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "MHT-07",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Dreadlock high top",
+   "sheet": 6,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "MHT-08",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Dreadlock ponytail",
+   "sheet": 6,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "MHT-09",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Classic afro",
+   "sheet": 6,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "MHT-10",
+   "slot": "Hair",
+   "group": "Textured, braids & locs",
+   "name": "Zig-zag cornrows / pattern braids",
+   "sheet": 6,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "CP-01",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Knightly cape",
+   "sheet": 1,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "CP-02",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Fur-lined winter cloak",
+   "sheet": 1,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "CP-03",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Royal ceremonial",
+   "sheet": 1,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "CP-04",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Traveler’s hooded cloak",
+   "sheet": 1,
+   "cell": 3,
+   "hood": true
+  },
+  {
+   "code": "CP-05",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Vampire high-collar cape",
+   "sheet": 1,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "CP-06",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Dual-tone hero cape",
+   "sheet": 1,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "CP-07",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Ranger hooded mantle",
+   "sheet": 1,
+   "cell": 6,
+   "hood": true
+  },
+  {
+   "code": "CP-08",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Split duelist half-cape",
+   "sheet": 1,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "CP-09",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Heavy traveling greatcoat",
+   "sheet": 1,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "CP-10",
+   "slot": "Cape",
+   "group": "Classic & noble",
+   "name": "Elven leaf-brooch cape",
+   "sheet": 1,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "CP-11",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Classic hero cape",
+   "sheet": 2,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "CP-12",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Scalloped bat vigilante cape",
+   "sheet": 2,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "CP-13",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Tactical combat cape",
+   "sheet": 2,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "CP-14",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Asymmetrical tactical half-cape",
+   "sheet": 2,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "CP-15",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Tattered shroud & cowl",
+   "sheet": 2,
+   "cell": 4,
+   "hood": true
+  },
+  {
+   "code": "CP-16",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "High-tech glider cape",
+   "sheet": 2,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "CP-17",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Armored mantle cape",
+   "sheet": 2,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "CP-18",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Split-tail trench cape",
+   "sheet": 2,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "CP-19",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Cybernetic utility cape",
+   "sheet": 2,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "CP-20",
+   "slot": "Cape",
+   "group": "Hero & tactical",
+   "name": "Stealth optical shroud",
+   "sheet": 2,
+   "cell": 9,
+   "hood": true
+  },
+  {
+   "code": "CP-21",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Archmage hooded cloak",
+   "sheet": 3,
+   "cell": 0,
+   "hood": true
+  },
+  {
+   "code": "CP-22",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Necromancer cultist cowl",
+   "sheet": 3,
+   "cell": 1,
+   "hood": true
+  },
+  {
+   "code": "CP-23",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Druid wildwood cloak",
+   "sheet": 3,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "CP-24",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Mystic runed shroud",
+   "sheet": 3,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "CP-25",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Runebound sorcerer mantle",
+   "sheet": 3,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "CP-26",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Paladin holy mantle",
+   "sheet": 3,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "CP-27",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Alchemist utility cloak",
+   "sheet": 3,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "CP-28",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Voidcaster shadow cloak",
+   "sheet": 3,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "CP-29",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Desert nomad shroud",
+   "sheet": 3,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "CP-30",
+   "slot": "Cape",
+   "group": "Fantasy & magic",
+   "name": "Frost mage ice mantle",
+   "sheet": 3,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "CP-31",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Shredded wraith shroud",
+   "sheet": 4,
+   "cell": 0,
+   "hood": true
+  },
+  {
+   "code": "CP-32",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Post-apocalyptic scavenger cloak",
+   "sheet": 4,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "CP-33",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Barbarian pelt & hide cape",
+   "sheet": 4,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "CP-34",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Executioner heavy cowl",
+   "sheet": 4,
+   "cell": 3,
+   "hood": true
+  },
+  {
+   "code": "CP-35",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Plague doctor waxed cloak",
+   "sheet": 4,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "CP-36",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Cursed ghostly wrap",
+   "sheet": 4,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "CP-37",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Thief ragged cloak",
+   "sheet": 4,
+   "cell": 6,
+   "hood": true
+  },
+  {
+   "code": "CP-38",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Swamp stalker moss cloak",
+   "sheet": 4,
+   "cell": 7,
+   "hood": true
+  },
+  {
+   "code": "CP-39",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Pirate captain sea-worn cape",
+   "sheet": 4,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "CP-40",
+   "slot": "Cape",
+   "group": "Horror & wasteland",
+   "name": "Fiend spiked dark cape",
+   "sheet": 4,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "CP-41",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Carbon-fiber tech cape",
+   "sheet": 5,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "CP-42",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Cyberpunk neon-lined shroud",
+   "sheet": 5,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "CP-43",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Holographic energy cape",
+   "sheet": 5,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "CP-44",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Exo-suit armored cape",
+   "sheet": 5,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "CP-45",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Starship captain greatcape",
+   "sheet": 5,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "CP-46",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Bounty hunter tech cape",
+   "sheet": 5,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "CP-47",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Nanotech segmented cape",
+   "sheet": 5,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "CP-48",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "EVA hazard cape",
+   "sheet": 5,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "CP-49",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Heavy mech-mantle",
+   "sheet": 5,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "CP-50",
+   "slot": "Cape",
+   "group": "Tech & cybernetics",
+   "name": "Synth-leather cyber-cloak",
+   "sheet": 5,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "CP-51",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Phoenix fire cape",
+   "sheet": 6,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "CP-52",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Celestial starlight cloak",
+   "sheet": 6,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "CP-53",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Crystalline frost cape",
+   "sheet": 6,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "CP-54",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Storm lightning cloak",
+   "sheet": 6,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "CP-55",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Spectral ghostly shroud",
+   "sheet": 6,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "CP-56",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Living flora / forest mantle",
+   "sheet": 6,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "CP-57",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Abyssal void cloak",
+   "sheet": 6,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "CP-58",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Divine radiance golden cape",
+   "sheet": 6,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "CP-59",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Oceanic waterfall cape",
+   "sheet": 6,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "CP-60",
+   "slot": "Cape",
+   "group": "Elemental & mythic",
+   "name": "Dragon-scale overcloak",
+   "sheet": 6,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "FTH-01",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Angelic white",
+   "sheet": 1,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "FTH-02",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Golden celestial",
+   "sheet": 1,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "FTH-03",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Dark raven",
+   "sheet": 1,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "FTH-04",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Eagle raptor",
+   "sheet": 1,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "FTH-05",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Phoenix fire",
+   "sheet": 1,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "FTH-06",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Fallen angel",
+   "sheet": 1,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "FTH-07",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Barn owl",
+   "sheet": 1,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "FTH-08",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Seraphim multi-tier",
+   "sheet": 1,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "FTH-09",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Peacock mythic",
+   "sheet": 1,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "FTH-10",
+   "slot": "Wings",
+   "group": "Feathered & celestial",
+   "name": "Shadow dark angel",
+   "sheet": 1,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "DRC-01",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Green dragon",
+   "sheet": 2,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "DRC-02",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Red wyvern",
+   "sheet": 2,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "DRC-03",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Black dragon",
+   "sheet": 2,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "DRC-04",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Bat wing",
+   "sheet": 2,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "DRC-05",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Albino dragon",
+   "sheet": 2,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "DRC-06",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Bronze dragon",
+   "sheet": 2,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "DRC-07",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Spiked wyrm",
+   "sheet": 2,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "DRC-08",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Sea-serpent fin-wing",
+   "sheet": 2,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "DRC-09",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Ancient dragon",
+   "sheet": 2,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "DRC-10",
+   "slot": "Wings",
+   "group": "Dragon & bat",
+   "name": "Shadow draconic",
+   "sheet": 2,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "INS-01",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Fairy gossamer",
+   "sheet": 3,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "INS-02",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Monarch butterfly",
+   "sheet": 3,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "INS-03",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Dragonfly",
+   "sheet": 3,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "INS-04",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Luna moth",
+   "sheet": 3,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "INS-05",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Cicada",
+   "sheet": 3,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "INS-06",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Honeybee / wasp",
+   "sheet": 3,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "INS-07",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Beetle elytra",
+   "sheet": 3,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "INS-08",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Sylvan leaf",
+   "sheet": 3,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "INS-09",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Glasswing",
+   "sheet": 3,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "INS-10",
+   "slot": "Wings",
+   "group": "Insect & fairy",
+   "name": "Fae moth",
+   "sheet": 3,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "FND-01",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Pit fiend",
+   "sheet": 4,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "FND-02",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Skeletal bone",
+   "sheet": 4,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "FND-03",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Succubus / incubus",
+   "sheet": 4,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "FND-04",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Eldritch tendril",
+   "sheet": 4,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "FND-05",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Gargoyle stone",
+   "sheet": 4,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "FND-06",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Brimstone magma",
+   "sheet": 4,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "FND-07",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Chitinous horror",
+   "sheet": 4,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "FND-08",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Shadow imp",
+   "sheet": 4,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "FND-09",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Flesh / sinew",
+   "sheet": 4,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "FND-10",
+   "slot": "Wings",
+   "group": "Fiend & horror",
+   "name": "Tattered fiend",
+   "sheet": 4,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "MECH-01",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Steampunk clockwork",
+   "sheet": 5,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "MECH-02",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Cyber-jet thruster",
+   "sheet": 5,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "MECH-03",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Segmented razor blades",
+   "sheet": 5,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "MECH-04",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Biomechanical piston",
+   "sheet": 5,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "MECH-05",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Solar energy foil",
+   "sheet": 5,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "MECH-07",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Nano plasma shards",
+   "sheet": 5,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "MECH-06",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Industrial iron",
+   "sheet": 5,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "MECH-08",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "VTOL drone rotor",
+   "sheet": 5,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "MECH-09",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Clockwork filigree",
+   "sheet": 5,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "MECH-10",
+   "slot": "Wings",
+   "group": "Mechanical & cybernetic",
+   "name": "Heavy aerospace",
+   "sheet": 5,
+   "cell": 9,
+   "hood": false
+  },
+  {
+   "code": "ELE-01",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Blazing fire",
+   "sheet": 6,
+   "cell": 0,
+   "hood": false
+  },
+  {
+   "code": "ELE-02",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Crystalline frost",
+   "sheet": 6,
+   "cell": 1,
+   "hood": false
+  },
+  {
+   "code": "ELE-03",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Lightning storm",
+   "sheet": 6,
+   "cell": 2,
+   "hood": false
+  },
+  {
+   "code": "ELE-04",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Spectral ghostly",
+   "sheet": 6,
+   "cell": 3,
+   "hood": false
+  },
+  {
+   "code": "ELE-05",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Void nebula",
+   "sheet": 6,
+   "cell": 4,
+   "hood": false
+  },
+  {
+   "code": "ELE-06",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Amethyst gem crystal",
+   "sheet": 6,
+   "cell": 5,
+   "hood": false
+  },
+  {
+   "code": "ELE-07",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Arcane light-rune",
+   "sheet": 6,
+   "cell": 6,
+   "hood": false
+  },
+  {
+   "code": "ELE-08",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Umbral shadow smoke",
+   "sheet": 6,
+   "cell": 7,
+   "hood": false
+  },
+  {
+   "code": "ELE-09",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Water cascade",
+   "sheet": 6,
+   "cell": 8,
+   "hood": false
+  },
+  {
+   "code": "ELE-10",
+   "slot": "Wings",
+   "group": "Elemental & energy",
+   "name": "Living nature flora",
+   "sheet": 6,
+   "cell": 9,
+   "hood": false
+  }
+ ],
+ "dyes": {
+  "Ink": "1c1a21",
+  "Espresso": "39231c",
+  "Chestnut": "6c4030",
+  "Honey": "c78c4a",
+  "Blond": "f3d498",
+  "Copper": "ac4925",
+  "Rose": "be4664",
+  "Aubergine": "603080",
+  "Ocean": "235d9e",
+  "Jade": "168477",
+  "Silver": "a6a5ad",
+  "Pearl": "eee9df"
+ },
+ "settings": {
+  "Dye": [
+   "Ink",
+   "Espresso",
+   "Chestnut",
+   "Honey",
+   "Blond",
+   "Copper",
+   "Rose",
+   "Aubergine",
+   "Ocean",
+   "Jade",
+   "Silver",
+   "Pearl"
+  ],
+  "Span": [
+   "Span50",
+   "Span55",
+   "Span60",
+   "Span65",
+   "Span70",
+   "Span75",
+   "Span80",
+   "Span85",
+   "Span90",
+   "Span95",
+   "Span105",
+   "Span110",
+   "Span115",
+   "Span120",
+   "Span125",
+   "Span130",
+   "Span135",
+   "Span140",
+   "Span145",
+   "Span150",
+   "Span155",
+   "Span160"
+  ],
+  "Fold": [
+   "Fold5",
+   "Fold10",
+   "Fold15",
+   "Fold20",
+   "Fold25",
+   "Fold30",
+   "Fold35",
+   "Fold40",
+   "Fold45",
+   "Fold50",
+   "Fold55",
+   "Fold60",
+   "Fold65",
+   "Fold70",
+   "Fold75"
+  ]
+ }
+}

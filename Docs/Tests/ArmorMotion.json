@@ -1,0 +1,16 @@
+{
+  "samples": 324,
+  "checks": 9396,
+  "scope": "LOD0 skinned preview with Trail leather and arm clearance, 9 frames per clip and upper/lower 01, 05, 20. Static cape. No hair, plate-to-plate or self-collision checks.",
+  "columns": [
+    "profile",
+    "clip",
+    "chest",
+    "pelvis",
+    "frame",
+    "piece",
+    "layer",
+    "trianglePairs"
+  ],
+  "contacts": []
+}
