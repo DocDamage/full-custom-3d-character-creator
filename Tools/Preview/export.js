@@ -119,6 +119,7 @@ export function installExport({getScene,getState,status}){
       rigged?bones.size+' joints · '+mats.size+' surfaces · '+(clips.checked?'Idle and Walk':'No animation'):'Static geometry · No skeleton, textures or clips',
       'Approx. '+mb.toFixed(1)+' MB of mesh data before textures and packaging']
     if(rigged)lines.push('Metres · Y up · Standard materials · No cloth simulation')
+    if(!mix&&group.styles?.pose?.active)lines.push(rigged&&clips.checked?'Two-handed pose · baked into both clips':'Two-handed pose · static')
     if(!document.getElementById('guardBadge').hidden)lines.push('The fitted shape was adjusted to prevent folded triangles.')
     if(!tris||bad||rigged&&!bones.size)lines.push('Invalid geometry or missing rig. Reopen the preset before exporting.')
     go.disabled=!!(bad||!tris||rigged&&!bones.size)

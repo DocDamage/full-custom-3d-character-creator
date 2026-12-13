@@ -408,7 +408,12 @@ for(const b of $('angles').children)b.onclick=()=>{
   angle(b.textContent)
 };
 $('lod').onchange=()=>detail();
-$('cloth').onchange=$('guard').onchange=()=>render();
+$('collisions').onchange=$('cloth').onchange=$('guard').onchange=()=>render();
+$('paired').onchange=()=>{
+  const toggle=$('gearPose');
+  if(toggle)toggle.refresh();
+  render()
+};
 $('snapshot').onclick=()=>snapshot($('name').value.replace(/[^a-z0-9_-]/ig,'_')||'Hero');switcher('motion',play);
 switcher('depth',id=>{advanced=id==='Advanced';draw()});
 function updateJump(){

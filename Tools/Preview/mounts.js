@@ -1,10 +1,11 @@
-import {handFit} from './handFit.js';
+import {pairedPose} from './pairedPose.js';
+import {handFit,section} from './handFit.js';
 import {buildHorns} from './beastmodels.js';
 import {articulatedTail,tickAccessory} from './motion.js';
 import {buildProp} from './propmodels.js';
 import {outfitFitter} from './fitting.js';
 import {layers,suitAt,props,covered} from './wire.js';
-import {Box3,MathUtils,Vector3} from 'three';
+import {Box3,MathUtils,Vector3,Group} from 'three';
 const clamp=MathUtils.clamp;
 export function mountVault(g,profile,env,skin,scalp,spine,ops){
   const {socket,part,anchor,pair}=ops,male=profile==='Male',m=male?1.08:1;
@@ -19,14 +20,44 @@ export function mountVault(g,profile,env,skin,scalp,spine,ops){
   const grip=handFit(skin,anchor),seat=anchor(g.parts.find(p=>p.material.name==='SkinCovered')??skin,0,seatY,seatZ);
   const waist=pair(skin,14,male?105:96,4),waistBack=anchor(skin,0,male?105:96,male?-7:-3);
   const belly=anchor(skin,0,male?105:96,14);
-  let brush,held;
-  const contact=()=>held?.position.clone()??new Vector3(male?-51:-44,male?101:92,male?29:22);
-  function fit(s,head,shoulders,rear,depth,torsoZ){
+  const left=handFit(skin,anchor,'L'),proxy=new Group(),pose=pairedPose(g.scene,skin.skeleton);
+  let brush,held,stamp=-1;
+  const pos=skin.geometry.attributes.position;
+  function release(){
+    outfit.release();pose.reset();
+    const valid=stamp===pos.version;
+    left.release(valid);grip.release(valid);stamp=-1
+  }
+  function contact(){
+    if(pose.active){
+      const [a,b]=pose.contacts();
+      return g.scene.worldToLocal(a.lerp(b,.5))
+    }
+    return held?g.scene.worldToLocal(held.getWorldPosition(new Vector3())):new Vector3(male?-51:-44,male?101:92,male?29:22)
+  }
+  function poseBounds(box){
+    if(!pose.active)return;
+    pose.update();
+    try{
+      held.updateWorldMatrix(true,true);
+      const inv=g.scene.matrixWorld.clone().invert();
+      held.traverse(m=>{
+        if(m.isMesh)box.union(m.geometry.boundingBox.clone().applyMatrix4(inv.clone().multiply(m.matrixWorld)))
+      })
+    }finally{pose.reset()}
+  }
+  function fit(s,head,shoulders,rear,depth,torsoZ,options){
     const ids=layers.map((_,i)=>suitAt(s,i)),x=s.extra;
-    grip.release();
+    release();
     held=gear.Prop.replace(x.Prop,()=>buildProp(x.Prop));
     grip.fit(held);
-    outfit.fit(ids);
+    const sign=held&&options.paired&&section(held).support;
+    if(sign){
+      proxy.name=held.name;left.fit(proxy)
+    }
+    pose.configure(held,proxy,sign?sign*9.1*held.userData.contact.size:0);
+    stamp=pos.version;
+    outfit.fit(ids,options);
     const horn=horns.replace(covered(s)?'':x.Horns,()=>buildHorns(x.Horns));
     let camera=1;
     if(horn){
@@ -65,6 +96,9 @@ export function mountVault(g,profile,env,skin,scalp,spine,ops){
     }
     return camera
   }
-  function tick(dt,motion,seek){return tickAccessory(brush,dt,motion,seek)}
-  return {fit,tick,slots,contact,release:grip.release}
+  function tick(dt,motion,seek){
+    outfit.tick(dt,motion,seek);
+    return tickAccessory(brush,dt,motion,seek)
+  }
+  return {fit,tick,slots,contact,release,pose,poseBounds,get adjusted(){return outfit.adjusted}}
 }

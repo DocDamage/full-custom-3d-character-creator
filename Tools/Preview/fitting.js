@@ -1,6 +1,7 @@
 // Interpolate the four nearest neutral skin samples. One tree per body.
 // Re-use the same solver in the offline renderer and the skeletal GLB exporter.
 import * as T from 'three';
+import {layerContacts} from './layerContacts.js';
 import {buildArmor} from './forgemodels.js';
 import {buildFormal} from './formal.js';
 export function design(code,profile){
@@ -87,8 +88,10 @@ export function binding(skins){
 export function outfitFitter(g,profile,env){
   const skins=g.parts.filter(m=>/^Skin(Covered)?$/.test(m.material.name));
   const current=[],body=skins[0];
-  let bind;
-  function fit(ids){
+  const contacts=layerContacts(g);
+  let bind,adjusted=0;
+  function fit(ids,options={}){
+    contacts.release();
     let fresh;
     for(let i=0;i<9;i++){
       const code=ids[i],old=current[i];
@@ -108,6 +111,7 @@ export function outfitFitter(g,profile,env){
             geo.applyMatrix4(m.matrixWorld);
             const mesh=new T.SkinnedMesh(geo,m.material);
             mesh.material.envMap=env;mesh.material.envMapIntensity=.47;
+            mesh.layer=i;
             mesh.name=code+'.'+(i+1);
             mesh.castShadow=mesh.receiveShadow=true;mesh.frustumCulled=false;
             mesh.updateFit=bind(geo,i);mesh.bindMode=body.bindMode;
@@ -119,8 +123,10 @@ export function outfitFitter(g,profile,env){
       }
       for(const m of current[i].meshes)m.updateFit()
     }
+    g.layers=current.flatMap(s=>s.meshes);
+    adjusted=options.collisions?contacts.solve(g.layers):0
   }
   const each=fn=>current.forEach(s=>s.meshes.forEach(fn));
-  return {fit,wire(w){each(m=>m.material.wireframe=w)},bounds(box){each(m=>box.union(m.geometry.boundingBox))},
+  return {fit,tick:contacts.tick,release:contacts.release,get adjusted(){return adjusted},wire(w){each(m=>m.material.wireframe=w)},bounds(box){each(m=>box.union(m.geometry.boundingBox))},
     get triangles(){let n=0;each(m=>n+=m.geometry.index.count/3);return n}}
 }

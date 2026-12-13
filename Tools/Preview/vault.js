@@ -1,3 +1,4 @@
+import {supportsPair} from './handFit.js';
 import {motionControls} from './motionControls.js';
 import {catalog,vaultIndex,layers,props,suitAt,covered,isHood} from './wire.js';
 export const vaultTabs=['Outfits','Horns','Tails','Gear'];
@@ -77,6 +78,19 @@ export function vaultPanel(el,s,tab,commit){
   bar.append(label,elem('span','fill'));
   if(current)bar.append(btn('Sheet',()=>ref(current)));
   bar.append(off);tools.append(bar);
+  if(gear&&s.extra.Prop){
+    const row=elem('label','row'),input=elem('input'),setting=document.getElementById('paired');
+    input.id='gearPose';input.type='checkbox';input.checked=setting.checked;
+    input.onchange=()=>setting.click();
+    row.title='Available on longer items. Included in exported animation clips.';
+    row.append(input,'Two-handed pose');tools.append(row)
+    input.refresh=()=>{
+      const available=supportsPair(s.extra.Prop);
+      input.checked=available&&setting.checked;input.disabled=!available;
+      row.lastChild.textContent=available?'Two-handed pose':'Single hand only';
+    };
+    input.refresh()
+  }
   if(tab==='Tails')motionControls(tools,'tail',!!current);
   if(outfits){
     const part=elem('select','partMenu');part.id='vaultPart';part.setAttribute('aria-label','Equip entire set or one layer');

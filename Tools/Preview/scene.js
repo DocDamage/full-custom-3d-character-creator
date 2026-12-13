@@ -19,10 +19,10 @@ export function playback(options){
   if('paused' in options)paused=options.paused
   if(options.seek!==undefined&&activeClip){
     const time=options.seek*activeClip.duration
-    group.reach.reset()
+    group.styles.pose.reset();group.reach.reset()
     const action=group.mixer.existingAction(activeClip)
     action.time=Math.min(time,activeClip.duration-.00001)
-    group.mixer.update(0);group.reach.update(motion)
+    group.mixer.update(0);group.reach.update(motion);group.styles.pose.update()
     group.cape.reset();group.styles.tick(0,motion,false,time)
   }
   dirty=true
@@ -162,12 +162,14 @@ function setup(){
       }
       if(turn){orbit.autoRotate=true;orbit.autoRotateSpeed=2;dirty=true}else orbit.autoRotate=false;
       if(moving || dirty){
-        group.reach.reset();
+        group.styles.pose.reset();group.reach.reset();
         group.mixer.update(dt);
         if(motion!=='Rest')group.reach.update(motion)
+        group.styles.pose.update()
+        if(view==='Hand'&&!lockView)follow()
       }
-      if(moving)group.cape.update(dt,motion,ui('cloth').checked);
       const animated=!paused&&group.styles.tick(dt,motion,ui('cloth').checked);
+      if(moving)group.cape.update(dt,motion,ui('cloth').checked);
       orbit.update();
       if(moving || dirty || animated){drawScene(renderer,scene,camera,platform,group,key);monitor(raw);dirty=false}
     }
@@ -303,7 +305,7 @@ function framing(){
   const fullTarget=new T.Vector3(0,fit.targetY,0);
   if(view==='Hand'){
     const pt=group.styles.contact(),offset=group.scene.position.y
-    return {target:pt.multiplyScalar(fit.scale).add(new T.Vector3(0,offset,0)),distance:66*fit.scale*Math.max(.7,1/aspect)}
+    return {target:pt.multiplyScalar(fit.scale).add(new T.Vector3(0,offset,0)),paired:group.styles.pose.active,distance:(group.styles.pose.active?93:66)*fit.scale*Math.max(.7,1/aspect)}
   }
   if(view==='Face')return {target:fit.face,distance:(group.hasHead?83:98)*group.styles.cameraScale*group.pieces.cameraScale*fit.scale*Math.max(.64,fit.headScale*.88)*Math.max(1,.75/aspect)};
   if(view==='Chest')return {target:fit.chest,distance:bodyHeight()*.63*fit.scale*Math.max(1,1.04/aspect)};
@@ -354,13 +356,13 @@ export function frame(id){
   camera.position.copy(orbit.target).add(iso ? new T.Vector3(1200,1200,1200) :
     new T.Vector3(face||closeup ? 0 : .12,closeup ? 0 : face ? .01 : .035,rear ? -1 : 1).normalize().multiplyScalar(lastFrame.distance));
   // Look across the hand from the outside. The front view can obscure the fingers.
-  if(view==='Hand')camera.position.copy(orbit.target).addScaledVector(new T.Vector3(-1,.1,-.12).normalize(),lastFrame.distance)
+  if(view==='Hand')camera.position.copy(orbit.target).addScaledVector((lastFrame.paired?new T.Vector3(-.65,.13,1):new T.Vector3(-1,.1,-.12)).normalize(),lastFrame.distance)
   orbit.update()
 }
 export function play(id){
   motion=id;dirty=true;
   if(!group)return;
-  group.reach.reset();group.cape.reset();group.mixer.stopAllAction();
+  group.styles.pose.reset();group.reach.reset();group.cape.reset();group.mixer.stopAllAction();
   group.styles.tick(0,"Rest",false);
   const clip=group.animations.find(a=>a.name.endsWith('_'+id));
   activeClip=clip;
@@ -396,7 +398,7 @@ export async function show(s,face){
   loading.hidden=true;
   const {render,v,name,seed,finish,style,...geometryState}=s;
   const {SkinTone,...shape}=v;
-  const fitKey=JSON.stringify([geometryState,shape,face,ui('guard').checked]);
+  const fitKey=JSON.stringify([geometryState,shape,face,ui('guard').checked,ui('paired').checked,ui('collisions').checked]);
   shade(render,()=>{dirty=true});
   if(fitKey===loadedFit){
     if(loadedColor!==SkinTone){
@@ -419,7 +421,7 @@ export async function show(s,face){
   }
   const switched=current!==s.profile;
   if(switched){
-    if(group){group.reach.reset();group.cape.reset();group.mixer.stopAllAction();scene.remove(group.scene)}
+    if(group){group.styles.pose.reset();group.reach.reset();group.cape.reset();group.mixer.stopAllAction();scene.remove(group.scene)}
     current=s.profile;group=models[current];scene.add(group.scene);
   }
   group.styles.release();
@@ -476,7 +478,12 @@ export async function show(s,face){
   ui('guardBadge').textContent='Fit adjusted · '+Math.floor(guard*100)+'%';
   for(const p of group.parts)if(p.visible||p.material.name==='SkinCovered')p.applyShape?.();
   group.pieces.update(head,wire,covered(s),s.extra.Horns);
-  group.styles.fit(s,wire);
+  group.styles.fit(s,wire,{paired:ui('paired').checked,collisions:ui('collisions').checked});
+  group.styles.pose.update();
+  ui('gearPose')?.refresh();
+  ui('fitStatus').textContent=ui('collisions').checked?group.styles.adjusted.toLocaleString()+' vertices adjusted':'Layer fitting off';
+  ui('poseStatus').textContent=!s.extra.Prop?'Select a hand item in Gear':!ui('paired').checked?'Single hand':
+    group.styles.pose.active?'Both hands · baked into clips':'Single hand · short contact area';
   register(group,current);
   group.hasHead=!!head;
   measure(factor,s.v.HeadSize);dirty=true;
@@ -485,6 +492,7 @@ export async function show(s,face){
   Object.assign(key.shadow.camera,{left:-half,right:half,top:half,bottom:-half,near:.5,far:1250});
   key.shadow.camera.updateProjectionMatrix();
   if(switched){frame(view);play(motion)}
+  else if(view==='Hand'&&!lockView&&lastFrame?.paired!==group.styles.pose.active)frame(view);
   else if(view==='Isometric')resize();
   else follow();
   detail();loadedFit=fitKey;
@@ -523,7 +531,7 @@ function comparisonImages(){
   }
   try{
     // The current framebuffer already contains the styled look.
-    ctx.drawImage(src,(199-w)/2,(178-h)/2,w,h)
+    ctx.drawImage(source,(199-w)/2,(178-h)/2,w,h)
     previewHold('original');capture(1)
   }
   finally{previewHold('');dirty=true}

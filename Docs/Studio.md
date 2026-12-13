@@ -10,8 +10,14 @@ Open **CharacterLab.html** in a desktop browser with WebGL 2. Leave the four scr
 2. Open **Body & skin → Skin**. Choose a tint or adjust the slider. The tint stays in place when you switch heads. Each portrait still supplies its own base complexion. Check the jaw and neck in Studio, Warm and Cool lighting.
 3. Choose **Face & hair → Hairstyles**. Check Front, Side and Back, and use **4 views** for the reference. Click the star on a tile to save it under Favorites. Use **Search** or Ctrl K to search across assets and controls.
 4. Under **Wardrobe → Armor**, choose a complete set or use the part menu. **Classic pieces** opens individual native slots. The **Outfits** gallery contains gowns and formalwear. Use **Currently worn** to inspect a layer, click a name to replace it, or select **Pick on model**. Hide and isolate are temporary. Return to **Show all** before exporting.
-5. Choose a cosmetic item in **Gear**. The **Hand** camera frames the right hand in the rest pose. Use **Walk**, pause, and scrub to check movement. Use **Lock view** to keep your camera when switching tools. **Save angle** and **Recall** store one view in this browser.
+5. Choose a cosmetic item in **Gear**. The **Hand** camera follows the selected prop. **Two-handed pose** coordinates both arms on compatible items. **Single hand only** means the second hand did not have a continuous contact surface. Use **Walk**, pause, and scrub to check movement. Use **Lock view** to keep your camera when switching tools. **Save angle** and **Recall** store one view in this browser.
 6. Use **Look & motion → Shader Style** for material styling. **Hold for original** temporarily removes styling. **Compare saved** shows the saved character. Use **Export 3D** to check the destination, model size, clips and material preview. The actual file size appears once the download is built.
+
+## Fitting and movement
+
+**LOD → Separate layers** is enabled by default. It adjusts clothing over the shaped body, then fits armor and outer pieces over the layers beneath them. The count in the menu reports the number of vertices moved during fitting. During motion a contact cage measures lost clearance between the layers and eases them back as the character moves. **Simulate cape** controls trailing fabric separately. Turn off **Separate layers** to compare the authored fit. **Guard extreme shapes** still limits shape combinations that would fold the original mesh.
+
+The two-hand setting applies to 68 of 126 handheld models. It is a session setting, as are layer separation and cape simulation. The GLB opens in the selected pose. Idle and Walk carry the arm rotations when clips are enabled. OBJ captures the static pose. The FBX conversion kits use a neutral bind pose with the movement in the clips. Temporary cloth movement stays in the preview.
 
 ## Storage and compatibility
 
@@ -30,6 +36,8 @@ node Tools/Preview/buildStudio.mjs
 npm.cmd install --prefix Saved/TestTools --no-save --ignore-scripts jsdom@26.1.0
 node Tests/StudioUI.mjs
 node Tests/Contact.mjs Saved/Pack
+node Tests/Layers.mjs
+node Tests/Cape.mjs Saved/Pack
 node Tests/StudioExport.mjs
 node Tests/Catalog.mjs
 node Tests/Heads.mjs Saved/Pack
@@ -39,6 +47,8 @@ node Tests/ShaderCases.mjs
 node Tests/VaultCases.mjs
 python -B Tests/Verify.py
 ```
+
+See [Native editor checks](Exports.md#native-editor-checks) for the isolated Unity and Unreal imports.
 
 The fast build reuses the embedded catalog and checked-in model streams. Changes to the underlying catalog, reference artwork, shader definitions or Blender sources require the original art build. The optional `--manifest` flag takes an explicit list of changed paths and rejects unexpected checksum changes.
 

@@ -56,8 +56,8 @@
     },
     {
       "path": "CharacterLab.html",
-      "bytes": 21704749,
-      "sha256": "94029ff59546012dd1a09f10b1971d843f88a32923537bfafb19489a712cef0f",
+      "bytes": 21717135,
+      "sha256": "97c24d9c1a40cdd40495fdcc49fd560afa42ddf898734433cf0f7029f13ca84e",
       "source": "preview",
       "inputs": [
         "SourceArt/Male/SK_Male_Collection.blend",
@@ -2783,8 +2783,8 @@
     {
       "path": "Docs/Exports.md",
       "source": "project",
-      "bytes": 5901,
-      "sha256": "ea64cf00b1a946950893dfa50394069a676a7c4186514e534bfcd22d838c82ce"
+      "bytes": 7177,
+      "sha256": "c90e1a7ade7654489519fd020539be87d287223cc9a81942c0df96bcb8d55a24"
     },
     {
       "path": "Docs/Garments.md",
@@ -2867,8 +2867,8 @@
     {
       "path": "Docs/Studio.md",
       "source": "project",
-      "sha256": "891ec9f872207139f648b03f8193c92049aa1a5585c1e129bc48eff2bcab1bf3",
-      "bytes": 5112
+      "sha256": "e90773cb506ee280bde62a6ff47676e2c97e33635e3d56e1f34e3c1b7760d66a",
+      "bytes": 6368
     },
     {
       "path": "Docs/StyleMeshes.md",
@@ -8606,6 +8606,24 @@
       "sha256": "d1c8d2f13808be8e9b043e1fee960442d65c94d3d46447b13da647aa772ace5a"
     },
     {
+      "path": "Tests/CheckFbx.py",
+      "source": "project",
+      "sha256": "bdde471b485f9b4bd18191fc82392ae3cac17aed2b5768902a646bda2beaf6e9",
+      "bytes": 2264
+    },
+    {
+      "path": "Tests/CheckUnity.cs",
+      "source": "project",
+      "sha256": "4a5fdc9bda075db62a253a5113d51e547cae5a3df3afdac7600faafdbd409a23",
+      "bytes": 3907
+    },
+    {
+      "path": "Tests/CheckUnreal.py",
+      "source": "project",
+      "sha256": "9520228c465b8beafd0310cbe802228457a23ceeba35f48b44fab3eb81a24f58",
+      "bytes": 5147
+    },
+    {
       "path": "Tests/ChestFit.py",
       "source": "project",
       "bytes": 6100,
@@ -8626,8 +8644,8 @@
     {
       "path": "Tests/Contact.mjs",
       "source": "project",
-      "sha256": "23973026b2acd16f35f96db35d8fa29067b81e8f7dbf7a10ef2f7b487786e75c",
-      "bytes": 4163
+      "sha256": "02511c093fd7f9481e8003d3250c284984e669fcbdc09e612e0349caf618c36a",
+      "bytes": 5858
     },
     {
       "path": "Tests/CoreStarter.cpp",
@@ -8702,6 +8720,12 @@
       "sha256": "f219bdda5c24ee62c965246cb2423787eb41a6eaca5a51e6fcd30a53947e6cf8"
     },
     {
+      "path": "Tests/Layers.mjs",
+      "source": "project",
+      "sha256": "ccafab3cab2603856bb93082697a2ffc2711c1e3fd3d953d2d725179cf89bf38",
+      "bytes": 7098
+    },
+    {
       "path": "Tests/Legacy_Travel.hcc",
       "source": "project",
       "bytes": 716,
@@ -8748,6 +8772,12 @@
       "source": "project",
       "bytes": 4155,
       "sha256": "ef4486dc46008a9f5e2adb2608839e3d7d06062f839b6f6eb073ee5b21a345eb"
+    },
+    {
+      "path": "Tests/NativeImports.mjs",
+      "source": "project",
+      "sha256": "feec3179d2d24991941a730c6a141a863d2685da3cf06aae1ac884ac0268dce7",
+      "bytes": 3340
     },
     {
       "path": "Tests/NativeSurface.py",
@@ -8866,14 +8896,14 @@
     {
       "path": "Tests/StudioExport.mjs",
       "source": "project",
-      "sha256": "633bf2786c052fb62a88704ae0eb329fab2a61fe621ccd55dfa71d999a913be6",
-      "bytes": 3809
+      "sha256": "6e3a141264002e26d861c7f987a64775b05fb58e7767de550a75d46393efda35",
+      "bytes": 5053
     },
     {
       "path": "Tests/StudioUI.mjs",
       "source": "project",
-      "sha256": "6145e2448ecbef19d47e1e0ec6f8a31d2a1d6f58aed6b0f69270e5311432546e",
-      "bytes": 5029
+      "sha256": "b668c32aa9eb404bae9cebb097fbe8a553ae9202e4642885f45fb08a95fa00b3",
+      "bytes": 5240
     },
     {
       "path": "Tests/StyleCases.mjs",
@@ -9148,8 +9178,8 @@
     {
       "path": "Tools/Preview/app.js",
       "source": "project",
-      "bytes": 26882,
-      "sha256": "3f89af1d98f63100f95f50aab360ac1fa348d55a02d8902c83a6b1de4be5ddaa"
+      "bytes": 27008,
+      "sha256": "ccdce2a90eaaa9d8aa5f6e4866a169f7c35869be8e8d29eb4657202accf13d26"
     },
     {
       "path": "Tools/Preview/armor.js",
@@ -9160,8 +9190,8 @@
     {
       "path": "Tools/Preview/attachments.js",
       "source": "project",
-      "bytes": 7797,
-      "sha256": "6c7d40b66db5dec946602ece1110b115a2a06aaa34ba0e052d1aee3ccbbe25f0"
+      "bytes": 9285,
+      "sha256": "c5d48c33ed9ffea34b8658a9487c447dd3fa3bd14c1de73d12ecdc3569a3ebfe"
     },
     {
       "path": "Tools/Preview/beastmodels.js",
@@ -9184,8 +9214,8 @@
     {
       "path": "Tools/Preview/cape.js",
       "source": "project",
-      "bytes": 9344,
-      "sha256": "9f83e4fe514de7d7ff42ca1a5b3b1b386ae0ce03a1f810a944eb31d6d056ae05"
+      "bytes": 9403,
+      "sha256": "0c1baaf4c7ce26e3bd20f4c9434dac840207bfffc3269e306104f4372422c9d3"
     },
     {
       "path": "Tools/Preview/channel_filter.py",
@@ -9226,14 +9256,14 @@
     {
       "path": "Tools/Preview/export-rig.js",
       "source": "project",
-      "bytes": 12885,
-      "sha256": "870f3eaf5f489f9e6e4758672653af841687370a03190cbb28b698552ed5f3d3"
+      "bytes": 13100,
+      "sha256": "901f27b31158246e855c9c0900b91cbbdde186679d164073690033afaf3239fe"
     },
     {
       "path": "Tools/Preview/export.js",
       "source": "project",
-      "bytes": 10338,
-      "sha256": "185bab0607f048b7e06011f2e93081d17f12c65f1d14d62855950abace905580"
+      "bytes": 10483,
+      "sha256": "53004d31269e72dcf1fcefcd14aa511bc71dacd7864f85b7e7715dadbc183a2a"
     },
     {
       "path": "Tools/Preview/export_heads.mjs",
@@ -9262,8 +9292,8 @@
     {
       "path": "Tools/Preview/fitting.js",
       "source": "project",
-      "bytes": 5036,
-      "sha256": "c1b22756d7cf2ceb4b7d968ebd44ee62bbef34760d6a20009b717e071abfc25f"
+      "bytes": 5371,
+      "sha256": "5083fcf9651e083ee047cd4aa9bed9aea64820a03dac1c91ae1505c8223e7305"
     },
     {
       "path": "Tools/Preview/forgefit.mjs",
@@ -9310,8 +9340,8 @@
     {
       "path": "Tools/Preview/handFit.js",
       "source": "project",
-      "sha256": "104f8c49937565ac0b97804b7e1338e0b4b3c6c261334eac590ad12ef3799a02",
-      "bytes": 5266
+      "sha256": "6e3d3051eb01ef6dfa97e6c2b92a2a11c6543617095a118d77756bdc58480a5e",
+      "bytes": 5739
     },
     {
       "path": "Tools/Preview/headpieces.js",
@@ -9322,14 +9352,26 @@
     {
       "path": "Tools/Preview/index.html",
       "source": "project",
-      "bytes": 7300,
-      "sha256": "241ae03f282b937c64f437234844c349c8be07cfa3704436c7adf838b36e1eab"
+      "bytes": 7509,
+      "sha256": "8a0906e19b9baf29d10b08b067fefecf7ac32cd85d58cf1b266191ca364f60ee"
     },
     {
       "path": "Tools/Preview/ink.js",
       "source": "project",
       "bytes": 7133,
       "sha256": "43409896503e56f58d966f76bd7eb3dcc7b02c17524f29bba9a6612d9b25e5e2"
+    },
+    {
+      "path": "Tools/Preview/layerContacts.js",
+      "source": "project",
+      "sha256": "58542133425714c389e3464093be4280d186fd840ae7bce7566dce957d3b801e",
+      "bytes": 5463
+    },
+    {
+      "path": "Tools/Preview/layerMotion.js",
+      "source": "project",
+      "sha256": "d4f22e933cdb65473b85f7e9302cbca587a409679e549b49c98af673712f9097",
+      "bytes": 4233
     },
     {
       "path": "Tools/Preview/library.js",
@@ -9376,8 +9418,8 @@
     {
       "path": "Tools/Preview/mounts.js",
       "source": "project",
-      "bytes": 3331,
-      "sha256": "a18bbbc2084d4631c4852a0d7396fe1bca4f16d6103f3163b7a750bd52816424"
+      "bytes": 4529,
+      "sha256": "e78e4cedecee5c7470030019dc5d2074ebaf6fd626c4a3de3059484b9e62b850"
     },
     {
       "path": "Tools/Preview/pack.py",
@@ -9396,6 +9438,12 @@
       "source": "project",
       "bytes": 96,
       "sha256": "f2c5a826ef875d33afa237e2d6e403e6cd1ab8a92ffd23615e4e8a8e233a030c"
+    },
+    {
+      "path": "Tools/Preview/pairedPose.js",
+      "source": "project",
+      "sha256": "f71e83a0dd0ba608d708830c9505c2c04be087e5c0bc693b73c9134834d02489",
+      "bytes": 4951
     },
     {
       "path": "Tools/Preview/portrait.js",
@@ -9418,8 +9466,8 @@
     {
       "path": "Tools/Preview/scene.js",
       "source": "project",
-      "bytes": 26948,
-      "sha256": "f9ffe186016b8fed1e44d8b02fe68b89df18a0cd2c0cdfb7a2c0bafd0283953d"
+      "bytes": 27880,
+      "sha256": "21866537f93acb9974fb46656f8ab33deec34a9b1f6e8573b2eba993a1b341a0"
     },
     {
       "path": "Tools/Preview/shaderPanel.js",
@@ -9454,8 +9502,8 @@
     {
       "path": "Tools/Preview/style.css",
       "source": "project",
-      "bytes": 21160,
-      "sha256": "7fa60f9305b151d4a7e281d62f17d5dc73918fd7b01bb0076a21647dc451aaa8"
+      "bytes": 21366,
+      "sha256": "7e7630df40aa0fc1d87333e73683245abb768c189a9b99806e8f729be13b5b69"
     },
     {
       "path": "Tools/Preview/styles.js",
@@ -9472,8 +9520,8 @@
     {
       "path": "Tools/Preview/vault.js",
       "source": "project",
-      "bytes": 7260,
-      "sha256": "97f47b9c713e332001368a6c8b5ac28477868a294f58620c7a93108233c3afb3"
+      "bytes": 7942,
+      "sha256": "0844db8233bc5f355ec14243f9b58a66c3e509ad48420b9c78f0a42aaeda9f98"
     },
     {
       "path": "Tools/Preview/vault_rig.mjs",

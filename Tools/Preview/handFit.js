@@ -3,11 +3,12 @@
 import {Vector3, Matrix4, Quaternion, MathUtils} from 'three'
 const V=()=>new Vector3(), {clamp,smoothstep}=MathUtils
 const sampleCache=new Map()
+export const supportsPair=code=>!!sampleCache.get(code)?.support
 // Measure the visible cross-section closest to the artist's origin. Use
 // triangle edges, since long uninterrupted surfaces may have no vertices here.
 export function section(root){
   if(sampleCache.has(root.name))return sampleCache.get(root.name)
-  const rings=[-2,0,2].map(level=>{
+  const sample=level=>{
     const radii=[]
     root.traverse(m=>{
       if(!m.isMesh)return
@@ -22,17 +23,24 @@ export function section(root){
     })
     radii.sort((a,b)=>a-b)
     return radii[Math.floor(radii.length*.57)]||0
-  })
+  }
+  const rings=[-2,0,2].map(sample)
   const radius=clamp([...rings].sort((a,b)=>a-b)[1]||1.9,1.1,3.35)
-  const result={rings,radius}
+  // Only offer the paired pose on a continuous, similarly sized section.
+  const support=[-1,1].find(sign=>[4,6,8,10,12].every(level=>{
+    const r=sample(level*sign)
+    return r>=radius*.67&&r<=radius*1.38
+  }))||0
+  const result={rings,radius,support}
   sampleCache.set(root.name,result)
   return result
 }
 
-export function handFit(skin,anchor){
+export function handFit(skin,anchor,side='R'){
+  const mirror=side==='L'?-1:1
   const sk=skin.skeleton, attrs=skin.geometry.attributes, pos=attrs.position,normal=attrs.normal
   const marker=name=>{
-    const i=sk.bones.findIndex(b=>b.name===name+'_R')
+    const i=sk.bones.findIndex(b=>b.name===name+'_'+side)
     if(i<0)throw Error('Hand joint missing: '+name)
     const ref=V().setFromMatrixPosition(sk.boneInverses[i].clone().invert())
     const delta=anchor(skin,...ref.toArray())
@@ -41,7 +49,7 @@ export function handFit(skin,anchor){
   const wrist=marker('wrist')
   const bases=[1,2,3,4,5].map(i=>marker('finger'+i+'_1'))
   const tips=[1,2,3,4,5].map(i=>marker('finger'+i+'_3'))
-  const fingers=sk.bones.map(b=>Number(/^finger([1-5])_\d_R$/.exec(b.name)?.[1]||0))
+  const fingers=sk.bones.map(b=>b.name.endsWith('_'+side)?Number(/^finger([1-5])_/.exec(b.name)?.[1]||0):0)
   const vertices=[]
   for(let i=0;i<pos.count;i++){
     let digit=0,weight=0,peak=0
@@ -54,8 +62,8 @@ export function handFit(skin,anchor){
     if(weight>.001)vertices.push({i,digit:digit-1,weight,p:V(),n:V()})
   }
   let previous=-1
-  function release(){
-    if(previous===pos.version){
+  function release(force=false){
+    if(previous>=0&&(force||previous===pos.version)){
       for(const v of vertices){
         pos.setXYZ(v.i,v.p.x,v.p.y,v.p.z);normal.setXYZ(v.i,v.n.x,v.n.y,v.n.z)
       }
@@ -71,12 +79,13 @@ export function handFit(skin,anchor){
     const y=V().subVectors(b[1],b[4]).normalize()
     const x=V().crossVectors(y,V().subVectors(center,wrist())).normalize()
     const z=V().crossVectors(x,y).normalize()
+    x.multiplyScalar(mirror)
     const size=clamp(b[1].distanceTo(b[4])/5.96,.28,3.1)
     const {radius}=section(root)
     const scale=clamp(1.73/radius,.62,1.24)*size
     const r=scale*radius
     root.scale.setScalar(scale)
-    root.quaternion.setFromRotationMatrix(new Matrix4().makeBasis(x,y,z))
+    root.quaternion.setFromRotationMatrix(new Matrix4().makeBasis(x.clone().multiplyScalar(mirror),y,z))
     root.position.copy(center).addScaledVector(x,r+.86*size).addScaledVector(z,.42*size)
     root.userData.contact={size,radius:r,center:center.toArray()}
     const relative=V()

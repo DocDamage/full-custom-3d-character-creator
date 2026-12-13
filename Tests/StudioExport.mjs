@@ -29,12 +29,26 @@ for(const profile of ['Female','Male']){
     for(const k of Object.keys(m.material))if(m.material[k]?.isTexture)m.material[k]=null
   })
   const s=decode(read('Presets/'+profile+'_Average.hcc','utf8'))
-  const styles=createStyles(g,profile)
+  const styles=g.styles=createStyles(g,profile)
   Object.assign(s,{hair:true,cut:'FHB-03',wings:'FTH-08'})
   Object.assign(s.extra,{Prop:'SW1-01',Layer3:'ARM-01.3',Layer9:'ARM-02.9',Tail:window.labCatalog.vault.find(x=>x.slot==='Tail').code})
-  styles.fit(s,false);g.scene.updateMatrixWorld(true)
+  styles.fit(s,false,{paired:true,collisions:true});g.scene.updateMatrixWorld(true)
+  const {pose}=styles
+  assert(pose.active)
+  const rawRot=g.scene.getObjectByName('upperarm01_R').quaternion.clone()
+  pose.update()
+  const [primary,secondary]=pose.contacts()
+  assert(Math.abs(primary.distanceTo(secondary)-Math.abs(pose.gap))<.001,'Unreachable pose '+pose.error)
+  pose.reset()
+  assert(rawRot.equals(g.scene.getObjectByName('upperarm01_R').quaternion))
   const root=g.scene.getObjectByName(s.extra.Prop)
   const probe=root.children[0],pt=probe.localToWorld(new T.Vector3().fromBufferAttribute(probe.geometry.attributes.position,0)).multiplyScalar(.01)
+  pose.update()
+  const local=g.scene.getObjectByName('wrist_L').worldToLocal(secondary.clone()).multiplyScalar(.01)
+  const toSecondary=root.worldToLocal(secondary.clone()).multiplyScalar(.01)
+  assert(Math.hypot(toSecondary.x,toSecondary.z)<1e-5)
+  const contact=root.localToWorld(toSecondary.clone().multiplyScalar(100))
+  const relative=g.scene.getObjectByName('wrist_R').worldToLocal(contact).multiplyScalar(.01)
   const context={group:g,motion:'Rest',play:()=>{}}
   const data=await exportCharacter(context,profile,'glb',true)
   const raw=await data.arrayBuffer()
@@ -53,6 +67,8 @@ for(const profile of ['Female','Male']){
   assert(Math.hypot(pt.x-imported.x,pt.z-imported.z)<1e-5)
   assert.equal(out.animations.length,2)
   for(const m of meshes)assert(m.geometry.attributes.position.array.every(Number.isFinite))
+  const restLeft=out.scene.getObjectByName('wrist_L').localToWorld(local.clone())
+  assert(restLeft.distanceTo(joint.localToWorld(relative.clone()))<.002,'GLB opens with arms apart')
   const mixer=new T.AnimationMixer(out.scene)
   for(const c of out.animations){
     mixer.clipAction(c).play()
@@ -60,6 +76,9 @@ for(const profile of ['Female','Male']){
     for(const fraction of [0,.25,.5,.75]){
       mixer.setTime(c.duration*fraction);out.scene.updateMatrixWorld(true)
       const v=joint.worldToLocal(accessory.localToWorld(accessory.getVertexPosition(0,new T.Vector3())))
+      const second=out.scene.getObjectByName('wrist_L').localToWorld(local.clone())
+      const separation=second.distanceTo(joint.localToWorld(relative.clone()))
+      assert(separation<.002,'Baked contacts drifted '+separation)
       rest??=v;assert(rest.distanceTo(v)<1e-5)
     }
     mixer.stopAllAction()

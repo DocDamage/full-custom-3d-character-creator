@@ -3,6 +3,7 @@ import {seatHair} from './scalp.js';
 import {buildHair} from './hairmodels.js';
 import {articulatedWings,setWingFold,tickAccessory} from './motion.js';
 import {buildCloak} from './cloakmodels.js';
+import {probes} from './cape.js';
 import {mountVault} from './mounts.js';
 import {catalog,isHood,covered} from './wire.js';
 
@@ -72,7 +73,7 @@ function part(parent,env){
 }
 // A damped chain tracks each row of the train in local space. The collar is
 // pinned. Integrate at bounded timesteps and always restore the authored rest pose.
-function train(cloak){
+function train(cloak,group){
   const buffers=[],rows=16;
   let length=1;
   cloak.traverse(m=>{if(m.isMesh){
@@ -82,10 +83,36 @@ function train(cloak){
   }});
   const offsets=new Float32Array(rows+1),velocity=offsets.slice();
   const rowsPerCm=rows/Math.max(1,length-12);
-  let active=false;
+  let active=false,contacts=[];
+  const inverse=new T.Matrix4(),cols=24,limits=new Float32Array((rows+1)*cols);
+  // Rasterise the moving back surface in the collar's coordinate system.
+  // Share contact offsets along a row to avoid catches on individual probes.
+  function project(){
+    if(!active)contacts=probes(group.parts.concat(group.layers||[]));
+    group.scene.updateMatrixWorld(true);
+    inverse.copy(cloak.matrixWorld).invert();limits.fill(Infinity);
+    for(const {mesh,k,a,point} of contacts){
+      mesh.applyBoneTransform(k/3,point.fromArray(a,k));
+      point.applyMatrix4(mesh.matrixWorld).applyMatrix4(inverse);
+      const x=point.x/4+cols/2,y=(-point.y-12)*rowsPerCm;
+      for(let i=Math.max(0,Math.floor(y)-1);i<=Math.min(rows,Math.ceil(y)+1);i++){
+        for(let j=Math.max(0,Math.floor(x)-1);j<=Math.min(cols-1,Math.ceil(x)+1);j++){
+          const id=i*cols+j,d=(x-j)**2+(y-i)**2;
+          limits[id]=Math.min(limits[id],point.z-1.7+.48*d*d)
+        }
+      }
+    }
+  }
+  function push(x,y,z){
+    const k=clamp(x/4+cols/2,0,cols-1),i=Math.min(cols-2,Math.floor(k)),j=Math.min(rows-1,Math.floor(y));
+    const at=idx=>clamp(z-limits[idx],0,15);
+    const row=r=>T.MathUtils.lerp(at(r*cols+i),at(r*cols+i+1),k-i);
+    return T.MathUtils.lerp(row(j),row(j+1),y-j)*Math.min(1,y*.6)
+  }
   return (dt,time,walk,enabled)=>{
     if(!enabled&&!active)return;
     if(enabled){
+      project();
       const steps=Math.max(1,Math.ceil(dt*120)),h=dt/steps;
       for(let n=0;n<steps;n++)for(let i=1;i<=rows;i++){
         const t=i/rows;
@@ -101,7 +128,7 @@ function train(cloak){
       else for(let i=0;i<a.length;i+=3){
         if(rest[i+1]>-12||rest[i+2]>1)continue;
         const t=clamp((-rest[i+1]-12)*rowsPerCm,0,rows),j=Math.min(rows-1,Math.floor(t));
-        const dz=T.MathUtils.lerp(offsets[j],offsets[j+1],t-j);
+        const dz=Math.max(push(rest[i],t,rest[i+2]),T.MathUtils.lerp(offsets[j],offsets[j+1],t-j));
         a[i]=rest[i]+dz*.24*Math.sin(time*3-t*.16);
         a[i+1]=rest[i+1]+dz*dz/(2*length);a[i+2]=rest[i+2]-dz
       }
@@ -132,12 +159,12 @@ export function createStyles(g,profile){
     flutter?.(dt,time,walk,moving&&cloth);
     return tickAccessory(wing,dt,motion,seek)||tailChanged
   }
-  function fit(s,wire){
+  function fit(s,wire,options={}){
     const cut=s.hair&&!covered(s)&&s.cut;
     const h=hair.replace(cut&&cut+s.dye,()=>buildHair(cut,parseInt(catalog.styles.dyes[s.dye||'Chestnut'],16)));
     const c=cape.replace(s.cloak,()=>buildCloak(s.cloak));
     wing=wings.replace(s.wings,()=>articulatedWings(s.wings));
-    if(mantle!==c){mantle=c;flutter=c?train(c):null}
+    if(mantle!==c){mantle=c;flutter=c?train(c,g):null}
     const {width,delta}=temple(),top=crown(),height=clamp(1+(top.y-delta.y)/(male?7.92:7.42),.28,3.6);
     cameraScale=1;drop=0;
     if(h){
@@ -153,7 +180,7 @@ export function createStyles(g,profile){
     const depth=clamp(1+(front.z-rear.z)/18,.75,2.25),torsoZ=(rear.z+front.z)*.5;
     const head={position:new T.Vector3(delta.x,y+delta.y-3*(height-1),z+delta.z),
       scale:new T.Vector3((male?1.068:1)*width,(male?1.055:1)*height,(male?1.059:1)*(.42*width+.58*height))};
-    cameraScale=Math.max(cameraScale,vault.fit(s,head,shoulders,rear,depth,torsoZ));
+    cameraScale=Math.max(cameraScale,vault.fit(s,head,shoulders,rear,depth,torsoZ,options));
     if(c){
       c.position.set(0,collar+shoulders.delta.y+(suit?1.2:0),(male?3.65:4)+torsoZ);
       const hood=isHood(s);
@@ -168,8 +195,9 @@ export function createStyles(g,profile){
       setWingFold(wing,s.fold*rad)
     }
     setWire(wire);tick(0,'Rest',false);box.makeEmpty();
-    for(const p of all)p.bounds(box)
+    for(const p of all)p.bounds(box);
+    vault.poseBounds(box)
   }
-  return {fit,tick,setWire,box,contact:vault.contact,release:vault.release,get cameraScale(){return cameraScale},get drop(){return drop},
+  return {fit,tick,setWire,box,get adjusted(){return vault.adjusted},pose:vault.pose,contact:vault.contact,release:vault.release,get cameraScale(){return cameraScale},get drop(){return drop},
     get triangles(){return all.reduce((n,p)=>n+p.triangles,0)}}
 }

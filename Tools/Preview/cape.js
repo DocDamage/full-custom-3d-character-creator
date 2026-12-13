@@ -38,12 +38,12 @@ function trainPattern(x,y){
 // Keep one posterior surface sample per 4 cm cell on each moving layer.
 // Skin these probes every frame so bent knees, greaves and shape edits push
 // the simulated fabric back. The journal sits over the pinned yoke.
-function probes(parts){
+export function probes(parts){
   const out=[];
   for(const mesh of parts){
-    if(!mesh.isSkinnedMesh||!(mesh.equipment?
+    if(!mesh.isSkinnedMesh||!(mesh.layer!==undefined|| (mesh.equipment?
       /^(Dawn|Samurai|Obsidian|Mirror)(Legs|Feet|Chest|Belt)$/.test(mesh.equipment):
-      /^(Skin|Base|Trail|Day|Sport)/.test(mesh.material.name)))continue;
+      /^(Skin|Base|Trail|Day|Sport)/.test(mesh.material.name))))continue;
     if(!mesh.visible)continue;
     const a=mesh.geometry.attributes.position.array,cells=new Map();
     for(let k=0;k<a.length;k+=3){
@@ -189,7 +189,7 @@ function solver(group,name,hemWidth,coordinates){
       for(const {xyz,norm,position,normal} of layers){
         xyz.set(position.array);norm.set(normal.array)
       }
-      contacts=probes(group.parts)
+      contacts=probes(group.parts.concat(group.layers||[]))
     }
     group.scene.updateMatrixWorld(true);
     for(const {mesh,k,a,point} of contacts)mesh.applyBoneTransform(k/3,point.fromArray(a,k));

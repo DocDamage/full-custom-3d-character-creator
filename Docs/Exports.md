@@ -49,4 +49,18 @@ blender -b --factory-startup --python-exit-code 1 -P Tests/ExportImport.py -- ch
 godot --headless --script Tests/ExportGodot.gd -- "$PWD/check/CL_Aeriel_Unreal.glb"
 ```
 
-These checks cover local file structure, meshes, skinning, image presence, clip playback data, T-pose geometry and round-trip import. Windows batch execution, the Unity and Unreal editors, and Mixamo's online auto-rigger require separate verification.
+These checks cover local file structure, meshes, skinning, image presence, clip playback data, T-pose geometry and round-trip import. The native tests below use geometry fixtures. The Windows batch wrapper and the online Mixamo service require separate verification.
+
+## Native editor checks
+
+From the repository root, generate the test GLBs, then supply the full paths to the three installed executables. This uses a new directory under Saved for each run. No existing engine project is opened.
+
+```powershell
+node Tools/Preview/buildStudio.mjs --extract
+node Tests/StudioExport.mjs
+node Tests/NativeImports.mjs $BlenderExe $UnityExe $UnrealEditorCmdExe
+```
+
+The runner targets Blender 5.3, Unity 6000.7.0f1 and Unreal 5.9 on Windows. Unity needs an active license. It imports the combined FBX as a Generic rig, samples both animation clips, and checks the skinned mesh. Unreal imports the skeletal mesh and separate animation takes, verifies the skeleton and compares the imported reference pose with the GLB. Both tests use the two-handed pose on female and male profiles. The runner prints the paths to the test projects and logs.
+
+Unreal Interchange reported different FBX cluster and pose matrices on the test characters. The reference-pose check compares each joint to five landmarks so that axis conversion does not affect the result. The maximum measured distance difference was below 0.001 cm. The smoke tests use untextured geometry. Check texture bindings, shading, cloth and retargeting in the destination project.

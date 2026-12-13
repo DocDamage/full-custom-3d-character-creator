@@ -142,7 +142,9 @@ footer{border-bottom:0;border-top:1px solid var(--line)}footer label{margin-left
 #chartRef img{display:block;max-width:88vw;max-height:77vh;margin-top:12px}
 #display,#guardBadge{position:absolute;right:16px;z-index:3;color:#dce7e9;background:#151c20ec;font-size:12px;border:1px solid #3c474e;border-radius:8px}
 #display{top:68px}#display summary{cursor:pointer;text-align:right;padding:8px 10px;color:var(--dim)}
-#display b{color:var(--green)}#display div{padding:2px 14px 14px}
+#display b{color:var(--green)}#display div{padding:2px 14px 14px;max-height:calc(100dvh - 258px);overflow:auto}
+#gearPose{accent-color:var(--green);width:auto;margin:4px 3px 4px 0}
+#styleTools label:has(#gearPose){font-size:12px;cursor:pointer;justify-content:flex-start}
 #display label{display:flex;align-items:center;gap:6px;padding:4px 0}
 #display select{width:100%;padding:6px 9px}
 #display small{display:block;margin:7px 0 10px;color:var(--green);font-size:12px}

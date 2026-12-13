@@ -110,6 +110,7 @@ function rigFrom(source,scene){
 }
 
 function animation(group,clip,byName){
+  clip=group.styles?.pose?.bake(clip)??clip;
   const repeats=clip.name.endsWith('_Walk')&&hasAttachmentMotion(group,clip.name)?3:1;
   const duration=clip.duration*repeats;
   const extra=attachmentTracks(group,{name:clip.name,duration});
@@ -218,6 +219,10 @@ function snapshot({group:g,renderer},name,mode,withClips){
   scene.updateMatrixWorld(true);rig.calculateInverses();
   if(mix)tPose(scene);
   const clips=withClips&&!text?g.animations.map(clip=>animation(g,clip,byName)):[];
+  if(!mix&&g.styles?.pose?.active){
+    g.styles.pose.copyPose(byName)
+    scene.updateMatrixWorld(true)
+  }
   return {scene,clips,dispose(){
     for(const tex of baked.values())tex.dispose();
     for(const mat of colors.values())mat.dispose();
@@ -257,11 +262,12 @@ export async function exportCharacter(context,name,mode,withClips=true){
   const time=activeClip?group.mixer.existingAction(activeClip)?.time:0;
   let data;
   try{
-    play('Rest');
+    group.styles?.pose?.reset();play('Rest');
     data=snapshot(context,name,mode,withClips)
   }finally{
     play(motion);
     if(activeClip&&time)group.mixer.update(time)
+    group.styles?.pose?.update()
   }
   try{
     if(mode==='mixamo'||mode==='obj')return wavefront(data.scene,mode==='mixamo');
