@@ -46,7 +46,16 @@ function surface(p,atlas,gain,skin){
                 +texture2D(sourceSheet,uv+vec2(0,d.y)).rgb+texture2D(sourceSheet,uv-vec2(0,d.y)).rgb;
           front=clamp(front+0.26*(front-a*0.25),front*.70,front*1.32);
         }
-        diffuseColor.rgb=mix(diffuseColor.rgb,front*skinMultiplier,vPortrait.z);
+        // Neutralise baked studio light near the projected portrait's edge.
+        // Keep high-frequency facial detail and the centre of the face intact.
+        vec3 base=diffuseColor.rgb;
+        vec3 target=max(skinRgb,vec3(0.0))*skinMultiplier;
+        float border=smoothstep(.0,.53,vPortrait.z)*(1.-smoothstep(.55,.91,vPortrait.z));
+        vec3 matched=mix(base,target,border*.47);
+        vec3 photo=front*skinMultiplier;
+        vec3 ratio=clamp((base+vec3(.035))/(target+vec3(.035)),vec3(.64),vec3(1.48));
+        photo*=mix(vec3(1.),ratio,min(.7,border));
+        diffuseColor.rgb=mix(matched,photo,smoothstep(.03,.98,vPortrait.z));
       `.replaceAll('CROWN',skin.crown.toFixed(3)))
   };
   mat.customProgramCacheKey=()=> 'fitted-portrait-1';
@@ -74,7 +83,7 @@ function uvMap(rest,attr,h,ref){
     const weight=soft(.43,.97,distance)*.64+soft(.22,.88,Math.abs(lower))*.36;
     const pxPerCm=lerp(f.dist/ref.gap,.475*f.width/ref.side,weight);
     const sx=center+x*pxPerCm;
-    const edge=(1-soft(.73,.96,distance))*(1-soft(.60,.97,brow))*(1-soft(.69,1,chin));
+    const edge=(1-soft(.60,.96,distance))*(1-soft(.52,.97,brow))*(1-soft(.55,1,chin));
     // Ivory geometry replaces the fainter printed tusks near the lip corners.
     const tusk=species==='ORC'&&![2,4].includes(h.col)
       ?soft(.19,.37,distance)*(1-soft(.62,.81,distance))*soft(.56,.88,lower)*(1-soft(1.12,1.44,lower)):0;

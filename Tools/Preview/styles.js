@@ -99,7 +99,8 @@ export function stylePanel(el,s,category,commit,remember,render){
         });
         el.scrollTop=top
       });
-      b.className='styleCard';b.dataset.style=d.code;b.setAttribute('aria-pressed',id===d.code);
+      b.className='styleCard';b.dataset.style=d.code;b.dataset.item=d.code;
+      if(d.hood)b.dataset.notice='A hood hides your hair, horns and other headwear.';b.setAttribute('aria-pressed',id===d.code);
       b.title=d.name+' · '+d.group;b.append(sprite(d),element('b','',d.code),element('small','',d.name));cards.append(b)
     }
     if(!result.length)el.append(element('p','','No matches in this group.'))

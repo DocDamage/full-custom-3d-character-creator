@@ -31,7 +31,10 @@ assert len(presets)==12
 body=(here/'index.html').read_text()
 data={s:base64.b64encode((src/(s+'.gz')).read_bytes()).decode() for s in cat['profiles']}
 script=(src/'studio.js').read_text().replace('</script',r'<\/script')
-html=body.replace('/*CSS*/',(here/'style.css').read_text()).replace('/*LOGIC*/',script)
+css='\n'.join((here/name).read_text(encoding='utf8') for name in ['style.css','studio.css'])
+html=body.replace('/*CSS*/',css).replace('/*LOGIC*/',script)
+looks={name:(root/'Examples/Shaders'/(name+'.hcc')).read_text(encoding='ascii') for name in ['Scarlet','Aeriel','Multi']}
+html=html.replace('/*DATA*/','/*DATA*/window.studioLooks='+json.dumps(looks)+';')
 rd=json.loads((root/'SourceArt/ShaderStyles.json').read_text())
 rd['regions']=json.loads((root/'SourceArt/ColorRegions.json').read_text())['regions']
 rd['tiles']={p.stem:'data:image/webp;base64,'+base64.b64encode(p.read_bytes()).decode() for p in (root/'SourceArt/ShaderTiles').glob('*.webp')}

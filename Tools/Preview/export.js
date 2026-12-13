@@ -84,6 +84,8 @@ export function installExport({getScene,getState,status}){
   </style><h2 id="exportTitle">Export character</h2>
   <label for="exportTarget">Destination</label><select id="exportTarget"></select>
   <p id="exportHelp"></p>
+  <div id="materialPreview" hidden></div>
+  <div id="exportSummary"></div>
   <label id="clipLine"><input type="checkbox" id="exportClips" checked> Include Idle and Walk</label>
   <small>Full detail · Current shape and expression baked in<br>3D files use standard materials. Shader Style effects stay in the preview. Save HCC for editable settings and PNG for the rendered look.</small>
   <div role="status" id="exportNote"></div>
@@ -95,12 +97,49 @@ export function installExport({getScene,getState,status}){
   let busy=false;
   const format=()=>['unity','unreal'].includes(target.value)?'zip':['mixamo','obj'].includes(target.value)?'obj':'glb';
   const title=()=>($('name').value.trim()||getState().name||'Hero').replace(/[^a-zA-Z0-9_-]/g,'_').slice(0,64);
+  function inspect(){
+    const {group,comparisonImages}=getScene()
+    if(!group?.fit)return
+    const mix=target.value==='mixamo',rigged=format()!=='obj'
+    const mats=new Set(),bones=new Set()
+    let tris=0,verts=0,bad=0
+    const sport=mix||group.parts.some(p=>p.visible&&p.material.name==='SportShorts')
+    function visit(p){
+      if(p.isBone)bones.add(p.name)
+      if(!p.isMesh)return
+      const mesh=(sport&&p.sportLevels?p.sportLevels:p.detailLevels)?.[0]??p.geometry
+      const a=mesh.attributes.position
+      if(!a||!mesh.index||mesh.index.count%3||!a.array.every(Number.isFinite)){bad++;return}
+      tris+=mesh.index.count/3;verts+=a.count;mats.add(p.material.name)
+    }
+    if(mix)group.parts.filter(p=>/^(Skin(Covered)?|Sport.*|Eyes|Teeth|Tongue)$/.test(p.material.name)).forEach(visit)
+    else group.scene.traverseVisible(visit)
+    const mb=(verts*(rigged?56:63)+tris*(rigged?12:36))/1048576
+    const lines=[tris.toLocaleString()+' full-detail triangles · '+verts.toLocaleString()+' vertices',
+      rigged?bones.size+' joints · '+mats.size+' surfaces · '+(clips.checked?'Idle and Walk':'No animation'):'Static geometry · No skeleton, textures or clips',
+      'Approx. '+mb.toFixed(1)+' MB of mesh data before textures and packaging']
+    if(rigged)lines.push('Metres · Y up · Standard materials · No cloth simulation')
+    if(!document.getElementById('guardBadge').hidden)lines.push('The fitted shape was adjusted to prevent folded triangles.')
+    if(!tris||bad||rigged&&!bones.size)lines.push('Invalid geometry or missing rig. Reopen the preset before exporting.')
+    go.disabled=!!(bad||!tris||rigged&&!bones.size)
+    const summary=$('exportSummary')
+    summary.textContent=lines.join('\n')
+    const preview=$('materialPreview')
+    preview.hidden=!rigged||getState().render.style==='Realistic'
+    preview.replaceChildren()
+    if(!preview.hidden){
+      const label=document.createElement('div')
+      label.textContent='Studio look                         Standard materials'
+      preview.append(comparisonImages(),label)
+    }
+  }
   function refresh(){
+    inspect()
     $('exportHelp').textContent=destinations[target.value][1];
     $('clipLine').hidden=format()==='obj';note.textContent='';
     go.textContent='Download '+format().toUpperCase()
   }
-  target.onchange=refresh;
+  target.onchange=clips.onchange=refresh;
   $('export').onclick=()=>{
     if($('save').disabled){status('Finish loading or exit Compare first');return}
     refresh();dlg.showModal()

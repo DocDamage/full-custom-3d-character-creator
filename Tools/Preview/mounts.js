@@ -1,9 +1,10 @@
+import {handFit} from './handFit.js';
 import {buildHorns} from './beastmodels.js';
 import {articulatedTail,tickAccessory} from './motion.js';
 import {buildProp} from './propmodels.js';
 import {outfitFitter} from './fitting.js';
 import {layers,suitAt,props,covered} from './wire.js';
-import {Box3,MathUtils} from 'three';
+import {Box3,MathUtils,Vector3} from 'three';
 const clamp=MathUtils.clamp;
 export function mountVault(g,profile,env,skin,scalp,spine,ops){
   const {socket,part,anchor,pair}=ops,male=profile==='Male',m=male?1.08:1;
@@ -15,13 +16,16 @@ export function mountVault(g,profile,env,skin,scalp,spine,ops){
     slots.push(gear[k])
   }
   const seatY=male?92:83,seatZ=male?-11.2:-10;
-  const palm=[male?-54:-46,male?101:92,male?29:22];
-  const grip=anchor(skin,...palm),seat=anchor(g.parts.find(p=>p.material.name==='SkinCovered')??skin,0,seatY,seatZ);
+  const grip=handFit(skin,anchor),seat=anchor(g.parts.find(p=>p.material.name==='SkinCovered')??skin,0,seatY,seatZ);
   const waist=pair(skin,14,male?105:96,4),waistBack=anchor(skin,0,male?105:96,male?-7:-3);
   const belly=anchor(skin,0,male?105:96,14);
-  let brush;
+  let brush,held;
+  const contact=()=>held?.position.clone()??new Vector3(male?-51:-44,male?101:92,male?29:22);
   function fit(s,head,shoulders,rear,depth,torsoZ){
     const ids=layers.map((_,i)=>suitAt(s,i)),x=s.extra;
+    grip.release();
+    held=gear.Prop.replace(x.Prop,()=>buildProp(x.Prop));
+    grip.fit(held);
     outfit.fit(ids);
     const horn=horns.replace(covered(s)?'':x.Horns,()=>buildHorns(x.Horns));
     let camera=1;
@@ -41,13 +45,10 @@ export function mountVault(g,profile,env,skin,scalp,spine,ops){
     const radius=clamp(1+(belly().z-waistBack().z)/20,.46,2.1);
     const layer=ids[2]||s.armor.Chest?1.18:1,belt=ids[5]||s.armor.Belt?1.18:1;
     for(const k of props){
+      if(k==='Prop')continue;
       const code=x[k],p=gear[k].replace(code,()=>buildProp(code));
       if(!p)continue;
-      if(k==='Prop'){
-        p.position.set(...palm).add(grip());
-        const profile=/^(FX|BW[123]-0[123])/.test(code);
-        p.rotation.set(0,profile?-.87:0,profile?0:.20)
-      }else if(k==='GearBelt'){
+      if(k==='GearBelt'){
         const b=(male?1.18:1.12)*belt;
         p.position.set(0,male?105:96,4).add(waistFit.delta);
         p.scale.set(b*waistFit.width,m,b*radius)
@@ -64,6 +65,6 @@ export function mountVault(g,profile,env,skin,scalp,spine,ops){
     }
     return camera
   }
-  function tick(dt,motion){return tickAccessory(brush,dt,motion)}
-  return {fit,tick,slots}
+  function tick(dt,motion,seek){return tickAccessory(brush,dt,motion,seek)}
+  return {fit,tick,slots,contact,release:grip.release}
 }

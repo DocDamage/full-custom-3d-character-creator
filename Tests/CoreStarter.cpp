@@ -176,7 +176,7 @@ bool heads(const std::string& profile) {
             id=="EyeScale" || id=="NoseScale" || id=="MouthScale" || id=="EarScale")
             value=0.f;
     }
-    cleared.materials.at("SkinTone")=.15f;
+    // Clearing or changing heads must preserve the custom tint in base.
     IdSet checked;
     std::set<int> sheets;
     std::set<Values> distinct;
@@ -215,7 +215,7 @@ bool heads(const std::string& profile) {
         const auto dark=skinTint(darker);
         for (std::size_t i=0;i<color.size();++i)
             if (!std::isfinite(color[i]) || color[i]<0.f || dark[i]>color[i] ||
-                std::abs(dark[i]-.2f*color[i]/.88f)>.00001f)
+                std::abs(dark[i]-.2f*color[i]/(1.f-.8f*base.materials.at("SkinTone")))>.00001f)
                 return fail("Invalid head tint " + id);
         std::string wire, canonical;
         Appearance decoded;

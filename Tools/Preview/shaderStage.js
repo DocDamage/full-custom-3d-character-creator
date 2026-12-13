@@ -77,7 +77,7 @@ let layer,ids,fail=false;
 const target=()=>new T.WebGLRenderTarget(1,1,{minFilter:T.NearestFilter,magFilter:T.NearestFilter});
 function captureID(ctx,x,y){
   const {renderer,scene,camera,platform}=ctx(),c=renderer.domElement,box=c.getBoundingClientRect();
-  if(!pick||current!=='NoirInk')return;
+  if(!pick)return;
   const px=Math.floor((x-box.left)/box.width*c.width),py=Math.floor((y-box.top)/box.height*c.height);
   if(px<0||px>=c.width||py<0||py>=c.height)return;
   ids??=target();

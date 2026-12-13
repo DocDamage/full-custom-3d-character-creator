@@ -108,7 +108,7 @@ export function buildHair(code,color=0x593525){
         const a=j/k*tau,b=boundary(a),f=fade?smooth(.26,.73,t*b):0,
           y=t*b-(fade?max(0,b-.97)*(.26+(.13*Number(is('MHS',3,5,6)||is('MHT',4,7))))*pow(t,4):0),
           d=mix(volume,.24,f)*smooth(1.02,.86,t)+.15+texture*rand(-.027,.048),
-          p=shell(a,y,i===n?-.26:d),c=rand(.69,.83)*(1+texture*rand(-.49,.6));
+          p=shell(a,y,i===n?-.16:d),c=rand(.69,.83)*(1+texture*rand(-.49,.6));
         vert(p,c*(fade?1+1.4*pow(t,6)*smooth(.22,.91,1-cos(a)):.9));
       }
       if(i>1) join(start,start-k,k);
@@ -561,6 +561,7 @@ export function buildHair(code,color=0x593525){
     default: throw new Error('Unknown hairstyle '+code);
   }
   const g=new T.BufferGeometry();
+  g.userData.cap={rows:fade?52:29,columns:fade?106:80};
   g.setAttribute('position',new T.Float32BufferAttribute(xyz,3));
   g.setAttribute('color',new T.Float32BufferAttribute(rgb,3));
   g.setIndex(indices);

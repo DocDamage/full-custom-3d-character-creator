@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {seatHair} from './scalp.js';
 import {buildHair} from './hairmodels.js';
 import {articulatedWings,setWingFold,tickAccessory} from './motion.js';
 import {buildCloak} from './cloakmodels.js';
@@ -124,12 +125,12 @@ export function createStyles(g,profile){
   let mantle,flutter,wing,time=0,cameraScale=1,drop=0;
   const box=new T.Box3();
   function setWire(w){for(const p of all)p.wire(w)}
-  function tick(dt,motion,cloth){
+  function tick(dt,motion,cloth,seek){
     const moving=motion!=='Rest',walk=motion==='Walk';
-    time=moving?time+dt:0;
-    const tailChanged=vault.tick(dt,motion);
+    time=moving?(seek??time+dt):0;
+    const tailChanged=vault.tick(dt,motion,seek);
     flutter?.(dt,time,walk,moving&&cloth);
-    return tickAccessory(wing,dt,motion)||tailChanged
+    return tickAccessory(wing,dt,motion,seek)||tailChanged
   }
   function fit(s,wire){
     const cut=s.hair&&!covered(s)&&s.cut;
@@ -142,6 +143,7 @@ export function createStyles(g,profile){
     if(h){
       h.position.set(delta.x,y+delta.y-3*(height-1),z+delta.z);
       h.scale.set((male?1.068:1)*width,(male?1.055:1)*height,(male?1.059:1)*(.42*width+.58*height));
+      seatHair(h,skin,profile);
       const geo=h.children[0].geometry.boundingBox;
       const tail=Math.max(0,-geo.min.y-12);
       drop=Math.min(12,tail*.4);
@@ -168,6 +170,6 @@ export function createStyles(g,profile){
     setWire(wire);tick(0,'Rest',false);box.makeEmpty();
     for(const p of all)p.bounds(box)
   }
-  return {fit,tick,setWire,box,get cameraScale(){return cameraScale},get drop(){return drop},
+  return {fit,tick,setWire,box,contact:vault.contact,release:vault.release,get cameraScale(){return cameraScale},get drop(){return drop},
     get triangles(){return all.reduce((n,p)=>n+p.triangles,0)}}
 }

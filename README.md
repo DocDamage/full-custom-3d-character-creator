@@ -1,8 +1,12 @@
-# Character Lab · Motion, shaders and export
+# Character Lab Studio
+
+[Studio guide and verification](Docs/Studio.md) · [3D export guide](Docs/Exports.md) · [Unreal build](Docs/Windows.md)
+
+Choose **Character → Characters** for starter looks. **Library** stores snapshots and recovers local drafts. Use **Wardrobe → Armor** for the complete armor gallery, **Currently worn** to inspect individual pieces, and **Gear** with the **Hand** camera for cosmetic prop placement. Use Ctrl K to search. Portrait changes retain the skin tint.
 
 **Running from GitHub** — Download and extract the entire branch. Keep the `Offline` folder beside `CharacterLab.html` and double-click the HTML file. The four local scripts contain the model data. No server, installation or Git LFS is needed.
 
-For the original single-file edition, run `node Tools/Preview/standalone.mjs` from the project folder. It verifies the SHA-256 checksum and writes `Saved/CharacterLab.html`. You can use that copy on its own.
+For a portable single-file edition, run `node Tools/Preview/standalone.mjs` from the project folder. It writes `Saved/CharacterLab.html` and reports its SHA-256 hash. You can use that copy on its own.
 
 Open **CharacterLab.html** in desktop Chrome or Edge. The editor runs offline. To start with a finished character, use **Open preset** and choose **Examples/Shaders/Scarlet.hcc** or **Examples/Shaders/Aeriel.hcc**. Select **Full body** and **Walk**.
 
@@ -16,13 +20,13 @@ Open **CharacterLab.html** in desktop Chrome or Edge. The editor runs offline. T
 | Export a rigged character | [Export 3D](Docs/Exports.md) creates a GLB, a local Blender conversion kit for Unity or Unreal FBX, a clean Mixamo OBJ or a static equipped OBJ. |
 | Review the native implementation | [Unreal shader notes](Docs/NativeShaders.md) and [Windows build](Docs/Windows.md) describe the source, remaining work and required tools. |
 
-**Gear** contains 126 wrist-mounted visual props and 36 other accessories. The handheld props follow the wrist through the body clips. Individual finger poses, two-hand posing, gameplay behavior and collisions are outside this visual equipment system. Inspect attachment placement at extreme proportions.
+**Gear** contains 126 handheld visual props and 36 other accessories. The browser fits the right hand and fingers to the selected prop using the shaped skin and the prop’s central cross-section. The fit is part of the exported geometry. Two-hand posing, gameplay behavior and full collision simulation remain outside this system. Inspect placement at extreme proportions.
 
 **Validation limits** — The offline editor, portable C++ code, Blender import and Godot GLB import were exercised. Unreal Engine 5.9 and Unity editor runs, the Mixamo service, Windows packaging, Mutable and Chaos cloth remain unverified or incomplete. The native editor has a different shader control surface. The browser exporter uses standard materials. To keep the exact rendered style, save the editable HCC and a PNG separately.
 
 ## Outfits and equipment
 
-Open **CharacterLab.html** in desktop Chrome or Edge. Choose **Outfits**, **Horns**, **Tails** or **Gear** on the left. Try **ARM-01** and expand **equipped · edit pieces** to remove a layer. Use the **Equip entire set** menu to swap one numbered piece at a time. **Open preset** loads any of the 61 new example looks under **Examples/Vault**.
+In **Wardrobe**, choose **Armor**, **Outfits**, **Horns**, **Tails** or **Gear**. Try **Armor → ARM-01** and expand **equipped · edit pieces** to remove a layer. Use the **Equip entire set** menu to swap one numbered piece at a time. **Open preset** loads any of the 61 example looks under **Examples/Vault**.
 
 [Equipment guide](Docs/Vault.md) · [Actual 3D renders](Docs/Tests/CharacterLab-Vault.png) · [Mesh index](Content/Vault/Index.csv)
 
@@ -44,7 +48,7 @@ Open **CharacterLab.html** in desktop Chrome or Edge. Choose **Hairstyles**, **C
 
 Open **CharacterLab.html**. The editor starts in **Heads** with W-01 on the female profile. Choose a group or search for a code such as **ELF-03**. Switch to the male profile for codes such as **DRG-06**. There are 140 choices on each profile. The thumbnails show your supplied reference portraits. The viewport shows the editable 3D results.
 
-Use **Face details**, **Nose**, **Mouth** and **Ears** for adjustments. Use **Hairstyles** to pick a cut and color. **+ Hair** restores the selected cut or the original swept crop. **Shave** hides it. Choosing a different head replaces the 24 local facial settings and restores skin tint to 15%. Body dimensions, gear and hair stay in place. **Reset** in Heads restores the base face. **Undo** brings the previous look back.
+Use **Face details**, **Nose**, **Mouth** and **Ears** for adjustments. Use **Hairstyles** to pick a cut and color. **+ Hair** restores the selected cut or the original swept crop. **Shave** hides it. Choosing a different head replaces the 24 local facial settings. Body dimensions, tint, gear and hair stay in place. **Reset** in Heads restores the base face. **Undo** brings the previous look back.
 
 [Rendered gallery](Docs/Tests/CharacterLab-Heads.png) · [All 140 female renders](Docs/Tests/Female-Heads.png) · [All 140 male renders](Docs/Tests/Male-Heads.png) · [How the heads work](Docs/Heads.md)
 

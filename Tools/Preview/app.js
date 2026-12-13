@@ -1,18 +1,23 @@
 import {shaderPanel,exitPanel,refreshRegions,resetLook} from './shaderPanel.js';
+import {installLibrary} from './library.js'
+import {studio,notice,thumbnail} from './studio.js'
+import {armor,equipped,reconcile} from './wardrobe.js'
+import {clearTiles,queueTiles} from './tiles.js'
 import {installExport} from "./export.js";
-import {exportScene} from "./scene.js";
+import {exportScene,proofSheet} from "./scene.js";
 import {vaultPanel,vaultTabs,clearVault} from './vault.js';
 import {stylePanel,styleSlots,resetStyle} from './styles.js';
 import {gallery,applyHead,faceKeys} from './gallery.js';
 import {read,write,roll,catalog,presets,isBody} from './wire.js';
 import {chartPanel,resetChart} from './chart.js';
 import {show,detail,frame,play,toggleWire,lighting,angle,snapshot,stature} from './scene.js';
-import {armorPanel,clear,switchProfile} from './armor.js';
+import {clear,switchProfile} from './armor.js';
 const $=id=>document.getElementById(id);
 let s=read(presets.Female_Average);s.name='Hero';
 s.outfit='OutfitSport';
 applyHead(s,catalog.heads[0]);s.hair=false;
 let baseline=structuredClone(s), category='Heads', compare=false, advanced=false;
+let mask=null,queued=0,workspace,library
 const redo=[],undo=[],pins=new Set(),face={};
 const paths={
   Heads:'M3 4h18v16H3zM12 4v16M5 16c0-3 5-3 5 0m4 0c0-3 5-3 5 0M6 10a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0m9 0a1.6 1.6 0 1 0 3.2 0 1.6 1.6 0 1 0-3.2 0',
@@ -112,7 +117,7 @@ const shared={Breasts:Object.values(panels.Breasts).flat(),Rear:Object.values(pa
   Head:sections.Head.slice(0,5),Nose:['NoseScale'],Mouth:['MouthScale'],Ears:['EarScale']};
 for(const k of shared.Rear)bodyLabels[k]??=bodyLabels[k.replace('Glute','Breast')];
 const chestTitle=()=>s.profile==='Male'?'Pectorals':'Breasts';
-const sectionTitle=id=>id==='Breasts'?chestTitle():id==='Head'?'Face details':id;
+const sectionTitle=id=>id==='Breasts'?chestTitle():id==='Head'?'Face details':({Wardrobe:'Base clothing',Outfits:'Outfits',Delivery:'Export options',Start:'Characters',Equipped:'Currently worn','Shader Style':'Shader Style',Gear:'Gear'})[id]||id;
 const words=k=>k.replace(/([a-z])([A-Z])/g,'$1 $2');
 function label(k){
   const searching=$('search').value.trim();
@@ -140,36 +145,72 @@ function updateFit(){
 let serial=0;
 async function render(){
   const ticket=++serial;updateFit();
-  const state=compare?baseline:s;
+  const state=compare?baseline:mask?structuredClone(s):s;
+  if(mask&&!compare)mask(state)
   $('save').disabled=$('export').disabled=true;
   if($('family').textContent!==state.profile.toUpperCase())status('Loading anatomy…');
   $('family').textContent=state.profile.toUpperCase();
   $('undo').disabled=!undo.length;$('redo').disabled=!redo.length;
   $('compareBadge').hidden=!compare;
   $('compare').classList.toggle('sel',compare);
+  $('compare').setAttribute('aria-pressed',compare);
+  $('library').disabled=compare||!!mask;
   $('controls').inert=compare;$('styleTools').inert=compare;$('headTools').inert=compare;
   select('profiles',state.profile);
   try{
     await show(state,face);
     if(ticket===serial){
-      $('save').disabled=$('export').disabled=compare;
+      $('save').disabled=$('export').disabled=compare||!!mask;
       if(!compare)refreshRegions();
-      status(compare?'Viewing saved state':'Ready')
+      status(compare?'Viewing saved state':mask?'Preview only':'Ready')
     }
   }catch(e){
-    $('loading').textContent='3D preview unavailable. Check WebGL 2 in your browser.';
+    if(ticket!==serial)return
+    $('loading').hidden=false
+    $('loading').textContent=e.message.startsWith('Missing Offline/')?e.message:'3D preview unavailable. Check WebGL 2 in your browser.';
     status(e.message);console.error(e)
   }
 }
 function remember(){
-  undo.push(structuredClone(s));if(undo.length>64)undo.shift();redo.length=0;compare=false
+  mask=null
+  undo.push({s:structuredClone(s),face:{...face},name:$('name').value})
+  if(undo.length>64)undo.shift()
+  redo.length=0;compare=false
+  library?.changed()
+}
+function schedule(){
+  if(!queued)queued=requestAnimationFrame(()=>{queued=0;render()})
 }
 function commit(fn){
-  remember();fn();draw();render()
+  remember()
+  const old=s
+  fn()
+  if(s===old)reconcile(undo.at(-1).s,s)
+  draw();render()
 }
 function restore(a,b){
   if(!a.length)return;
-  compare=false;b.push(s);s=a.pop();draw();render()
+  compare=false;mask=null
+  b.push({s,face:{...face},name:$('name').value})
+  const item=a.pop();s=item.s;$('name').value=item.name
+  for(const k of Object.keys(face))delete face[k]
+  Object.assign(face,item.face)
+  library.changed();draw();render()
+}
+function loadCharacter(next){
+  commit(()=>{
+    s=next;baseline=structuredClone(s);$('name').value=s.name
+    catalog.expressions.forEach(k=>face[k]=0)
+    if(s.seed!=='-')$('seed').value=s.seed
+  })
+}
+function go(id){
+  mask=null
+  category=id;$('search').value='';draw();$('controls').scrollTop=0
+  if(!workspace.locked&&!['Start','Favorites','Delivery','Motion','Shader Style','Equipped'].includes(id)){
+    goToView(panelView(id));if(['Capes','Wings','Tails'].includes(id))angle('Back')
+  }
+  render()
 }
 function control(k,expression){
   const values=expression?face:s.v,signed=isBody(k);
@@ -205,19 +246,19 @@ function control(k,expression){
     }
     lockUI();row.append(pin)
   }
-  const reset=btn('↺',()=>{if(!expression)remember();values[k]=k==='SkinTone'?.15:0;refresh();render()});
+  const reset=btn('↺',()=>{remember();values[k]=k==='SkinTone'?.15:0;refresh();render()});
   reset.title='Reset '+label(k);reset.setAttribute('aria-label',reset.title);row.append(reset);
-  r.oninput=()=>{if(!started&&!expression)remember();started=true;values[k]=Number(r.value);refresh();render()};
+  r.oninput=()=>{if(!started)remember();started=true;values[k]=Number(r.value);refresh();library.changed();schedule()};
   r.onchange=()=>{started=false};
   refresh();$('controls').append(box)
 }
 function draw(){
   const el=$('controls'),q=$('search').value.trim().toLowerCase();
   $('chestTab').lastChild.textContent=chestTitle();
-  el.replaceChildren();select('menu',sectionTitle(category));$('category').textContent=q?'Search':sectionTitle(category);
+  clearTiles(el);el.replaceChildren();workspace.sync(category,q);$('category').textContent=q?'Search':sectionTitle(category);
   const shader=!q&&category==='Shader Style';
-  $('resetCat').hidden=!!q||shader;
-  $('search').hidden=shader;
+  $('resetCat').hidden=!!q||shader||['Start','Favorites','Delivery','Equipped','Motion'].includes(category);
+  $('search').hidden=false;
   if(!shader)exitPanel();
   $('depth').style.display=(!q&&['Head','Nose'].includes(category))?'flex':'none';
   $('jump').hidden=!!q||category!=='Body';
@@ -229,9 +270,59 @@ function draw(){
   $('headTools').inert=compare;
   const vault=!q&&vaultTabs.includes(category);
   $('styleTools').hidden=!vault&&(!!q||!styleSlots[category]);
-  if(shader){shaderPanel(el,s,commit,remember,render,status);return}
+  if(!q&&category==='Start'){
+    el.innerHTML='<h4>Starter looks</h4>'
+    for(const [name,data] of Object.entries(window.studioLooks||{})){
+      const look=read(data)
+      el.append(btn(name+'  ·  '+look.profile,()=>{loadCharacter(look);go('Equipped');goToView('Full body')},'choice'))
+    }
+    el.insertAdjacentHTML('beforeend','<h4>Fit presets</h4>')
+    for(const [id,data] of Object.entries(presets))if(id.startsWith(s.profile+'_')){
+      el.append(btn(id.split('_')[1],()=>{loadCharacter(read(data));go('Body')},'choice'))
+    }
+    el.append(btn('Browse your library',()=>$('library').click(),'choice'))
+    return
+  }
+  if(!q&&category==='Favorites'){workspace.results(el,'',true);return}
+  if(!q&&category==='Delivery'){
+    el.innerHTML='<h4>Editable character</h4><p>Keep an HCC file to edit your sliders, wardrobe and shader choices later.</p>'
+    el.append(btn('Save preset',()=>$('save').click(),'choice'))
+    el.insertAdjacentHTML('beforeend','<h4>Rendered portrait</h4><p>Capture the current camera, lighting and shader style.</p>')
+    el.append(btn('Save PNG',()=>$('snapshot').click(),'choice'))
+    el.append(btn('Save front, side and back',()=>proofSheet(s.name,s.render),'choice'))
+    el.append(btn('Save all 11 shader styles',()=>proofSheet(s.name,s.render,true),'choice'))
+    el.insertAdjacentHTML('beforeend','<h4>3D model</h4><p>Review geometry, animation and materials for your destination.</p>')
+    el.append(btn('Review export',()=>$('export').click(),'choice primary'));return
+  }
+  if(!q&&category==='Motion'){
+    el.innerHTML='<h4>Body animation</h4>'
+    for(const b of $('motion').children)el.append(btn(b.textContent,()=>b.click(),'choice'))
+    el.insertAdjacentHTML('beforeend','<h4>Secondary motion</h4>')
+    for(const id of ['Wings','Tails','Capes'])el.append(btn(id,()=>go(id),'choice'))
+    el.append(btn('Toggle cape simulation',()=>$('cloth').click(),'choice'))
+    return
+  }
+  if(!q&&category==='Equipped'){
+    equipped(el,s,commit,btn,go,value=>{mask=value;render()});return
+  }
+  if(shader){shaderPanel(el,s,commit,remember,schedule,status);return}
   if(vault){vaultPanel(el,s,category,commit);return}
-  if(!$('styleTools').hidden){stylePanel(el,s,category,commit,remember,render);return}
+  if(!$('styleTools').hidden){
+    stylePanel(el,s,category,commit,remember,schedule)
+    if(category==='Hairstyles'){
+      const views=document.createElement('div')
+      views.className='switch';views.id='tileView'
+      for(const name of ['Front','Side','Back']){
+        views.append(btn(name,()=>{
+          select('tileView',name)
+          for(const card of el.querySelectorAll('[data-item]'))queueTiles(card,s.profile,name.toLowerCase())
+          if(!workspace.locked)angle(name)
+        }))
+      }
+      $('styleTools').append(views);select('tileView','Front')
+    }
+    return
+  }
   if(!q&&category==='Heads'){
     gallery(el,s,commit,()=>{if(!$('views').querySelector('.sel')?.textContent.includes('Face'))goToView('Face')});return
   }
@@ -247,7 +338,19 @@ function draw(){
     }
     updateJump();return
   }
-  if(!q&&category==='Armor'){armorPanel(el,s,commit,icon,btn);return}
+  if(!q&&category==='Armor'){armor(el,s,commit,icon,btn);return}
+  if(!q&&category==='Skin'){
+    el.insertAdjacentHTML('beforeend','<h4>Complexion</h4><p>The tint stays with your character when you change heads.</p>')
+    el.append(btn('Use this head’s default tint',()=>commit(()=>s.v.SkinTone=.15),'choice'))
+    const scale=document.createElement('div');scale.className='toneRow'
+    for(const t of [0,.15,.3,.45,.6,.75,.9,1]){
+      const b=btn('',()=>commit(()=>s.v.SkinTone=t))
+      const rgb=catalog.heads.find(h=>h.id===s.head)?.rgb||[.88,.74,.65]
+      b.style.backgroundColor='rgb('+rgb.map(v=>Math.round(v*255*Math.pow(1-.8*t,.45))).join(',')+')'
+      b.title='Tint '+Math.round(t*100)+'%';b.setAttribute('aria-label',b.title);scale.append(b)
+    }
+    el.append(scale)
+  }
   if(!q&&category==='Wardrobe'){
     const choice=(name,active,fn)=>el.append(btn(name,()=>commit(fn),'choice'+(active?' sel':'')));
     el.innerHTML='<h4>Clothing</h4>';
@@ -274,27 +377,25 @@ function draw(){
     if(!q&&!advanced&&['Head','Nose'].includes(group)&&count>=5)break;
     control(k,group==='Expression');count++
   }
-  if(!count)el.textContent='No matching controls.';
+  if(!count&&$('matches').hidden)el.textContent='No matching controls or assets.';
   if(!q&&category==='Expression')el.insertAdjacentHTML('beforeend','<p>Expressions are preview poses. Your preset stores the underlying face.</p>');
 }
 function panelView(id){
   if(id==='Breasts')return 'Chest';
   if(id==='Rear')return 'Rear view';
+  if(id==='Gear'&&s.extra.Prop)return 'Hand';
   return ['Horns','Hairstyles','Heads','Head','Nose','Ears','Mouth','Expression'].includes(id)?'Face':'Full body'
 }
 function goToView(id){
+  if(workspace?.locked)return
   frame(id);select('views',id)
 }
 function switcher(id,click){
   return [...$(id).children].forEach(b=>b.onclick=()=>{select(id,b.textContent);click(b.textContent)})
 }
-for(const [id,d] of Object.entries(paths)){
-  const b=btn(sectionTitle(id),()=>{category=id;$('search').value='';draw();$('controls').scrollTop=0;
-    if(id!=='Shader Style')goToView(panelView(id));if(id==='Capes'||id==='Wings'||id==='Tails')angle('Back')
-  });
-  if(id==='Breasts')b.id='chestTab';
-  b.insertAdjacentHTML('afterbegin',icon(d));$('menu').append(b)
-}
+workspace=studio({state:()=>s,go,commit,btn,paths,icon,label:sectionTitle})
+$('searchOpen').onclick=()=>{$('search').focus();$('search').select()}
+library=installLibrary({state:()=>s,open:loadCharacter,notice,image:thumbnail})
 switcher('profiles',id=>commit(()=>{
   if(id!==s.profile)s.head='';
   switchProfile(s,id)
@@ -354,17 +455,17 @@ $('roll').onclick=()=>{
   if(!Number.isInteger(n)||n<0||n>4294967295)return status('Use a seed from 0 to 4294967295');
   commit(()=>roll(s,n,pins));$('seed').value=(n+1)>>>0
 };
-$('compare').onclick=()=>{compare=!compare;if(compare)exitPanel();else draw();render()};
+$('compare').onclick=()=>{mask=null;compare=!compare;if(compare)exitPanel();else draw();render()};
 $('reset').onclick=()=>commit(()=>{s=read(presets[s.profile+'_Average']);s.outfit='OutfitSport';catalog.expressions.forEach(k=>face[k]=0)});
 $('resetCat').onclick=()=>{
-  if(category==='Expression'){catalog.expressions.forEach(k=>face[k]=0);draw();render();return}
+  if(category==='Expression'){remember();catalog.expressions.forEach(k=>face[k]=0);draw();render();return}
   commit(()=>{
     if(vaultTabs.includes(category))clearVault(s,category);
     if(styleSlots[category])resetStyle(s,category);
     if(category==='Size chart')resetChart(s);
     if(category==='Heads')applyHead(s,null);
-    if(category==='Armor')clear(s);
-    if(category==='Wardrobe'){clearVault(s,'Outfits');s.outfit='OutfitSport';s.hair=true;s.cut=s.dye=''}
+    if(category==='Armor'){clear(s);clearVault(s,'Armor')}
+    if(category==='Wardrobe')s.outfit='OutfitSport'
     if(category==='Skin')s.v.SkinTone=.15;
     for(const [k,g] of Object.entries(catalog.morphs))if(g===category||shared[category]?.includes(k))s.v[k]=0
   })
@@ -385,7 +486,7 @@ $('save').onclick=()=>{
   let content;try{content=write(s)}catch(e){status('Preset rejected. Check colors and equipment.');return}
   const url=URL.createObjectURL(new Blob([content],{type:'application/octet-stream'}));
   const a=document.createElement('a');a.href=url;a.download='Look_'+id+'.hcc';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000);
-  baseline=structuredClone(s);status('Exported '+id)
+  baseline=structuredClone(s);library.mark();library.recent(content);status('Exported '+id)
 };
 $('open').onclick=()=>$('file').click();
 $('file').onchange=async()=>{
@@ -393,9 +494,8 @@ $('file').onchange=async()=>{
   try{
     if(f.size>65536)throw Error('Preset exceeds 64 KB');
     const loaded=read(new TextDecoder('utf-8',{fatal:true,ignoreBOM:true}).decode(await f.arrayBuffer()));
-    commit(()=>{s=loaded;baseline=structuredClone(s);$('name').value=s.name});
-    if(s.seed!=='-')$('seed').value=s.seed
-  }catch(e){status(e.message)}
+    loadCharacter(loaded);library.mark();library.recent(write(loaded))
+  }catch(e){status(e.message);notice(e.message)}
 };
 goToView('Face');select('depth','Basic');draw();render();
 installExport({getScene:exportScene,getState:()=>s,status});

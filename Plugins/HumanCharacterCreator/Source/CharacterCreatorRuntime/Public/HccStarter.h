@@ -102,13 +102,13 @@ inline bool isHeadControl(std::string_view id) {
 }
 
 // Saved IDs and morphs are independent so later edits survive reopening.
-// Passing nullptr restores just the face controls and skin to neutral.
+// Picking or clearing a face preserves the edited skin tint.
 inline void setHead(Appearance& look, const HeadPreset* head) {
     if (head) look.equipment["Face"]=head->id;
     else look.equipment.erase("Face");
     for (std::size_t i=0;i<std::size(headControls);++i)
         look.morphs[headControls[i]]=head ? head->values[i] : 0.f;
-    look.materials["SkinTone"]=starter().controls.at("SkinTone").initial;
+    look.materials.try_emplace("SkinTone",starter().controls.at("SkinTone").initial);
 }
 
 inline std::string applyHead(Session& session, std::string_view id) {

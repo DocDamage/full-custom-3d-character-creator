@@ -65,12 +65,12 @@ export function armorPanel(el,s,commit,icon,btn){
   for(const id of sets){
     const [label,desc]=collections[id];
     const b=control(label,()=>full(s,id),style===id?'sel':'','set'+id);
-    b.title=desc;b.setAttribute('aria-pressed',style===id);
+    b.title=desc;b.dataset.item=id;b.dataset.notice='Replaces the complete set and selects Trail leather underneath.';b.setAttribute('aria-pressed',style===id);
     el.querySelector('.collections').append(b);
   }
   const all=control('Equip full set',()=>full(s,style),'','suit');
   all.title=collections[style][1];
-  const off=control('Remove armor',()=>{s.style=style;s.armor={}},'','strip');
+  const off=control('Remove these pieces',()=>{s.style=style;s.armor={}},'','strip');
   off.disabled=!count;
   el.querySelector('.armorOps').append(all,off);
   if(hasDawn)for(const id of ['Dawn','Frost','Ember']){

@@ -8,7 +8,7 @@ Use the **Heads** panel. Pick a body profile, filter by group or type a code suc
 
 - **Face details**, **Nose**, **Mouth** and **Ears** adjust the selected face. **Advanced** reveals the additional face and nose controls.
 - **+ Hair** shows the chosen cut or the original swept crop. **Shave** hides it. [Hairstyles](Styles.md) contains the 60 additional cuts. A helmet hides the hairstyle and conflicting horns or ears. **Hide helm** removes the helmet from the look and can be undone.
-- **Reset** in Heads returns the original base head and the default skin setting. It leaves the outfit, armor, hairstyle, head size and body proportions in place. **Reset all** restores the original sportswear look with the swept crop.
+- **Reset** in Heads returns the original base head and keeps the tint, outfit, armor, hairstyle, head size and body proportions. Reset the tint separately under **Skin**. **Reset all** restores the original sportswear look with the swept crop.
 - **Save preset** writes the selected ID and your edited values. **Open preset** restores them. A sample save for each head is under [Examples/Heads](../Examples/Heads).
 - Switching profiles keeps the slider values and clears the selected head. Choose a tile in the new profile to load that head's shape and skin. Locked controls apply to seeded randomization. They do not prevent an explicit head choice.
 - The former Beauty control has been removed. Catalog 3 files are validated before the obsolete field is discarded. Catalogs 1 and 2 retain their existing migration rules. Old saves load with the base head until you choose a new one.

@@ -56,8 +56,8 @@
     },
     {
       "path": "CharacterLab.html",
-      "bytes": 21657620,
-      "sha256": "557d4d0efa8a038475b2faf7422f05fcd9d41eeb38c1e9644f2e85d82d1adbf2",
+      "bytes": 21704421,
+      "sha256": "a9335921f238c537cf948cc73aa700b89443ef450c96106bcbed09ced6920657",
       "source": "preview",
       "inputs": [
         "SourceArt/Male/SK_Male_Collection.blend",
@@ -2795,8 +2795,8 @@
     {
       "path": "Docs/Heads.md",
       "source": "project",
-      "bytes": 6095,
-      "sha256": "d7384cb7eb3d2bed9234e34410949f05e08637ee323236a7feea59fe84cc8419"
+      "bytes": 6104,
+      "sha256": "f1efd21bf2bbc1fe5ff0335e1a4c6f9d452a4e75eec0ceaf71d176441c9d1fbf"
     },
     {
       "path": "Docs/Integration.md",
@@ -2863,6 +2863,12 @@
       "source": "project",
       "bytes": 24187,
       "sha256": "cbed93e6b9667adc420023c3cb37ab745db93ab940567d5eef57094788aa7dab"
+    },
+    {
+      "path": "Docs/Studio.md",
+      "source": "project",
+      "sha256": "891ec9f872207139f648b03f8193c92049aa1a5585c1e129bc48eff2bcab1bf3",
+      "bytes": 5112
     },
     {
       "path": "Docs/StyleMeshes.md",
@@ -6347,8 +6353,8 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccStarter.h",
       "source": "project",
-      "bytes": 19387,
-      "sha256": "ce727d847844405276aea727d5e510d297c432437933bc6d910b0b377fac6f68"
+      "bytes": 19389,
+      "sha256": "f0033c142bd4700fc8b9a9a5ca6159cc45e19bb40602bbaae6ae82759b12292b"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccStarterCatalog.h",
@@ -6503,8 +6509,8 @@
     {
       "path": "README.md",
       "source": "project",
-      "bytes": 18642,
-      "sha256": "554ab398c3ede5ba42baba2eee1acf437bd1bdf8422a45072e964b3be980d65f"
+      "bytes": 19095,
+      "sha256": "019ffd60de4a95fc7b297205b31c972e1194102079f53673c93ccb61b0ea4a92"
     },
     {
       "path": "Source/CharacterLab.Target.cs",
@@ -8618,10 +8624,16 @@
       "sha256": "092f27ccbc3f2846c708c95443a1d2d15db7f44b2a1b90e8935527753a3b1c9a"
     },
     {
+      "path": "Tests/Contact.mjs",
+      "source": "project",
+      "sha256": "23973026b2acd16f35f96db35d8fa29067b81e8f7dbf7a10ef2f7b487786e75c",
+      "bytes": 4163
+    },
+    {
       "path": "Tests/CoreStarter.cpp",
       "source": "project",
-      "bytes": 35464,
-      "sha256": "58d271a35d1d457170e84d445fc90b1da55eeb33cb8b4468a41df06b033c57ee"
+      "bytes": 35529,
+      "sha256": "db2e19135947c9c66f8c716d5889d56a7f6fe1de23b78d919528afd696429373"
     },
     {
       "path": "Tests/CoreTests.cpp",
@@ -8674,8 +8686,8 @@
     {
       "path": "Tests/Heads.mjs",
       "source": "project",
-      "bytes": 4267,
-      "sha256": "744db3a218d30b065f5d46303ad01dd1ddd9e3b7f8694c7bedfc6db93ae0f13a"
+      "bytes": 4336,
+      "sha256": "28b319c18c00ce132f20bd471a53947fbdff523de0ed48be90286de43b25390e"
     },
     {
       "path": "Tests/HeadsPreview.py",
@@ -8850,6 +8862,18 @@
       "source": "project",
       "bytes": 2746,
       "sha256": "ab4e742eb97f8c967f440228dcd1de3fd506cd483b088d77b6d31975345fa498"
+    },
+    {
+      "path": "Tests/StudioExport.mjs",
+      "source": "project",
+      "sha256": "633bf2786c052fb62a88704ae0eb329fab2a61fe621ccd55dfa71d999a913be6",
+      "bytes": 3809
+    },
+    {
+      "path": "Tests/StudioUI.mjs",
+      "source": "project",
+      "sha256": "6145e2448ecbef19d47e1e0ec6f8a31d2a1d6f58aed6b0f69270e5311432546e",
+      "bytes": 5029
     },
     {
       "path": "Tests/StyleCases.mjs",
@@ -9124,20 +9148,20 @@
     {
       "path": "Tools/Preview/app.js",
       "source": "project",
-      "bytes": 21851,
-      "sha256": "9b99e1b8b508cdef7a697155d88d351b920903b17cc74ea799d50424d114ac98"
+      "bytes": 26779,
+      "sha256": "64cdcf268549b89fd7dfc3f0358992783eb63d94434a1eb958b4e4b779cec0fa"
     },
     {
       "path": "Tools/Preview/armor.js",
       "source": "project",
-      "bytes": 6551,
-      "sha256": "7b9c2bf44d25034e5f6bfe7ad457ab57932f3b9e6584adda5c7c56e23f122488"
+      "bytes": 6659,
+      "sha256": "c2af4aaf157d768db9aaabf7b051617a64352f1d4ba45bbca2bfb137560503cd"
     },
     {
       "path": "Tools/Preview/attachments.js",
       "source": "project",
-      "bytes": 7661,
-      "sha256": "55be6388ac8c12a4a22d03cdbe4f3fdcbca0cb16318db96e2c30383f3c34778a"
+      "bytes": 7797,
+      "sha256": "6c7d40b66db5dec946602ece1110b115a2a06aaa34ba0e052d1aee3ccbbe25f0"
     },
     {
       "path": "Tools/Preview/beastmodels.js",
@@ -9150,6 +9174,12 @@
       "source": "project",
       "bytes": 1833,
       "sha256": "5d55893a8bb266f525d3e44f181573b68f421385d3d9178b6b3d22a48f7fe92f"
+    },
+    {
+      "path": "Tools/Preview/buildStudio.mjs",
+      "source": "project",
+      "sha256": "3c4085e79b974b1d06dcd41b92ca8b94e7e11df9fcd46b9e909ea9e3938a6cad",
+      "bytes": 3245
     },
     {
       "path": "Tools/Preview/cape.js",
@@ -9202,8 +9232,8 @@
     {
       "path": "Tools/Preview/export.js",
       "source": "project",
-      "bytes": 7857,
-      "sha256": "dce4ecba6fdb9baea7ceab3fdebe1b79fae10166922f59ad1937850a0c703a7e"
+      "bytes": 10040,
+      "sha256": "fb838a1e94e117daf6c4174c86b11604f03563c6f2974313c76005c9c2cc1675"
     },
     {
       "path": "Tools/Preview/export_heads.mjs",
@@ -9256,8 +9286,8 @@
     {
       "path": "Tools/Preview/gallery.js",
       "source": "project",
-      "bytes": 3789,
-      "sha256": "e6a2368bd3a9b1f3221c0f2dcd4be5b76558983595cbc96d967a434aa9d21ba6"
+      "bytes": 3889,
+      "sha256": "2d228b6631d66aa059cbb582f1e0c32c200e675a0fa01ac423bbfcfb7d623dd6"
     },
     {
       "path": "Tools/Preview/glb.mjs",
@@ -9274,8 +9304,14 @@
     {
       "path": "Tools/Preview/hairmodels.js",
       "source": "project",
-      "bytes": 29926,
-      "sha256": "8ac6ec6b5f2e12281ca2df3175a1d58b93745a315cd4f7ca54ddc6ad5cd2d4bb"
+      "bytes": 29982,
+      "sha256": "31675f01d90e72bae3a309adac700ab4dd6f0454e57e854a1af02b16483cd62e"
+    },
+    {
+      "path": "Tools/Preview/handFit.js",
+      "source": "project",
+      "sha256": "104f8c49937565ac0b97804b7e1338e0b4b3c6c261334eac590ad12ef3799a02",
+      "bytes": 5266
     },
     {
       "path": "Tools/Preview/headpieces.js",
@@ -9286,14 +9322,20 @@
     {
       "path": "Tools/Preview/index.html",
       "source": "project",
-      "bytes": 5367,
-      "sha256": "7749a2458b7135a14488cb4ea6cd3c47f34e0b2a82f680c8fc2478df6512c5bb"
+      "bytes": 7300,
+      "sha256": "241ae03f282b937c64f437234844c349c8be07cfa3704436c7adf838b36e1eab"
     },
     {
       "path": "Tools/Preview/ink.js",
       "source": "project",
       "bytes": 7133,
       "sha256": "43409896503e56f58d966f76bd7eb3dcc7b02c17524f29bba9a6612d9b25e5e2"
+    },
+    {
+      "path": "Tools/Preview/library.js",
+      "source": "project",
+      "sha256": "90f8b90f9e5465c1e723524d9765bd08ef7a2f8854e225e0603e016f83d5fa1c",
+      "bytes": 4893
     },
     {
       "path": "Tools/Preview/lod.cpp",
@@ -9316,14 +9358,14 @@
     {
       "path": "Tools/Preview/make.py",
       "source": "project",
-      "bytes": 3644,
-      "sha256": "8a798d3900c1b23f3e8bacc7a173563db1377c0a4747f3d40ac0e32d13fae2a3"
+      "bytes": 3914,
+      "sha256": "2b7d9d43c08e13359731b1b97406d448bc577253eb21802a58e1066f56d24877"
     },
     {
       "path": "Tools/Preview/motion.js",
       "source": "project",
-      "bytes": 9468,
-      "sha256": "50d8c0e6c13764d6a56406d48f3ebe163e30af6a802e4f638e352cdf2d49468a"
+      "bytes": 9509,
+      "sha256": "50dcb22561fcd574b0217a82ab4bc05d37304e51986d1b2dc872887b131978b4"
     },
     {
       "path": "Tools/Preview/motionControls.js",
@@ -9334,8 +9376,8 @@
     {
       "path": "Tools/Preview/mounts.js",
       "source": "project",
-      "bytes": 3256,
-      "sha256": "a5676a90d19f36bc65d01e56dffe80a60943dfb6826d0282448c44e236edecf5"
+      "bytes": 3331,
+      "sha256": "a18bbbc2084d4631c4852a0d7396fe1bca4f16d6103f3163b7a750bd52816424"
     },
     {
       "path": "Tools/Preview/pack.py",
@@ -9358,8 +9400,8 @@
     {
       "path": "Tools/Preview/portrait.js",
       "source": "project",
-      "bytes": 9850,
-      "sha256": "77a2986b9aa9627cd03dfea8aa54c5feab8585de78ac3984bbea0bccb6256995"
+      "bytes": 10416,
+      "sha256": "06a2fdfdff7c1e8b68a891105528d6292486703a9639556fda7360b13aa3b01f"
     },
     {
       "path": "Tools/Preview/propmodels.js",
@@ -9368,10 +9410,16 @@
       "sha256": "8014662825674adf23a74713a8d0f7b5039960765590ca35b282b484a555a136"
     },
     {
+      "path": "Tools/Preview/scalp.js",
+      "source": "project",
+      "sha256": "7512b634c9a2edb2081177f3e0555893c1738cc377cde2452daf96d8e8890d80",
+      "bytes": 1567
+    },
+    {
       "path": "Tools/Preview/scene.js",
       "source": "project",
-      "bytes": 19961,
-      "sha256": "e36e318d68bcbfa8b0f567c72b81eeb3fef9e2301b319dfc1e7b4a57bef1e5a0"
+      "bytes": 26753,
+      "sha256": "d5fd8e4c3d4e944a32b7973a281b82fedbaa0787b5b8d7fe2ebbed0de0813ceb"
     },
     {
       "path": "Tools/Preview/shaderPanel.js",
@@ -9382,14 +9430,26 @@
     {
       "path": "Tools/Preview/shaderStage.js",
       "source": "project",
-      "bytes": 7537,
-      "sha256": "b225e8ca494dad4c51d70b1e14a83914c5179e0807cad3a93959f7c7f5da3726"
+      "bytes": 7516,
+      "sha256": "35db9f09836b1b31083801a67c91b20494698e6b20c35d77caa87ab8cbf0017c"
     },
     {
       "path": "Tools/Preview/standalone.mjs",
       "source": "project",
-      "bytes": 1708,
-      "sha256": "178a91a104b72efea130faea5290352ef156e4c2ec79aec1cb105934081094d2"
+      "bytes": 1107,
+      "sha256": "64f4a8c8d33c8c4339a7ea967ce4c70d55bf18a264f95f6232e1ad2eab64c866"
+    },
+    {
+      "path": "Tools/Preview/studio.css",
+      "source": "project",
+      "sha256": "e32adae6e2a5faa7ccd99f0091762e2404f9e188ce5e16f3fffe18d2843d7913",
+      "bytes": 8172
+    },
+    {
+      "path": "Tools/Preview/studio.js",
+      "source": "project",
+      "sha256": "3e0fb745011f1abaab93922496ccdf4670e44ba6e0c4b822fe463a5f3debcfdc",
+      "bytes": 6179
     },
     {
       "path": "Tools/Preview/style.css",
@@ -9400,20 +9460,32 @@
     {
       "path": "Tools/Preview/styles.js",
       "source": "project",
-      "bytes": 5831,
-      "sha256": "7c7bc9da729feb47e793a5061158b35b3427c67f2cd0ed1d47b79e06b45156ba"
+      "bytes": 5939,
+      "sha256": "7f301c38f1792e75f245f41fa766cbc87045ec294cd69586dc342111d341daa6"
+    },
+    {
+      "path": "Tools/Preview/tiles.js",
+      "source": "project",
+      "sha256": "4337f2ad996b579aeba31a3d7708d1a55c0f38d8a5ad2c96d999777842d720ee",
+      "bytes": 3322
     },
     {
       "path": "Tools/Preview/vault.js",
       "source": "project",
-      "bytes": 6259,
-      "sha256": "8e8609bd189cd41bc6e7a463ad5dbe08a6dc6f92d89fdd4d9fba4e13a4ce40d2"
+      "bytes": 7260,
+      "sha256": "97f47b9c713e332001368a6c8b5ac28477868a294f58620c7a93108233c3afb3"
     },
     {
       "path": "Tools/Preview/vault_rig.mjs",
       "source": "project",
       "bytes": 3211,
       "sha256": "bdc59c4f87bc9d94902ee55ddb504968d68322f396e906380948359ef3793210"
+    },
+    {
+      "path": "Tools/Preview/wardrobe.js",
+      "source": "project",
+      "sha256": "83c3f878f647b0dd56fcfefa59548b9327ebf50e7fbb132f5a38c3ef146e64a2",
+      "bytes": 7374
     },
     {
       "path": "Tools/Preview/wingmodels.js",

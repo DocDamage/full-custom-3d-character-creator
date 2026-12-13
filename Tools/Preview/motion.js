@@ -180,7 +180,7 @@ function pose(joint,motion,t,out){
 
 // dt=0 + Rest is a neutral bind-pose request, also used by the exporter.
 // Keep the phases across a refit, a change of body action, and a speed edit.
-export function tickAccessory(root,dt,body){
+export function tickAccessory(root,dt,body,seek){
   const rig=rigs.get(root);
   if(!rig)return false;
   const motion=dt===0&&body==='Rest'?null:resolve(rig.slot,body);
@@ -190,7 +190,7 @@ export function tickAccessory(root,dt,body){
     for(const bone of rig.bones)bone.quaternion.identity();
     return true
   }
-  rig.active=true;rig.phase=(rig.phase+dt*tau*motion.hz)%tau;
+  rig.active=true;rig.phase=(seek===undefined?rig.phase+dt*tau*motion.hz:seek*tau*motion.hz)%tau;
   for(const bone of rig.bones)pose(bone.userData.labJoint,motion,rig.phase,bone.quaternion);
   return true
 }

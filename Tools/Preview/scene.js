@@ -1,4 +1,4 @@
-import {drawScene,register,connectPicker,shade} from './shaderStage.js';
+import {drawScene,register,connectPicker,shade,previewHold} from './shaderStage.js';
 import {createStyles} from './attachments.js';
 import {covered} from './wire.js';
 import {walkClearance} from './clearance.js';
@@ -8,7 +8,57 @@ import {guardScale} from './guard.js';
 import {bindShapeBuffers} from './blend.js';
 import * as T from 'three';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
-let reflection;
+let reflection,activeClip,paused=false,speed=1,turn=false,lockView=false,stamp=0,firstFrame=0
+let loadedColor='',loadedFinish='',fittedScale=1
+const samples=[]
+const playbackTime=()=>activeClip?group.mixer.existingAction(activeClip)?.time||0:0
+export function cameraLock(on){lockView=on}
+export function playback(options){
+  if(options.speed)speed=options.speed
+  if('turn' in options)turn=options.turn
+  if('paused' in options)paused=options.paused
+  if(options.seek!==undefined&&activeClip){
+    const time=options.seek*activeClip.duration
+    group.reach.reset()
+    const action=group.mixer.existingAction(activeClip)
+    action.time=Math.min(time,activeClip.duration-.00001)
+    group.mixer.update(0);group.reach.update(motion)
+    group.cape.reset();group.styles.tick(0,motion,false,time)
+  }
+  dirty=true
+}
+export function quality(n){if(renderer){renderer.setPixelRatio(Math.min(n,devicePixelRatio));resize()}}
+export function cameraPose(){
+  return orbit&&{view,position:camera.position.toArray(),target:orbit.target.toArray(),zoom:camera.zoom}
+}
+export function recall(p){
+  if(!group||!p)return
+  frame(p.view);camera.position.fromArray(p.position);orbit.target.fromArray(p.target)
+  camera.zoom=p.zoom;camera.updateProjectionMatrix();orbit.update();detail();dirty=true
+}
+function monitor(dt){
+  const now=performance.now()
+  if(!firstFrame)firstFrame=now
+  if(dt>0&&dt<.5&&(turn||motion!=='Rest'&&!paused)){samples.push(dt*1000);if(samples.length>120)samples.shift()}
+  if(now-stamp<250)return
+  stamp=now
+  const out=ui('performance')
+  const ordered=samples.slice().sort((a,b)=>a-b)
+  if(out)out.textContent='First frame '+(firstFrame/1000).toFixed(1)+' s · '+renderer.info.render.calls+' draws'+
+    (ordered.length>8?' · P95 '+ordered[Math.floor(ordered.length*.95)].toFixed(1)+' ms':'')
+}
+async function loadGeometry(profile){
+  if(window.geometry[profile])return
+  for(const i of [1,2]){
+    const file='Offline/'+profile+'.'+i+'.js'
+    await new Promise((ok,no)=>{
+      const script=document.createElement('script')
+      script.onload=()=>{script.remove();ok()}
+      script.onerror=()=>{script.remove();no(Error('Missing '+file+'. Keep the Offline folder beside CharacterLab.html.'))}
+      script.src=file;document.head.append(script)
+    })
+  }
+}
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 import {createPortrait} from './portrait.js';
@@ -69,7 +119,7 @@ export function detail(refresh=true){
 }
 function setup(){
   renderer=new T.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true,powerPreference:'high-performance'});
-  renderer.setPixelRatio(Math.min(2,devicePixelRatio));
+  renderer.setPixelRatio(Math.min(1.5,devicePixelRatio));
   renderer.outputColorSpace=T.SRGBColorSpace;
   stage.append(renderer.domElement);
   connectPicker(()=>({renderer,scene,camera,platform}));
@@ -101,24 +151,36 @@ function setup(){
   shade.rotation.x=-Math.PI/2;shade.position.y=-.8;platform.add(shade);
   new ResizeObserver(()=>{if(camera)resize()}).observe(stage);
   renderer.setAnimationLoop(()=>{
-    const dt=Math.min(.05,clock.getDelta());
+    const raw=clock.getDelta(),dt=paused?0:Math.min(.05,raw)*speed;
     if(group){
-      const moving=motion!=='Rest';
+      const moving=motion!=='Rest'&&!paused;
+      if(activeClip&&ui('timeline')){
+        const now=playbackTime(),dur=activeClip.duration
+        ui('timeline').value=Math.round(1000*now/dur)
+        ui('timeline').style.setProperty('--stop',(100*now/dur)+'%')
+        ui('elapsed').textContent=now.toFixed(2)+' s'
+      }
+      if(turn){orbit.autoRotate=true;orbit.autoRotateSpeed=2;dirty=true}else orbit.autoRotate=false;
       if(moving || dirty){
         group.reach.reset();
         group.mixer.update(dt);
         if(motion!=='Rest')group.reach.update(motion)
       }
       if(moving)group.cape.update(dt,motion,ui('cloth').checked);
-      const animated=group.styles.tick(dt,motion,ui('cloth').checked);
+      const animated=!paused&&group.styles.tick(dt,motion,ui('cloth').checked);
       orbit.update();
-      if(moving || dirty || animated){drawScene(renderer,scene,camera,platform,group,key);dirty=false}
+      if(moving || dirty || animated){drawScene(renderer,scene,camera,platform,group,key);monitor(raw);dirty=false}
     }
   });
 }
 async function model(profile){
-  const ascii=atob(window.geometry[profile]),packed=new Uint8Array(ascii.length);
-  for(let i=0;i<ascii.length;i++)packed[i]=ascii.charCodeAt(i);
+  await loadGeometry(profile);
+  let packed
+  if(Uint8Array.fromBase64)packed=Uint8Array.fromBase64(window.geometry[profile])
+  else{
+    const ascii=atob(window.geometry[profile]);packed=new Uint8Array(ascii.length);
+    for(let i=0;i<ascii.length;i++)packed[i]=ascii.charCodeAt(i);
+  }
   const bin=await new Response(new Blob([packed]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
   const g=await new GLTFLoader().parseAsync(bin,'');
   // Keep appearance ownership out of the mixer even if a later export bakes shape tracks.
@@ -164,6 +226,7 @@ async function model(profile){
   g.pieces=createHeadpieces(g,profile);
   await setupLod(g,profile);g.cape=createCape(g);g.styles=createStyles(g,profile);g.reach=walkClearance(g);
   models[profile]=g;
+  delete window.geometry[profile];
   return g
 }
 const tanFov=Math.tan(T.MathUtils.degToRad(14.5));
@@ -238,6 +301,10 @@ function framing(){
   const width=fit.radius*Math.sqrt(1+1/(tanFov*aspect)**2);
   const sceneDistance=Math.max(bodyHeight()*2.36,fit.span*1.045,width*1.07);
   const fullTarget=new T.Vector3(0,fit.targetY,0);
+  if(view==='Hand'){
+    const pt=group.styles.contact(),offset=group.scene.position.y
+    return {target:pt.multiplyScalar(fit.scale).add(new T.Vector3(0,offset,0)),distance:66*fit.scale*Math.max(.7,1/aspect)}
+  }
   if(view==='Face')return {target:fit.face,distance:(group.hasHead?83:98)*group.styles.cameraScale*group.pieces.cameraScale*fit.scale*Math.max(.64,fit.headScale*.88)*Math.max(1,.75/aspect)};
   if(view==='Chest')return {target:fit.chest,distance:bodyHeight()*.63*fit.scale*Math.max(1,1.04/aspect)};
   if(view==='Rear view')return {target:fit.rear,distance:bodyHeight()*.66*fit.scale*Math.max(1,1.04/aspect)};
@@ -248,7 +315,7 @@ let lastFrame;
 function follow(){
   const next=framing();
   // Retain the user's orbit, zoom and pan while making room for an enlarged silhouette.
-  if(lastFrame){
+  if(lastFrame&&!lockView){
     const ratio=camera.isOrthographicCamera?1:next.distance/lastFrame.distance;
     for(const point of [orbit.target,camera.position]){
       point.sub(lastFrame.target).multiplyScalar(ratio).add(next.target)
@@ -286,6 +353,7 @@ export function frame(id){
   orbit.target.copy(lastFrame.target);
   camera.position.copy(orbit.target).add(iso ? new T.Vector3(1200,1200,1200) :
     new T.Vector3(face||closeup ? 0 : .12,closeup ? 0 : face ? .01 : .035,rear ? -1 : 1).normalize().multiplyScalar(lastFrame.distance));
+  if(view==='Hand')camera.position.copy(orbit.target).addScaledVector(new T.Vector3(.74,.2,1).normalize(),lastFrame.distance)
   orbit.update()
 }
 export function play(id){
@@ -294,6 +362,8 @@ export function play(id){
   group.reach.reset();group.cape.reset();group.mixer.stopAllAction();
   group.styles.tick(0,"Rest",false);
   const clip=group.animations.find(a=>a.name.endsWith('_'+id));
+  activeClip=clip;
+  if(ui('transport'))ui('transport').hidden=!clip;
   if(clip)group.mixer.clipAction(clip).reset().play()
 }
 export function lighting(){
@@ -314,25 +384,52 @@ export async function show(s,face){
   if(!models[s.profile]){
     loading.hidden=false;
     loadingModels[s.profile]??=model(s.profile);
-    await loadingModels[s.profile];
+    const requestedProfile=s.profile
+    try{await loadingModels[requestedProfile]}catch(e){
+      delete loadingModels[requestedProfile]
+      if(e.message.startsWith('Missing Offline/'))delete window.geometry[requestedProfile]
+      throw e
+    }
     if(token!==serial)return
   }
-  const {render,...geometryState}=s;
-  const fitKey=JSON.stringify([geometryState,face,ui('cloth').checked,ui('guard').checked]);
+  loading.hidden=true;
+  const {render,v,name,seed,finish,style,...geometryState}=s;
+  const {SkinTone,...shape}=v;
+  const fitKey=JSON.stringify([geometryState,shape,face,ui('guard').checked]);
   shade(render,()=>{dirty=true});
-  if(fitKey===loadedFit)return;
+  if(fitKey===loadedFit){
+    if(loadedColor!==SkinTone){
+      const tone=group.portrait(headIndex.get(s.head),SkinTone,fittedScale);
+      for(const m of group.parts)if(m.material.name.startsWith('Skin')){
+        if(tone)m.material.color.copy(tone).multiplyScalar(1-.8*SkinTone)
+        else m.material.color.setRGB(1-.78*SkinTone,1-.86*SkinTone,1-.89*SkinTone)
+      }
+      loadedColor=SkinTone
+    }
+    if(loadedFinish!==finish){
+      for(const p of group.parts)if(p.equipment){
+        const mat=p.material,[rgb,rough,metal]=catalog.collectionPalette[mat.name]??catalog.finishes[finish||'Dawn'][mat.name]
+        mat.color.setRGB(...rgb);mat.roughness=rough;mat.metalness=metal
+        if(mat.name==='DawnStone')mat.emissive.setRGB(...rgb)
+      }
+      loadedFinish=finish
+    }
+    dirty=true;return
+  }
   const switched=current!==s.profile;
   if(switched){
     if(group){group.reach.reset();group.cape.reset();group.mixer.stopAllAction();scene.remove(group.scene)}
     current=s.profile;group=models[current];scene.add(group.scene);
   }
+  group.styles.release();
   group.cape.reset();
+  loadedColor=SkinTone;loadedFinish=finish
   const factor=stature(s.v.Stature);
   group.scene.scale.setScalar(factor);
   loading.hidden=true;
   const weights=shapeWeights(s.v,face);
   const head=headIndex.get(s.head);
-  const baseTone=group.portrait(head,s.v.SkinTone,1+2.3*weights.HeadSize-.7*weights.HeadSizeSmall);
+  const baseTone=group.portrait(head,s.v.SkinTone,fittedScale=1+2.3*weights.HeadSize-.7*weights.HeadSizeSmall);
   for(const p of group.parts){
     const mat=p.material,k=mat.name;
     if(p.equipment){
@@ -373,7 +470,7 @@ export async function show(s,face){
       if(influences)for(let i=0;i<influences.length;i++)influences[i]*=guard
     }
   }
-  group.reach.fit(weights,guard,Object.values(s.armor).some(n=>/^(Samurai|Obsidian|Mirror)/.test(n)));
+  group.reach.fit(weights,guard,!!(s.extra.Layer3||s.extra.Layer7||s.armor.Chest));
   ui('guardBadge').hidden=guard===1;
   ui('guardBadge').textContent='Fit adjusted · '+Math.floor(guard*100)+'%';
   for(const p of group.parts)if(p.visible||p.material.name==='SkinCovered')p.applyShape?.();
@@ -389,7 +486,7 @@ export async function show(s,face){
   if(switched){frame(view);play(motion)}
   else if(view==='Isometric')resize();
   else follow();
-  detail();loadedFit=fitKey
+  detail();loadedFit=fitKey;
 }
 
 export function angle(mode){
@@ -412,4 +509,56 @@ export function snapshot(name){
     link.href=URL.createObjectURL(blob);link.click();setTimeout(()=>URL.revokeObjectURL(link.href),4000)
   })
 }
-export const exportScene=()=>({group,scene,camera,renderer,motion,play});
+function comparisonImages(){
+  const out=document.createElement('canvas')
+  out.width=400;out.height=178
+  const ctx=out.getContext('2d'),source=renderer.domElement
+  const ratio=Math.min(199/source.width,178/source.height)
+  const w=source.width*ratio,h=source.height*ratio
+  ctx.fillStyle='#36434b';ctx.fillRect(0,0,400,178)
+  function capture(i){
+    drawScene(renderer,scene,camera,platform,group,key,true)
+    ctx.drawImage(source,i*201+(199-w)/2,(178-h)/2,w,h)
+  }
+  try{capture(0);previewHold('original');capture(1)}
+  finally{previewHold('');dirty=true}
+  return out
+}
+// Capture a fixed frame synchronously. Pose, camera, LOD and shader selection
+// are restored before the next animation tick. No edit or history is created.
+export function proofSheet(name,render,styles=false){
+  if(!group||!orbit)return
+  const saved=cameraPose(),level=ui('lod').value
+  const cards=styles?window.renderData.styles.map(r=>[r.id,r.label]):
+    [['Front','Front'],['Side','Side'],['Back','Back']]
+  const cols=styles?4:3,w=styles?450:720,h=styles?540:940
+  const canvas=document.createElement('canvas')
+  canvas.width=cols*w;canvas.height=Math.ceil(cards.length/cols)*h
+  const ctx=canvas.getContext('2d'),src=renderer.domElement
+  const ratio=Math.min((w-8)/src.width,(h-53)/src.height)
+  const width=ratio*src.width,height=ratio*src.height
+  ctx.fillStyle='#10171c';ctx.fillRect(0,0,canvas.width,canvas.height)
+  try{
+    ui('lod').value='0';detail()
+    if(!styles&&view==='Isometric')frame('Full body')
+    cards.forEach(([id,label],i)=>{
+      if(styles)shade({...render,style:id})
+      else angle(id)
+      drawScene(renderer,scene,camera,platform,group,key,true)
+      const x=w*(i%cols),y=h*Math.floor(i/cols)
+      ctx.fillStyle='#35424a';ctx.fillRect(x+3,y+3,w-6,h-49)
+      ctx.drawImage(src,x+(w-width)/2,y+(h-46-height)/2,width,height)
+      ctx.fillStyle='#e2f5ee';ctx.font='500 18px Segoe UI, sans-serif'
+      ctx.fillText(label+'   /   '+motion+'   '+playbackTime().toFixed(2)+'s',x+14,y+h-17)
+    })
+  }finally{
+    ui('lod').value=level;shade(render);recall(saved);detail();dirty=true
+  }
+  canvas.toBlob(file=>{
+    if(!file)return
+    const a=document.createElement('a')
+    a.download=(styles?'Styles_':'Views_')+name+'.png'
+    a.href=URL.createObjectURL(file);a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
+  })
+}
+export const exportScene=()=>({group,scene,camera,renderer,motion,play,comparisonImages});

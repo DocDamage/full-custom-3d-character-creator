@@ -1,7 +1,7 @@
 import {motionControls} from './motionControls.js';
 import {catalog,vaultIndex,layers,props,suitAt,covered,isHood} from './wire.js';
 export const vaultTabs=['Outfits','Horns','Tails','Gear'];
-const slots={Outfits:layers,Gear:props,Horns:['Horns'],Tails:['Tail']};
+const slots={Armor:layers,Outfits:layers,Gear:props,Horns:['Horns'],Tails:['Tail']};
 const filters={},gearLabels=['Hand','Side','Back','Pouch','Belt','Harness'];
 const style=document.createElement('style');document.head.append(style);
 for(const [key,url] of Object.entries(window.vaultSheets))
@@ -28,9 +28,13 @@ function ref(d){
   modal.onclose=()=>modal.remove();document.body.append(modal);modal.showModal()
 }
 export function clearVault(s,tab){
-  for(const k of slots[tab])delete s.extra[k]
+  for(const k of slots[tab]){
+    if(tab==='Armor'&&!s.extra[k]?.startsWith('ARM-'))continue;
+    if(tab==='Outfits'&&s.extra[k]?.startsWith('ARM-'))continue;
+    delete s.extra[k]
+  }
 }
-function equip(s,d,n){
+export function equip(s,d,n){
   if(d.slot==='Suit'){
     if(!n){s.armor={};s.finish='';s.outfit='OutfitSport'}
     for(let i=0;i<9;i++){
@@ -50,16 +54,19 @@ function equip(s,d,n){
   }
 }
 export function vaultPanel(el,s,tab,commit){
-  const tools=document.getElementById('styleTools'),outfits=tab==='Outfits',gear=tab==='Gear';
+  const tools=document.getElementById('styleTools'),outfits=tab==='Outfits'||tab==='Armor',gear=tab==='Gear';
   const keys=slots[tab],f=filters[tab+s.profile]??={group:'',q:'',piece:0,focus:''};
   const list=catalog.vault.filter(d=>(!d.profile||d.profile===s.profile)&&
-    (outfits?d.slot==='Suit':keys.includes(d.slot)));
-  const worn=keys.map((k,i)=>outfits?suitAt(s,i):s.extra[k]);
+    (outfits?d.slot==='Suit'&&((tab==='Armor')===d.code.startsWith('ARM-')):keys.includes(d.slot)));
+  const worn=keys.map((k,i)=>outfits?suitAt(s,i):s.extra[k]).map(id=>list.some(d=>d.code===id)?id:null);
   const active=worn.filter(Boolean),current=vaultIndex.get((active.includes(f.focus)&&f.focus)||active[0]);
   const group=elem('select'),query=elem('input'),count=elem('output'),row=elem('div','row');
   group.id='vaultGroup';group.setAttribute('aria-label','Collection');
-  group.add(new Option('All collections',''));
-  for(const name of new Set(list.map(d=>d.group)))group.add(new Option(name,name));
+  const materialFilter=tab==='Armor'
+  const materials=materialFilter?window.renderData.regions.filter(r=>r.id.startsWith('Outfits.ARM-')&&r.level==='Material'):[]
+  group.add(new Option(materialFilter?'All materials':'All collections',''));
+  if(materialFilter)group.setAttribute('aria-label','Armor material')
+  for(const name of new Set(materialFilter?materials.map(r=>r.family):list.map(d=>d.group)))group.add(new Option(name,name));
   group.value=f.group;query.type='search';query.id='vaultQuery';query.value=f.q;
   query.placeholder='Find by name or code';query.setAttribute('aria-label',query.placeholder);
   row.append(group,count);tools.replaceChildren(row,query);
@@ -100,13 +107,18 @@ export function vaultPanel(el,s,tab,commit){
   }
   function refresh(){
     const cards=elem('div','styleCards vaultCards');el.replaceChildren(cards);
-    const result=list.filter(d=>(!f.group||f.group===d.group)&&f.q.trim().toLowerCase().split(/\s+/)
+    const matches=d=>!f.group||(materialFilter?materials.some(r=>r.family===f.group&&
+      r.id.startsWith('Outfits.'+d.code+'.'+(f.piece?f.piece+'.':''))):f.group===d.group)
+    const result=list.filter(d=>matches(d)&&f.q.trim().toLowerCase().split(/\s+/)
       .every(q=>[d.code,d.group,d.name,d.slot,...d.pieces??[]].join(' ').toLowerCase().includes(q)));
     count.value=result.length+' / '+list.length;
     for(const d of result){
       const b=btn('',()=>change(()=>{f.focus=d.code;equip(s,d,f.piece)}),'styleCard');
       const name=f.piece?d.pieces[f.piece-1]:d.name;
-      b.dataset.vault=d.code;b.title=name+' · '+d.group;
+      b.dataset.vault=d.code;
+      if(outfits&&(!f.piece||f.piece===1))b.dataset.notice='Headwear may hide hair and horns.';
+      if(outfits&&!f.piece)b.dataset.notice='Replaces the current set and selects sportswear underneath.';
+      b.dataset.item=d.code;b.title=[name,d.group,b.dataset.notice].filter(Boolean).join(' · ');
       b.setAttribute('aria-pressed',f.piece?worn[f.piece-1]===d.code:active.includes(d.code));
       b.append(thumb(d),elem('b','',d.code),elem('small','',name));
       if(gear)b.append(elem('em','',gearLabels[keys.indexOf(d.slot)]));

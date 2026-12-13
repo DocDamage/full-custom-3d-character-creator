@@ -1,10 +1,10 @@
-import {isHood,catalog,headIndex,isBody,names} from './wire.js';
+import {covered,isHood,catalog,headIndex,isBody,names} from './wire.js';
 
 export const faceKeys=[...names.filter(k=>!isBody(k)),'EyeScale','NoseScale','MouthScale','EarScale'];
 export function applyHead(s,h){
   s.head=h?.id??'';
   for(const id of faceKeys)s.v[id]=h?.values[id]??0;
-  s.v.SkinTone=.15
+  s.v.SkinTone??=.15
 }
 
 const $=id=>document.getElementById(id);
@@ -26,7 +26,7 @@ function initialize(){
 function portrait(h,active){
   const b=document.createElement('button'),photo=document.createElement('span');
   b.className='portrait'+(active?' chosen':'');
-  b.dataset.id=h.id;b.title=h.code+' · '+h.group;
+  b.dataset.id=h.id;b.dataset.item=h.id;b.title=h.code+' · '+h.group;
   b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed',active);
   const {x,top,bottom}=h.fit;
   const span=h.sheet===1?166:h.sheet===2?104:h.sheet===3?128:130;
@@ -46,8 +46,8 @@ export function gallery(el,s,commit,focus){
   if(profile!==s.profile){q.value='';profile=s.profile}
   const h=headIndex.get(s.head);
   $('headTitle').textContent=h?h.code+' · '+h.group:'Original head';
-  hair.textContent=s.armor.Head?'Hide helm':isHood(s)?'Remove hood':s.hair?'Shave':'+ Hair';
-  hair.onclick=()=>commit(()=>{if(s.armor.Head)delete s.armor.Head;else if(isHood(s))s.cloak="";else s.hair=!s.hair});
+  hair.textContent=s.armor.Head?'Hide helm':isHood(s)?'Remove hood':covered(s)?'Remove headwear':s.hair?'Shave':'+ Hair';
+  hair.onclick=()=>commit(()=>{if(s.armor.Head)delete s.armor.Head;else if(isHood(s))s.cloak="";else if(covered(s))delete s.extra.Layer1;else s.hair=!s.hair});
   const records=catalog.heads.filter(h=>h.profile===s.profile);
   function refresh(){
     const query=norm(q.value);
