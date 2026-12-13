@@ -324,8 +324,8 @@ void UHccAvatarComponent::ApplyValues(const hcc::Appearance& Look)
                 MID->SetVectorParameterValue(TEXT("SkinTint"),FLinearColor(Tint[0],Tint[1],Tint[2]));
             if (Slot != FName(TEXT("Skin")))
             {
-                const bool bVisible = Slot == FName(TEXT("SkinCovered")) ? Layers.coveredSkin : Layers.baseGarments;
-                MID->SetScalarParameterValue(TEXT("VisibleRegion"),bVisible ? 1.f : 0.f);
+                const bool bRegionVisible = Slot == FName(TEXT("SkinCovered")) ? Layers.coveredSkin : Layers.baseGarments;
+                MID->SetScalarParameterValue(TEXT("VisibleRegion"),bRegionVisible ? 1.f : 0.f);
             }
         }
     }

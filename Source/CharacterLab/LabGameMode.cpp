@@ -22,7 +22,6 @@ ALabGameMode::ALabGameMode()
 {
     PlayerControllerClass = ALabController::StaticClass();
     DefaultPawnClass = nullptr;
-    HUDClass = nullptr;
 }
 
 void ALabController::BeginPlay()
@@ -33,27 +32,28 @@ void ALabController::BeginPlay()
     Avatar = NewObject<UHccAvatarComponent>(Model);
     Model->SetRootComponent(Avatar);
     Avatar->RegisterComponent();
-    Camera = GetWorld()->SpawnActor<ACameraActor>();
-    Camera->GetCameraComponent()->bConstrainAspectRatio = false;
-    Camera->GetCameraComponent()->SetFieldOfView(62.f);
-    Camera->GetCameraComponent()->PostProcessSettings.bOverride_AutoExposureMethod = true;
-    Camera->GetCameraComponent()->PostProcessSettings.AutoExposureMethod = AEM_Manual;
-    Camera->GetCameraComponent()->PostProcessSettings.bOverride_AutoExposureApplyPhysicalCameraExposure = true;
-    Camera->GetCameraComponent()->PostProcessSettings.AutoExposureApplyPhysicalCameraExposure = false;
+    PreviewCamera = GetWorld()->SpawnActor<ACameraActor>();
+    PreviewCamera->GetCameraComponent()->bConstrainAspectRatio = false;
+    PreviewCamera->GetCameraComponent()->SetFieldOfView(62.f);
+    PreviewCamera->GetCameraComponent()->PostProcessSettings.bOverride_AutoExposureMethod = true;
+    PreviewCamera->GetCameraComponent()->PostProcessSettings.AutoExposureMethod = AEM_Manual;
+    PreviewCamera->GetCameraComponent()->PostProcessSettings.bOverride_AutoExposureApplyPhysicalCameraExposure = true;
+    PreviewCamera->GetCameraComponent()->PostProcessSettings.AutoExposureApplyPhysicalCameraExposure = false;
     bAutoManageActiveCameraTarget = false;
-    SetViewTarget(Camera);
-    auto Light = [this](FVector Position, FLinearColor Color, float Strength) {
+    SetViewTarget(PreviewCamera);
+    auto Light = [this](FVector Position, FLinearColor Color, float Candelas) {
         auto* Actor=GetWorld()->SpawnActor<APointLight>(Position,FRotator::ZeroRotator);
         auto* C=CastChecked<UPointLightComponent>(Actor->GetLightComponent());
         C->SetMobility(EComponentMobility::Movable);
         C->SetAttenuationRadius(630.f);
         C->SetLightColor(Color);
-        C->SetIntensity(Strength);
+        C->SetIntensityUnits(ELightUnits::Candelas);
+        C->SetIntensity(Candelas);
         return Actor;
     };
-    KeyLight = Light({170,-145,235},FLinearColor(1,.90,.81),24.f);
-    Light({95,170,140},FLinearColor(.62,.8,1),12.f);
-    Light({-120,95,190},FLinearColor(.8,.92,1),26.f);
+    KeyLight = Light({170,-145,235},FLinearColor(1.f,.90f,.81f),6.5f);
+    Light({95,170,140},FLinearColor(.62f,.8f,1.f),3.f);
+    Light({-120,95,190},FLinearColor(.8f,.92f,1.f),6.f);
     Frame(TEXT("Front"));
     Avatar->OnSettled.AddUObject(this,&ALabController::OnLook);
     Panel = HccPanel::Create(Avatar,FHccViewAction::CreateUObject(this,&ALabController::Frame));
@@ -109,7 +109,7 @@ void ALabController::Frame(FString View)
     if (View==TEXT("Light"))
     {
         bWarm=!bWarm;
-        KeyLight->GetLightComponent()->SetLightColor(bWarm ? FLinearColor(1,.63,.40) : FLinearColor(1,.90,.81));
+        KeyLight->GetLightComponent()->SetLightColor(bWarm ? FLinearColor(1.f,.63f,.40f) : FLinearColor(1.f,.90f,.81f));
         return;
     }
     if (View!=TEXT("Side"))
@@ -126,7 +126,7 @@ void ALabController::Frame(FString View)
     GetViewportSize(Width,Height);
     const float Aspect=Height > 0 ? float(Width)/float(Height) : 16.f/9.f;
     Radius=bClose ? 67.f : (bChest || bRear) ? FMath::Max(96.f,68.f*Aspect) : FMath::Max(330.f,235.f*Aspect);
-    auto* Lens=Camera->GetCameraComponent();
+    auto* Lens=PreviewCamera->GetCameraComponent();
     Lens->SetProjectionMode(View==TEXT("Iso") ? ECameraProjectionMode::Orthographic : ECameraProjectionMode::Perspective);
     PlaceCamera();
 }
@@ -153,14 +153,14 @@ void ALabController::PlaceCamera()
 {
     const FVector Focus(0,0,FocusHeight+Vertical*FrameScale);
     const auto Eye=Focus+FRotator(PitchAngle,Turn+FrontYaw,0).Vector()*(Radius*FrameScale);
-    Camera->SetActorLocationAndRotation(Eye,(Focus-Eye).Rotation());
-    Camera->GetCameraComponent()->SetOrthoWidth(1.2f*Radius*FrameScale);
+    PreviewCamera->SetActorLocationAndRotation(Eye,(Focus-Eye).Rotation());
+    PreviewCamera->GetCameraComponent()->SetOrthoWidth(1.2f*Radius*FrameScale);
 }
 
 void ALabController::PlayerTick(float DeltaTime)
 {
     Super::PlayerTick(DeltaTime);
-    if (!Camera) return;
+    if (!PreviewCamera) return;
     const bool bReframe=UpdateFraming();
     float DX=0,DY=0;
     if (IsInputKeyDown(EKeys::RightMouseButton)) GetInputMouseDelta(DX,DY);

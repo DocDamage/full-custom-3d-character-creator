@@ -52,10 +52,10 @@ void ShaderControl(const hcc::ShaderControl& Control)
             else CommitShader(Render);
         })];
 }
-bool IsActiveArea(const hcc::ColorRegion& Area) const
+bool IsActiveArea(const hcc::ColorRegion& Region) const
 {
     const auto& Look=Session.current();
-    const std::string Id=Area.id;
+    const std::string Id=Region.id;
     const auto Dot=Id.find('.');
     const auto Part=Id.substr(Dot+1,Id.find('.',Dot+1)-Dot-1);
     if (Id.starts_with("Body")) return Id!="Body.SkinCovered" || hcc::bodyLayers(Look).coveredSkin;
@@ -103,9 +103,9 @@ void AddInk()
     if (!InkArea.empty())
     {
         const auto& Rule=Colors.at(InkArea);
-        const auto* Area=hcc::colorRegion(InkArea);
+        const auto* Region=hcc::colorRegion(InkArea);
         Controls->AddSlot().Padding(2,6)[SNew(STextBlock).AutoWrapText(true)
-            .Text(TextOf(Human(Area->label)+TEXT(" / ")+Human(Rule.mode)))];
+            .Text(TextOf(Human(Region->label)+TEXT(" / ")+Human(Rule.mode)))];
         Controls->AddSlot()[SNew(SHorizontalBox)
             +SHorizontalBox::Slot().FillWidth(1)[Button(TEXT("Keep original"),[this](){ ApplyInk("Original"); })]
             +SHorizontalBox::Slot().FillWidth(1)[Button(TEXT("Monochrome"),[this](){ ApplyInk("Monochrome"); })]];
@@ -138,11 +138,11 @@ void AddInk()
                 }
                 CommitShader(R);
             })];
-        if (*Area->match)
-            Controls->AddSlot().Padding(2)[Button(TEXT("All matching materials"),[this,Area](){
+        if (*Region->match)
+            Controls->AddSlot().Padding(2)[Button(TEXT("All matching materials"),[this,Region](){
                 auto R=Session.current().render;
                 for (const auto& Target : hcc::colorRegions)
-                    if (std::string_view(Target.match)==Area->match && IsActiveArea(Target))
+                    if (std::string_view(Target.match)==Region->match && IsActiveArea(Target))
                         R.colors[Target.id]=R.colors.at(InkArea);
                 CommitShader(R);
             })];
@@ -163,18 +163,18 @@ void AddInk()
     };
     for (const auto& [Id,Rule] : Colors)
     {
-        const auto* Area=hcc::colorRegion(Id);
-        const FString Status=!Rule.enabled ? TEXT("Off") : IsActiveArea(*Area) ? TEXT("On") : TEXT("Dormant");
-        Row(Status+TEXT(" / ")+Human(Area->label),Id);
+        const auto* Region=hcc::colorRegion(Id);
+        const FString Status=!Rule.enabled ? TEXT("Off") : IsActiveArea(*Region) ? TEXT("On") : TEXT("Dormant");
+        Row(Status+TEXT(" / ")+Human(Region->label),Id);
     }
     FString Group;
-    for (const auto& Area : hcc::colorRegions)
+    for (const auto& Region : hcc::colorRegions)
     {
-        if (Colors.contains(Area.id) || !IsActiveArea(Area)) continue;
-        if (!Filter.IsEmpty() && !Human(Area.label).Contains(Filter) && !Human(Area.id).Contains(Filter)
-            && !Human(Area.group).Contains(Filter)) continue;
-        if (Group!=Human(Area.group)) { Group=Human(Area.group); Controls->AddSlot().Padding(2,8)[Heading(Group)]; }
-        Row(Human(Area.label),Area.id);
+        if (Colors.contains(Region.id) || !IsActiveArea(Region)) continue;
+        if (!Filter.IsEmpty() && !Human(Region.label).Contains(Filter) && !Human(Region.id).Contains(Filter)
+            && !Human(Region.group).Contains(Filter)) continue;
+        if (Group!=Human(Region.group)) { Group=Human(Region.group); Controls->AddSlot().Padding(2,8)[Heading(Group)]; }
+        Row(Human(Region.label),Region.id);
     }
 }
 void AddShaders()
