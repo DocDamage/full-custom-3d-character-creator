@@ -34,7 +34,9 @@ void ShaderControl(const hcc::ShaderControl& Control)
     const int32 Extent=int32(Control.high)-Low;
     Controls->AddSlot().Padding(2,7,2,2)[SNew(STextBlock).Text_Lambda([Control,Raw,Key](){
         const auto V=Raw();
-        const auto ValueText=V<0 ? FString(TEXT("Inherit")) : Key.second=="Outline" ?
+        const auto ValueText=Control.high==1 ? FString(V ? TEXT("On") : TEXT("Off")) :
+            Key.second=="LayerGap" ? FString::Printf(TEXT("%d mm"),V) :
+            (Key.second=="Finish" || Key.second=="PouchMount") ? FString::FromInt(V) : V<0 ? FString(TEXT("Inherit")) : Key.second=="Outline" ?
             FString::Printf(TEXT("%.2f px"),.25f*V) : FString::Printf(TEXT("%d%%"),V);
         return TextOf(Human(Control.label)+TEXT("    ")+ValueText);
     })];

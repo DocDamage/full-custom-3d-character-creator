@@ -7,6 +7,9 @@ public class CharacterCreatorRuntime : ModuleRules
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         CppStandard = CppStandardVersion.Cpp20;
         PublicDependencyModuleNames.AddRange(new string[] { "Core", "CoreUObject", "Engine" });
-        PrivateDependencyModuleNames.AddRange(new string[] { "ProceduralMeshComponent" });
+        PrivateDependencyModuleNames.AddRange(new string[] {
+            "ProceduralMeshComponent", "CustomizableObject", "ChaosClothAssetEngine",
+            "HairStrandsCore", "RHI", "RenderCore", "Renderer", "MeshDescription"
+        });
     }
 }

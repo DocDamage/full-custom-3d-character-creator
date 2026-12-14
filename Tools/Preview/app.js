@@ -211,6 +211,7 @@ function control(k,expression){
   r.onchange=()=>{started=false};
   refresh();$('controls').append(box)
 }
+import {surfacePanel,clearSurface} from './surface.js';
 function draw(){
   const el=$('controls'),q=$('search').value.trim().toLowerCase();
   $('chestTab').lastChild.textContent=chestTitle();
@@ -230,7 +231,18 @@ function draw(){
   const vault=!q&&vaultTabs.includes(category);
   $('styleTools').hidden=!vault&&(!!q||!styleSlots[category]);
   if(shader){shaderPanel(el,s,commit,remember,render,status);return}
-  if(vault){vaultPanel(el,s,category,commit);return}
+  if(vault){
+    vaultPanel(el,s,category,commit);
+    if(category==='Gear'||category==='Outfits'){
+      const tools=document.createElement('details'),summary=document.createElement('summary');
+      summary.textContent='Shield preview, outfit wear and pouch placement';
+      tools.className='inventory';tools.append(summary);
+      surfacePanel(tools,s,remember,render,true);
+      tools.append(btn('Reset wear and placement',()=>commit(()=>clearSurface(s,true))));
+      el.prepend(tools)
+    }
+    return
+  }
   if(!$('styleTools').hidden){stylePanel(el,s,category,commit,remember,render);return}
   if(!q&&category==='Heads'){
     gallery(el,s,commit,()=>{if(!$('views').querySelector('.sel')?.textContent.includes('Face'))goToView('Face')});return
@@ -275,6 +287,7 @@ function draw(){
     control(k,group==='Expression');count++
   }
   if(!count)el.textContent='No matching controls.';
+  if(!q&&category==='Skin')surfacePanel(el,s,remember,render);
   if(!q&&category==='Expression')el.insertAdjacentHTML('beforeend','<p>Expressions are preview poses. Your preset stores the underlying face.</p>');
 }
 function panelView(id){
@@ -365,7 +378,7 @@ $('resetCat').onclick=()=>{
     if(category==='Heads')applyHead(s,null);
     if(category==='Armor')clear(s);
     if(category==='Wardrobe'){clearVault(s,'Outfits');s.outfit='OutfitSport';s.hair=true;s.cut=s.dye=''}
-    if(category==='Skin')s.v.SkinTone=.15;
+    if(category==='Skin'){s.v.SkinTone=.15;clearSurface(s)}
     for(const [k,g] of Object.entries(catalog.morphs))if(g===category||shared[category]?.includes(k))s.v[k]=0
   })
 };

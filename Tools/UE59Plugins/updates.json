@@ -1,0 +1,1244 @@
+{
+  "BitpartAI": {
+    "source_engine": "5.8",
+    "version": "0.4.0",
+    "files": {
+      "Source/BitpartAIContent/Private/Actions/SpeaksToAction.cpp": {
+        "before": "f7efbd6c6a49e8823b8729da680853c22f599621df35207458a67f1884e6910b",
+        "after": "02754e5893f5206ebd13dfedc51c48d28493c910ea3f5a6b501a4d2d41a72352",
+        "edits": [
+          [
+            13368,
+            0,
+            "static_cast<int32>("
+          ],
+          [
+            13373,
+            0,
+            ")"
+          ],
+          [
+            13950,
+            0,
+            "static_cast<int32>("
+          ],
+          [
+            13955,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIContent/Private/BitpartActionUtils.cpp": {
+        "before": "cb8bc372fe1b594855d5956f4c002d6ace0d8ccf5b3d31bf220f849eea7f31ae",
+        "after": "8b93a864e2d016c1ba25edc9d1b91300639c9c4039eb494272705d18ac874b13",
+        "edits": [
+          [
+            739,
+            1,
+            "u"
+          ],
+          [
+            768,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            801,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIContent/Private/BTTasks/BTTask_BitpartResolveActionSpec.cpp": {
+        "before": "b488464e11c208f144bfdefcaec8addf9a8ab463a035cbdcad3af49dff72cee3",
+        "after": "ffbb1d1dd62a28a43ab451c40132587db5d3f1712d46b4a9047dbc936b9c3676",
+        "edits": [
+          [
+            3290,
+            1,
+            "u"
+          ],
+          [
+            3314,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            3335,
+            0,
+            ")"
+          ],
+          [
+            6830,
+            1,
+            "u"
+          ],
+          [
+            6886,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6927,
+            0,
+            ")"
+          ],
+          [
+            8285,
+            1,
+            "u"
+          ],
+          [
+            8291,
+            1,
+            "u"
+          ],
+          [
+            8375,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            8413,
+            0,
+            ")"
+          ],
+          [
+            8422,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            8460,
+            0,
+            ")"
+          ],
+          [
+            12821,
+            1,
+            "u"
+          ],
+          [
+            12827,
+            1,
+            "u"
+          ],
+          [
+            12864,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            12902,
+            0,
+            ")"
+          ],
+          [
+            12909,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            12931,
+            0,
+            ")"
+          ],
+          [
+            13164,
+            1,
+            "u"
+          ],
+          [
+            13408,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            13465,
+            0,
+            ")"
+          ],
+          [
+            16259,
+            1,
+            "u"
+          ],
+          [
+            16333,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            16373,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIContent/Private/EntityResolution/BitpartActionSpecUtils.cpp": {
+        "before": "63df1f4bf206df0484e7ebc9abddf913a913ba8a39e094e1260164056174819b",
+        "after": "c70034b4c839fccb6a4b095a7d708fa4adf9bc9330de88e3093bb018ffc66440",
+        "edits": [
+          [
+            1739,
+            1,
+            "u"
+          ],
+          [
+            1757,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            1803,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIContent/Private/GameplayDebuggerCategory_Bitpart.cpp": {
+        "before": "b6c53ec6c06d110c1703206425804f8eb51e4df99d857178bda22f2e649ec73a",
+        "after": "44904850e1a0386e93f476a555c2e79b26457ea37663bbd6e3f4096612845606",
+        "edits": [
+          [
+            6822,
+            1,
+            "u"
+          ],
+          [
+            6827,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6849,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/BitpartActionRunner.cpp": {
+        "before": "b3c25fbc22c3a2d695371f6a7d53d4f7e15b6d9ddb103ba12bfbcc6d82c3ef7f",
+        "after": "20ed6b41bdab31dfd93f57eecb695c8194a88642064a5cdac3ffea1f56ea1102",
+        "edits": [
+          [
+            1825,
+            1,
+            "u"
+          ],
+          [
+            1833,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            1850,
+            0,
+            ")"
+          ],
+          [
+            2135,
+            1,
+            "u"
+          ],
+          [
+            2140,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            2160,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/BitpartAgentComponent.cpp": {
+        "before": "2afe9a3dec349274074ca71242e57dfdd3136286ccfb767709fc9d15e64db140",
+        "after": "d444bd03fdb58ab6e9f577cd4b7b741fd3ac9c12e4dce9387005cbde0abb28d6",
+        "edits": [
+          [
+            9217,
+            1,
+            "u"
+          ],
+          [
+            9237,
+            1,
+            "u"
+          ],
+          [
+            9331,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            9448,
+            0,
+            ")"
+          ],
+          [
+            9567,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            9720,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/BitpartAgentEntity.cpp": {
+        "before": "f4db8117dfefa5757c04aa1c6897b9f800075bce8daabe26b7ec3b9c8adbb8fd",
+        "after": "09098243f2f2c5edbe9e760a27d177ffef83a75b441ac1a081e95c7301b21fdd",
+        "edits": [
+          [
+            1199,
+            1,
+            "u"
+          ],
+          [
+            1204,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            1231,
+            0,
+            ")"
+          ],
+          [
+            1574,
+            1,
+            "u"
+          ],
+          [
+            1678,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            1700,
+            0,
+            ")"
+          ],
+          [
+            2020,
+            1,
+            "u"
+          ],
+          [
+            2143,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            2165,
+            0,
+            ")"
+          ],
+          [
+            4692,
+            1,
+            "u"
+          ],
+          [
+            4697,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            4720,
+            0,
+            ")"
+          ],
+          [
+            5110,
+            1,
+            "u"
+          ],
+          [
+            5115,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            5138,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/BitpartCharacterComponent.cpp": {
+        "before": "11c837e3054b30cb0752c5b8cc0cf2efa3fa382461232f215c98991489d6c40e",
+        "after": "2a3c309e19c34faad9bdc807d0b98fc8dd3a8d13deb5f35c028163a78b10fcb7",
+        "edits": [
+          [
+            5851,
+            1,
+            "u"
+          ],
+          [
+            5936,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            5975,
+            0,
+            ")"
+          ],
+          [
+            6341,
+            1,
+            "u"
+          ],
+          [
+            6442,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6481,
+            0,
+            ")"
+          ],
+          [
+            6735,
+            1,
+            "u"
+          ],
+          [
+            6836,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6875,
+            0,
+            ")"
+          ],
+          [
+            7319,
+            1,
+            "u"
+          ],
+          [
+            7434,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            7473,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/BitpartEntityRegistry.cpp": {
+        "before": "27ae77121acf67e9d3b6dd3829639be14c0c9225d70aca9325d6782261bc30f4",
+        "after": "c42d66eef9f9e42436b7b240c4d46d790ab2844c8e9cc55a4bc3ddba39391ff1",
+        "edits": [
+          [
+            5827,
+            1,
+            "u"
+          ],
+          [
+            5930,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            5951,
+            0,
+            ")"
+          ],
+          [
+            6252,
+            1,
+            "u"
+          ],
+          [
+            6358,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6378,
+            0,
+            ")"
+          ],
+          [
+            6971,
+            1,
+            "u"
+          ],
+          [
+            7074,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            7107,
+            0,
+            ")"
+          ],
+          [
+            7666,
+            1,
+            "u"
+          ],
+          [
+            7767,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            7787,
+            0,
+            ")"
+          ],
+          [
+            8082,
+            1,
+            "u"
+          ],
+          [
+            8186,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            8206,
+            0,
+            ")"
+          ],
+          [
+            8775,
+            1,
+            "u"
+          ],
+          [
+            8876,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            8909,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/BitpartManager.cpp": {
+        "before": "9f234d0f38525d9372ba0fb9b0d74c82bc5484eb184915a7e630856717129afc",
+        "after": "41a3464cd613677a2714cff825bf73cda87338e9819dd48af20c99edd584b3bc",
+        "edits": [
+          [
+            18498,
+            1,
+            "u"
+          ],
+          [
+            18567,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            18606,
+            0,
+            ")"
+          ],
+          [
+            25164,
+            1,
+            "u"
+          ],
+          [
+            25170,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            25177,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/BitpartPropEntity.cpp": {
+        "before": "292ca60d3093f7d1c9e0f2f3be77dbaf68131238bbe5c5ae8d31e2dc5e23ac73",
+        "after": "7f3cd671441f3c6f1cb36b36d8c0107a33c73202122fdcd80facb4cb46a6e76b",
+        "edits": [
+          [
+            1391,
+            1,
+            "u"
+          ],
+          [
+            1488,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            1510,
+            0,
+            ")"
+          ],
+          [
+            1842,
+            1,
+            "u"
+          ],
+          [
+            1995,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            2017,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/ConcurrentPlanRunner.cpp": {
+        "before": "998b6220d769cc7fd357fd0e066e7804cfb3100eed71b43bd93fefb9cbc475ed",
+        "after": "70d628b82cad51723029124499bacce5eca266517b9c45ac6e435661291c1531",
+        "edits": [
+          [
+            3835,
+            1,
+            "u"
+          ],
+          [
+            3881,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            3903,
+            0,
+            ")"
+          ],
+          [
+            5755,
+            1,
+            "u"
+          ],
+          [
+            5795,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            5816,
+            0,
+            ")"
+          ],
+          [
+            6482,
+            1,
+            "u"
+          ],
+          [
+            6487,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6494,
+            0,
+            ")"
+          ],
+          [
+            6629,
+            1,
+            "u"
+          ],
+          [
+            6697,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6718,
+            0,
+            ")"
+          ],
+          [
+            17421,
+            1,
+            "u"
+          ],
+          [
+            17433,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            17440,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIFramework/Private/PlanController.cpp": {
+        "before": "0c08f1c4ef7941fed37722698e95d6179a96a712db3f03094cad2471a26b8371",
+        "after": "a8d9cf1c5e0f3fd7b0d106b420366244ec678e4c912fd05691957c1fa162567b",
+        "edits": [
+          [
+            16605,
+            1,
+            "u"
+          ],
+          [
+            16612,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            16626,
+            0,
+            ")"
+          ],
+          [
+            18054,
+            1,
+            "u"
+          ],
+          [
+            18062,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            18071,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIRuntime/Private/BitpartDirector.cpp": {
+        "before": "d8475f0e3eb78284271bce0f42ad31eda979cbd96e1ed0445f8ea48668f3dc20",
+        "after": "dcf787082daf5a75383c6f9d9d4390be45b15c13b7ee0a5add49d394f5295e60",
+        "edits": [
+          [
+            797,
+            1,
+            "u"
+          ],
+          [
+            900,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            992,
+            0,
+            ")"
+          ],
+          [
+            2094,
+            1,
+            "u"
+          ],
+          [
+            2166,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            2182,
+            0,
+            ")"
+          ],
+          [
+            7592,
+            1,
+            "u"
+          ],
+          [
+            7619,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            7648,
+            0,
+            ")"
+          ],
+          [
+            9176,
+            1,
+            "u"
+          ],
+          [
+            9203,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            9232,
+            0,
+            ")"
+          ],
+          [
+            11738,
+            1,
+            "u"
+          ],
+          [
+            11778,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            11806,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIRuntime/Private/BitpartWorldStateUtils.cpp": {
+        "before": "b518e7c92ec5fa760b187340fde65e60583f2e7bf88d96f65d8a6a24088ed1c8",
+        "after": "517b524fcda634e4e96236899373d48dc5a4a85761568e4ba941abb86c8422ef",
+        "edits": [
+          [
+            1642,
+            1,
+            "u"
+          ],
+          [
+            1702,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            1713,
+            0,
+            ")"
+          ],
+          [
+            5924,
+            1,
+            "u"
+          ],
+          [
+            5929,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            5938,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIRuntime/Public/BitpartClientTypes.h": {
+        "before": "679a641483d1ac1164c61a3d1df9e970e9734f619f952c07b3afce722b6658d3",
+        "after": "1b251e3faecedf8a1820bbe8e85eeefd51b573d8808f55936269a664b1060c66",
+        "edits": [
+          [
+            6727,
+            1,
+            "u"
+          ],
+          [
+            6770,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6865,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIStarterPack/Private/StarterBlueprintFunctionLibrary.cpp": {
+        "before": "2ad71748cc912bd123fb38d3b41f1289b5f07225a7da2245ebf53ae16f129c5a",
+        "after": "5c7dbc1b92b2263148a1f301c835f4ccdfea825a275173f68bfcfebf00837382",
+        "edits": [
+          [
+            6380,
+            1,
+            "u"
+          ],
+          [
+            6423,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            6457,
+            0,
+            ")"
+          ]
+        ]
+      },
+      "Source/BitpartAIStarterPack/Private/StarterPlayerControllerComponent.cpp": {
+        "before": "c6e94c3ecd62beac5b9d65f0ca012af3c6b03a4cc78abf1ae5add325a941d82e",
+        "after": "209aa13bfbf71c2082438480a7af320afae8e31ec488be959b38d14bed7ab4b8",
+        "edits": [
+          [
+            14661,
+            1,
+            "u"
+          ],
+          [
+            14745,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            14785,
+            0,
+            ")"
+          ],
+          [
+            15062,
+            1,
+            "u"
+          ],
+          [
+            15182,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            15222,
+            0,
+            ")"
+          ],
+          [
+            15815,
+            1,
+            "u"
+          ],
+          [
+            15871,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            15913,
+            0,
+            ")"
+          ],
+          [
+            16577,
+            1,
+            "u"
+          ],
+          [
+            16636,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            16676,
+            0,
+            ")"
+          ],
+          [
+            18219,
+            1,
+            "u"
+          ],
+          [
+            18260,
+            1,
+            "u"
+          ],
+          [
+            18351,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            18365,
+            0,
+            ")"
+          ],
+          [
+            18412,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            18426,
+            0,
+            ")"
+          ],
+          [
+            19488,
+            1,
+            "u"
+          ],
+          [
+            19566,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            19606,
+            0,
+            ")"
+          ],
+          [
+            19959,
+            1,
+            "u"
+          ],
+          [
+            20021,
+            0,
+            "static_cast<uint32>("
+          ],
+          [
+            20061,
+            0,
+            ")"
+          ]
+        ]
+      }
+    }
+  },
+  "CMC_PLUS": {
+    "source_engine": "5.8",
+    "version": "1.0.5",
+    "files": {
+      "Source/CMC_PLUS/Component/CMC_PLUS.cpp": {
+        "before": "f13d30e5277545c48ce5a1a7da923e050495ae7d4efe3234c6c72ff2b8b35e1b",
+        "after": "68c393e7056ade01b31ed5ea759a3edbdb58a3507c32862f6312cb14b42bfe94",
+        "edits": [
+          [
+            7922,
+            0,
+            " ? NewMovementBaseInterfaceData"
+          ],
+          [
+            7947,
+            0,
+            " : nullptr"
+          ],
+          [
+            8370,
+            0,
+            " ? NewMovementBaseInterfaceData"
+          ],
+          [
+            8395,
+            0,
+            " : nullptr"
+          ],
+          [
+            10483,
+            0,
+            "Movement"
+          ],
+          [
+            10487,
+            0,
+            "PhysicsObjectOwner.Get()"
+          ],
+          [
+            11109,
+            0,
+            "Movement"
+          ],
+          [
+            11113,
+            0,
+            "PhysicsObjectOwner.Get()"
+          ]
+        ]
+      },
+      "Source/CMC_PLUS/NetworkPrediction/CMC_PredictorState.cpp": {
+        "before": "e23ac738d1facb5ebe614b448960ba176a3b712b3b021685dc8b26c4c02312ed",
+        "after": "e1137a864cc87f95a1282fa002fbe53552107443fbc5cdb833a2eb318b569610",
+        "edits": [
+          [
+            15043,
+            0,
+            " static_cast<int32>("
+          ],
+          [
+            15061,
+            0,
+            ")"
+          ],
+          [
+            15063,
+            0,
+            "static_cast<int32>("
+          ],
+          [
+            15082,
+            0,
+            ")"
+          ]
+        ]
+      }
+    }
+  },
+  "FootContactCurves": {
+    "source_engine": "5.7",
+    "version": "1.0",
+    "files": {}
+  },
+  "MeleeTrace": {
+    "source_engine": "5.8",
+    "version": "1.4.3",
+    "files": {}
+  },
+  "Paper2DPlus": {
+    "source_engine": "5.8",
+    "version": "8.0.0",
+    "files": {}
+  },
+  "PaperZD": {
+    "source_engine": "5.8",
+    "version": "2.2.4",
+    "files": {
+      "Source/PaperZD/PaperZD.Build.cs": {
+        "before": "7d9188d6d29fc02245f7925725cf19096efc5e9bbe0e0669c2bf1560ecc63710",
+        "after": "813d0e626ea9879cf2c573345e624ba5a9c7adf9f0776080ce9724e2e0dd220c",
+        "edits": [
+          [
+            1516,
+            0,
+            "\t\t\t\t\"CascadeRuntime\",\n"
+          ]
+        ]
+      },
+      "Source/PaperZD/Private/Notifies/PaperZDAnimNotify_ParticleEffect.cpp": {
+        "before": "2c6915557c466050e7bc9fe19e42c060689eb73f226a3528d1c9f2393668bafa",
+        "after": "ce2aab0be0520014d3fa7fa3bf100b3fbba2da57b72089c0b7b05bfd4b7bc99c",
+        "edits": [
+          [
+            170,
+            2,
+            "Ca"
+          ],
+          [
+            173,
+            1,
+            "cad"
+          ],
+          [
+            175,
+            13,
+            "Func"
+          ],
+          [
+            190,
+            2,
+            "onLibrary"
+          ],
+          [
+            196,
+            66,
+            ""
+          ],
+          [
+            1878,
+            1,
+            "C"
+          ],
+          [
+            1880,
+            1,
+            "scad"
+          ],
+          [
+            1882,
+            7,
+            "Func"
+          ],
+          [
+            1891,
+            2,
+            "onLibrary"
+          ],
+          [
+            2339,
+            1,
+            "CascadeFunctionLibr"
+          ],
+          [
+            2342,
+            6,
+            ""
+          ],
+          [
+            2349,
+            40,
+            ""
+          ]
+        ]
+      },
+      "Source/PaperZD/Private/Notifies/PaperZDNotifyState_ParticleEffect.cpp": {
+        "before": "6d77053e5c27b96f2787b9c9adca14b05f1c6c7593b4eb37023d9a40d9a1047e",
+        "after": "fb570c38c0bac91e20b0b9bbebcd2e2fb76c401d9fa16469dd201b89ad430655",
+        "edits": [
+          [
+            180,
+            2,
+            "Ca"
+          ],
+          [
+            183,
+            1,
+            "cad"
+          ],
+          [
+            185,
+            13,
+            "Func"
+          ],
+          [
+            200,
+            2,
+            "onLibrary"
+          ],
+          [
+            206,
+            66,
+            ""
+          ],
+          [
+            1642,
+            1,
+            "C"
+          ],
+          [
+            1644,
+            1,
+            "scad"
+          ],
+          [
+            1646,
+            7,
+            "Func"
+          ],
+          [
+            1655,
+            2,
+            "onLibrary"
+          ]
+        ]
+      }
+    }
+  },
+  "UltimateLevelArtTool": {
+    "source_engine": "5.8",
+    "version": "1.3.1",
+    "files": {}
+  }
+}

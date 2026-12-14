@@ -25,7 +25,7 @@ const inline = 'window.geometry={"Male": "' + geometry('Male') +
   '", "Female": "' + geometry('Female') + '"};</script>'
 const result = html.slice(0, start) + inline + html.slice(end + '<!-- End offline geometry -->'.length)
 const hash = createHash('sha256').update(result).digest('hex')
-if (hash !== 'f5f802004005d0fefa9309bcc44611ae75053ef80ed7286be70f6a865f82c8bd') {
+if (hash !== 'fdfae14be226d02a32716bab263b44b2b8fb0012268d09582fa7cf42999b8e6b') {
   throw Error('The reconstructed editor differs from the original. Check the HTML and all four Offline files.')
 }
 mkdirSync(new URL('Saved/', root), { recursive: true })

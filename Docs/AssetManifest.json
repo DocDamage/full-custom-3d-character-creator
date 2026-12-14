@@ -39,14 +39,14 @@
     {
       "path": ".gitattributes",
       "source": "project",
-      "bytes": 375,
-      "sha256": "5a2abcc0dc88fdd70d53302fa72e334cf5cebf94cf32186d6350c7f12e38b7e5"
+      "bytes": 382,
+      "sha256": "07021ac3e0fd6db646230eaaf8528bd7436deeacf5837c6346ee4f1ddadc7aab"
     },
     {
       "path": ".gitignore",
       "source": "project",
-      "bytes": 126,
-      "sha256": "8b21f7bbb803e27d665668ece16af9c8d7a37cfe9e0e820176116dd10609a9ad"
+      "bytes": 463,
+      "sha256": "fd51d5dd2942d4b398ebda73c05e40221f45a98ba960dbc2c694fc7295736263"
     },
     {
       "path": "Build.cmd",
@@ -56,8 +56,8 @@
     },
     {
       "path": "CharacterLab.html",
-      "bytes": 21657620,
-      "sha256": "557d4d0efa8a038475b2faf7422f05fcd9d41eeb38c1e9644f2e85d82d1adbf2",
+      "bytes": 21696155,
+      "sha256": "8e1a51d56ff167f039feff561c351882ac9a47f47dee5915bdd57a838ddcd999",
       "source": "preview",
       "inputs": [
         "SourceArt/Male/SK_Male_Collection.blend",
@@ -67,24 +67,24 @@
         "SourceArt/MaleMatrix.json",
         "SourceArt/Matrix.json",
         "Docs/MenSizes.webp",
-        "Docs/WomenSizes.webp",
-        "Offline/Female.1.js",
-        "Offline/Female.2.js",
-        "Offline/Male.1.js",
-        "Offline/Male.2.js"
+        "Docs/WomenSizes.webp"
       ]
     },
     {
       "path": "CharacterLab.uproject",
       "source": "project",
-      "bytes": 464,
-      "sha256": "462fe900f2cb2b30f876b3cbf583b5bee7d1b9d5ddebd16d8f3cea95e22781cb"
+      "bytes": 1043,
+      "sha256": "1a0756d9f5cc5d9011b449a55f0f976f007402fb0689010c1c93bb67b32d31b8"
     },
     {
       "path": "Config/DefaultEngine.ini",
       "source": "project",
       "bytes": 272,
-      "sha256": "dd7c9fbd3a9cb6fb40bda195db894d11505547ec298deae2e01d0c59efe40b15"
+      "sha256": "dd7c9fbd3a9cb6fb40bda195db894d11505547ec298deae2e01d0c59efe40b15",
+      "beforeEditorLaunch": {
+        "bytes": 272,
+        "sha256": "dd7c9fbd3a9cb6fb40bda195db894d11505547ec298deae2e01d0c59efe40b15"
+      }
     },
     {
       "path": "Config/DefaultGame.ini",
@@ -96,7 +96,533 @@
       "path": "Config/DefaultInput.ini",
       "source": "project",
       "bytes": 114,
-      "sha256": "4b709a0266b8134ba27cd6b58afe9f4561997ca13ee93916deba93e978844294"
+      "sha256": "4b709a0266b8134ba27cd6b58afe9f4561997ca13ee93916deba93e978844294",
+      "beforeEditorLaunch": {
+        "bytes": 114,
+        "sha256": "4b709a0266b8134ba27cd6b58afe9f4561997ca13ee93916deba93e978844294"
+      }
+    },
+    {
+      "path": "Content/CharacterLab/Animations/Female/Retarget_A_Male_Idle.uasset",
+      "source": "project",
+      "bytes": 720384,
+      "sha256": "9dcb5d773908847c38154aa40d20c4f8ad6f4cacb6a78b610645240dc133b4c6"
+    },
+    {
+      "path": "Content/CharacterLab/Animations/Female/Retarget_A_Male_Walk.uasset",
+      "source": "project",
+      "bytes": 562719,
+      "sha256": "7d13837be9c09c4d0a66bfc31339b57c117c4ea544a523ce54e7961dbc73ab72"
+    },
+    {
+      "path": "Content/CharacterLab/Animations/Male/Retarget_A_Female_Idle.uasset",
+      "source": "project",
+      "bytes": 714369,
+      "sha256": "7732661d99cc1c4fe147d6b0d8b7e741cfb8667f994c8be13ca12e8ed41fd9f7"
+    },
+    {
+      "path": "Content/CharacterLab/Animations/Male/Retarget_A_Female_Walk.uasset",
+      "source": "project",
+      "bytes": 558019,
+      "sha256": "c6b6d14a8f8b270bda589ed2c8452247010b4592654c1cf0520ad809ce5a96ca"
+    },
+    {
+      "path": "Content/CharacterLab/CharacterLab.umap",
+      "source": "project",
+      "bytes": 8465,
+      "sha256": "984ca08d6c6cc55fb045486daab7e7d3b3737069c4a0a2f6d38c4c0920ab83c2"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/Edits/GR_FHL_01_SoftSweep.uasset",
+      "source": "project",
+      "bytes": 1767287,
+      "sha256": "cccfc300c55e49d152d1239c440c28b0399806c0366d95ae0829ac91be528fad"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_01.uasset",
+      "source": "project",
+      "bytes": 1430080,
+      "sha256": "9ec6b379e947528ff5af65f8512a5ceec2347930fd61bf666b864215a8312041"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_02.uasset",
+      "source": "project",
+      "bytes": 1380427,
+      "sha256": "595fab8fb9e91e4bd6281f297ba10cb6a89f15a2e0e1da87377ee93f0044fece"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_03.uasset",
+      "source": "project",
+      "bytes": 1330645,
+      "sha256": "2d456ca90258e2f357a3f3e7c6944be29e7fc7525610119573c51099bc29553c"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_04.uasset",
+      "source": "project",
+      "bytes": 1305538,
+      "sha256": "2a1eb04c2a5c90468244db2cccb0758821f360eae0851258a4caf5641c7be013"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_05.uasset",
+      "source": "project",
+      "bytes": 4594802,
+      "sha256": "310d318dfb698c90e7627418082c0bb1ccdf1992c45b45991be65af12ab90d2f"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_06.uasset",
+      "source": "project",
+      "bytes": 1328142,
+      "sha256": "f9ee13b9fd3a1995e1b7afbaf956962d022d46a8dccb4d3d62e49e27c4d35257"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_07.uasset",
+      "source": "project",
+      "bytes": 1593171,
+      "sha256": "936e1699f7fa2fb6a89e00d2b7b2ff3f6042cdcc8890c4989c35b388d6ce24f6"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_08.uasset",
+      "source": "project",
+      "bytes": 2723044,
+      "sha256": "366104a532927812dbdb59bba7fc5995a761cefef37e52df1ed82fc98ec56a77"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_09.uasset",
+      "source": "project",
+      "bytes": 1337740,
+      "sha256": "42e4f7d8f28079f548a5202db70ff578f45605e6b984900ced7a383da44f5399"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHB_10.uasset",
+      "source": "project",
+      "bytes": 1363845,
+      "sha256": "4fb62f07c4ab4b83d222a1a8db6144cdabfb0999c05bc21affd53350841431ab"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_01.uasset",
+      "source": "project",
+      "bytes": 1764253,
+      "sha256": "d07302c81dcd679f87a78a2c7592a68359d055d4f01974a0a1d05d8adbfc7b8e"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_02.uasset",
+      "source": "project",
+      "bytes": 1781194,
+      "sha256": "72e07fb2c4f9d1cf32b6224442850eebf997179539219f8bfe14c7d96a9168fa"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_03.uasset",
+      "source": "project",
+      "bytes": 1918063,
+      "sha256": "a33f1780be2d06d16038abf7a2c48a0240fdcf535443b2836ec342bf90debd74"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_04.uasset",
+      "source": "project",
+      "bytes": 1913287,
+      "sha256": "52f47d5fba4ef26d837e2db74cd198578f625705a304612174ca31981c1858b3"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_05.uasset",
+      "source": "project",
+      "bytes": 3280760,
+      "sha256": "0c285a6a67938c0159bc6bce9431ef875fa6c5aeea83ea382794fbdc7bae437f"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_06.uasset",
+      "source": "project",
+      "bytes": 3254587,
+      "sha256": "c06a3111c14fbd15eff8f6fe0f4d298f2aa23c8172f20faae2f99c9e1fb93206"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_07.uasset",
+      "source": "project",
+      "bytes": 1937014,
+      "sha256": "d37ed7fd4e8e0a8172c25d474aae094b720178393c6e4f9242d45a3b12e8de34"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_08.uasset",
+      "source": "project",
+      "bytes": 1555824,
+      "sha256": "47a1b59a5230b771628a1c39a54845769abbc2bf8d343c64dfa4661215b72bd1"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_09.uasset",
+      "source": "project",
+      "bytes": 1906374,
+      "sha256": "be56b4f16639a88880415575f0c974cae54721ce95ac1106918bbe32b3e6f69c"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHL_10.uasset",
+      "source": "project",
+      "bytes": 1680551,
+      "sha256": "857c4fd52843ad5c1686233e1ea32d61a7b047ed65e171fbaaec25a7ba3636d7"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_01.uasset",
+      "source": "project",
+      "bytes": 1191372,
+      "sha256": "e1a01d25030d1d4dd567d6fd669810bfaaa7f003965df07161b7d6bc35c853a5"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_02.uasset",
+      "source": "project",
+      "bytes": 1525934,
+      "sha256": "29582bae8a1132d804feb1b58c09e46ae26e682286433c559bd7a5dafea7f663"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_03.uasset",
+      "source": "project",
+      "bytes": 1242161,
+      "sha256": "5e16d9ee506956dfbb50552cb6bd8e110a545cf4c41c51e7cb32c572daa95057"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_04.uasset",
+      "source": "project",
+      "bytes": 1918728,
+      "sha256": "42088150efd48a7f436620a672fe0e9433273c1d797a37aaff36c2555b3f8f4e"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_05.uasset",
+      "source": "project",
+      "bytes": 1530846,
+      "sha256": "709054a9f53af580bd6b29464a5f339b38501ef716b5cba30d350bfc8ab6b3c8"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_06.uasset",
+      "source": "project",
+      "bytes": 1544020,
+      "sha256": "98856b1b0ded6df69736970070dd47a58a3607b9db37d1eb65762af03fb4bfb1"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_07.uasset",
+      "source": "project",
+      "bytes": 1059842,
+      "sha256": "a23272a282523faee81b8ff2f481dd4c9b9d11586f51d274622f581c2a2b37e3"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_08.uasset",
+      "source": "project",
+      "bytes": 1211768,
+      "sha256": "4b6335fac915b9dd686712ba574f02c3c506be66fc2b007b392602a28b0794cc"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_09.uasset",
+      "source": "project",
+      "bytes": 1206790,
+      "sha256": "28765398fa9969745fa9196aca277cb88844cf9219cdce319ca59736b65d1bbe"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_FHS_10.uasset",
+      "source": "project",
+      "bytes": 725284,
+      "sha256": "edbb2280454ba7dcdf6ec617ab23e672bc3222ef58cd943f8eb06af9352901c1"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_01.uasset",
+      "source": "project",
+      "bytes": 1205035,
+      "sha256": "60bca1c7355780079b164c804cc5a3e62b8d8a043431e5dd70725413c2e2dd64"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_02.uasset",
+      "source": "project",
+      "bytes": 1061290,
+      "sha256": "84e510376fd2869b96ea5170c88bfb3833bf5dfad8a844d6edfa75a7f90bdf2c"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_03.uasset",
+      "source": "project",
+      "bytes": 1475420,
+      "sha256": "be147dc13f73d8b30aa76542c5bf8a58d97a23e6fa777ef6ae143d384dc6105d"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_04.uasset",
+      "source": "project",
+      "bytes": 1411377,
+      "sha256": "960c69879df7d06b3a81f822dbcdc819b20ab22a018e50792e21f5cd7910276d"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_05.uasset",
+      "source": "project",
+      "bytes": 1295464,
+      "sha256": "6a28fc95ffaa89a11568600e195bd65c55d29633e4971c31673383fd1d3ebe49"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_06.uasset",
+      "source": "project",
+      "bytes": 1927338,
+      "sha256": "07a70627bd9253b8e9a0dce38cbc25b4f85f9f1af1e4e9be05d647c738777328"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_07.uasset",
+      "source": "project",
+      "bytes": 1925784,
+      "sha256": "abd2ea1a6fd99f6ea51cc1503a3840815d163c1d1d9be690c566b931d7275ef0"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_08.uasset",
+      "source": "project",
+      "bytes": 1550671,
+      "sha256": "4aae2ebfbbfc39c288a12e70c378800fc2af4ad7e73ec0e3fa969719686dfdb5"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_09.uasset",
+      "source": "project",
+      "bytes": 1213233,
+      "sha256": "a995628f66a5e814dbed1c4dfa5995955dacf211e3f2285986986794aaadda05"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHL_10.uasset",
+      "source": "project",
+      "bytes": 1844742,
+      "sha256": "fc6c335f4e090bfdc7bcea0f18d5b8b47fe282e1f58b1cf0d2c65a4ec9744786"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_01.uasset",
+      "source": "project",
+      "bytes": 260120,
+      "sha256": "349f933a1d2db08a5d685f9a461458f37914af1c3ce4af5b4e3469445cc5db40"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_02.uasset",
+      "source": "project",
+      "bytes": 1256147,
+      "sha256": "8e165a91fc19689c61a8c3cd60fe3f3dde1e0f0a19c3f1f6c41f4173d4af604f"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_03.uasset",
+      "source": "project",
+      "bytes": 1045628,
+      "sha256": "bba6330f3911aba632baed2fc8c17dbed4f36745626e683483fc1b870730b853"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_04.uasset",
+      "source": "project",
+      "bytes": 1318146,
+      "sha256": "eed7d701e06e99a6d3e7f34ec9bf25fc491b3137f7af78667c71bdd2d3899848"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_05.uasset",
+      "source": "project",
+      "bytes": 1459318,
+      "sha256": "2d9833fb7f969fe544849c97c3399fa00c22351c677dfa6e521d8fea07b3d83e"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_06.uasset",
+      "source": "project",
+      "bytes": 1442003,
+      "sha256": "619b18f79328b00570c87189f5a3261f9c7ebbfe02838e267bedb0fce92a8996"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_07.uasset",
+      "source": "project",
+      "bytes": 1314816,
+      "sha256": "d88191ab46fb4162e51742e5d4886f2de60d8182337cb4eae55bcf45ecaff811"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_08.uasset",
+      "source": "project",
+      "bytes": 1045591,
+      "sha256": "57b58a77ca44977067d1e30a98ef069a114329f0aedd61fc124d81d2526c2666"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_09.uasset",
+      "source": "project",
+      "bytes": 1080044,
+      "sha256": "cbe075704665d5ce4f9b781a8669ef94ccaac9595517efe2a024b16332c1d83a"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHS_10.uasset",
+      "source": "project",
+      "bytes": 1081518,
+      "sha256": "9a517c663697647b5b10a568ec64efe97de3e6ca8c7a3ebe82c6626c2a59bf7e"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_01.uasset",
+      "source": "project",
+      "bytes": 1844419,
+      "sha256": "b5ca0a034898c5109ff60507718897e1a78b1e9629e9a9e65bb3e28f172950d5"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_02.uasset",
+      "source": "project",
+      "bytes": 1810955,
+      "sha256": "82050804690e6ee112a550139f54b199b5fa210f13fc93d3ce9796021d1c4b0d"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_03.uasset",
+      "source": "project",
+      "bytes": 4661786,
+      "sha256": "aa1546ef4840c8cad0696d868372d449c0e7a7514597375b4bc40d8ca7c7cf05"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_04.uasset",
+      "source": "project",
+      "bytes": 1940562,
+      "sha256": "1fbf9ff072bd208af53facb734487056b77069170f4ac2c28834b879660ce9d0"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_05.uasset",
+      "source": "project",
+      "bytes": 1688808,
+      "sha256": "b398ff1ae643b3e0b2376bf70acc790be885b562341b82e6eb095341e3e5df68"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_06.uasset",
+      "source": "project",
+      "bytes": 1081226,
+      "sha256": "9ebae50009cea973fac3ad82c85cda77a2b7c438adf8601015349e63eb2b9f0f"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_07.uasset",
+      "source": "project",
+      "bytes": 1306893,
+      "sha256": "567f0a78c29a0c23bd7aefcd6b5208691a0536f871980e4ece3adf4083160f09"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_08.uasset",
+      "source": "project",
+      "bytes": 1636968,
+      "sha256": "218bf7058c3f95254f501cb0ee0edc0a6e8d30ac14663a54203655f9465c1a9c"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_09.uasset",
+      "source": "project",
+      "bytes": 728343,
+      "sha256": "361e0024caac7b89ece60dabdf0c92c39135681e455f8f3dd7bc1d788fd8f988"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/GR_MHT_10.uasset",
+      "source": "project",
+      "bytes": 4680444,
+      "sha256": "03bc0dda7a34b6f2cd29959c26b22aeed9610e724cf13db419a6e38fb3c72b7f"
+    },
+    {
+      "path": "Content/CharacterLab/Grooms/M_StrandDye.uasset",
+      "source": "project",
+      "bytes": 9284,
+      "sha256": "12455cf2e9dd828a5369545e55bd39539f00667c2028960710088d0d76dc1099"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/ABP_Female.uasset",
+      "source": "project",
+      "bytes": 87789,
+      "sha256": "210796139f8ceaa89df8298e49517e9c90139e28964fd8fc370e77e2e87b9cd8"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/ABP_Male.uasset",
+      "source": "project",
+      "bytes": 87732,
+      "sha256": "14a0cfd5ce0e99fc112281bb98a0c0ad659561fea44bfdceb914a6a8c11b5fd0"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/BP_ClothStudio_Female.uasset",
+      "source": "project",
+      "bytes": 59269,
+      "sha256": "18855bfc6c96c20d1832bba0832d4780be77c6f13f5e5c2c1d9c88683747c8db"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/BP_ClothStudio_Male.uasset",
+      "source": "project",
+      "bytes": 59132,
+      "sha256": "fe101590c52aff1f9ca31bec7cefe4cd55366787c4213d1012be4afb9afba20a"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/CA_FemaleCape.uasset",
+      "source": "project",
+      "bytes": 1778885,
+      "sha256": "0dbb1bc732cfefd076b1bafe69370512bed350f7ffcceec83100aefcbd551c6c"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/CA_FemaleObsidianCape.uasset",
+      "source": "project",
+      "bytes": 1887910,
+      "sha256": "047ec5a05a46e881ff3fef478e915478f3578e0b1f8fb720913a04554795b059"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/CA_MaleCape.uasset",
+      "source": "project",
+      "bytes": 1779468,
+      "sha256": "8e23c71bb239464a6ff5cb1009fcc03ba341c4c76557120b16aec2a6cb5a591d"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/COI_Female.uasset",
+      "source": "project",
+      "bytes": 1931,
+      "sha256": "e701a7f9aacaef42e7aafb4480af64de78203f9cde920070a1fe3f08df3fc720"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/COI_Male.uasset",
+      "source": "project",
+      "bytes": 1917,
+      "sha256": "a65323c7b110d7f46bdf783394998cd3478c0f61fdd8372fec4e0c40aa462391"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/CO_Female.uasset",
+      "source": "project",
+      "bytes": 41560,
+      "sha256": "2a3c824b1284150f13234cefd10d199d8607026c68310666caed59436662b522"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/CO_Male.uasset",
+      "source": "project",
+      "bytes": 41532,
+      "sha256": "3e3a542b36f76d30927c4773577ce5e092eb2a4c14bd293034a0e01b76540cb9"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/CR_Female.uasset",
+      "source": "project",
+      "bytes": 439827,
+      "sha256": "14933a8118e379ad63d5ce0a684a23ff7f48e52848becedfd7ab5e73367e152f"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/CR_Male.uasset",
+      "source": "project",
+      "bytes": 439799,
+      "sha256": "b65dc80275d158608e2fc5b3c750e8acdec830ab34dc60ff1468274c69622f84"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/IK_Female.uasset",
+      "source": "project",
+      "bytes": 137090,
+      "sha256": "737a80b74041f800d51d1abce99eb56bd77b10fa0ea9f44926a3ec3019bba340"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/IK_Male.uasset",
+      "source": "project",
+      "bytes": 137007,
+      "sha256": "59b12d451a1957e59c47f7fd422031ca06ae5fe966a82186d1b7805d87ef0952"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/PHYS_Female.uasset",
+      "source": "project",
+      "bytes": 38102,
+      "sha256": "b62c5dc79e41ae98319726f065f008f6d6fcf154fd2dacb40284d644c49d8359"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/PHYS_Male.uasset",
+      "source": "project",
+      "bytes": 41712,
+      "sha256": "d32a9b4b1af4fcbb6056f098e7feadf6d283041912759fe3ed1f021a09c5590d"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/RTG_FemaleToMale.uasset",
+      "source": "project",
+      "bytes": 22178,
+      "sha256": "45fe206061a7618cebc7024e47c80ca054086b398d554118be4266646589bddf"
+    },
+    {
+      "path": "Content/CharacterLab/Rigging/RTG_MaleToFemale.uasset",
+      "source": "project",
+      "bytes": 22064,
+      "sha256": "1c66ef58d1f44eb75a2dbf394b914f7389951949541579915ff480c243ace785"
+    },
+    {
+      "path": "Content/Python/init_unreal.py",
+      "source": "project",
+      "bytes": 1782,
+      "sha256": "1b1659820197eeafd56858c119645acfd4654a17c4316053dd2c59ba690c5c7f"
     },
     {
       "path": "Content/Styles/CP-01.glb",
@@ -2259,6 +2785,12 @@
       "sha256": "9249dc13b3b0be278c0f1365c5d2f70cf284f40b3ac41247e5207069b910ab40"
     },
     {
+      "path": "Content/Vault/Preview/Rosette.glb",
+      "source": "project",
+      "bytes": 1693300,
+      "sha256": "b0d77991db025d1a3e7b2712aa8d44f96a4b3ec8dccbdfeed0c6deb5f2c2fd21"
+    },
+    {
       "path": "Content/Vault/ST1-01.glb",
       "source": "project",
       "bytes": 53820,
@@ -2787,6 +3319,12 @@
       "sha256": "ea64cf00b1a946950893dfa50394069a676a7c4186514e534bfcd22d838c82ce"
     },
     {
+      "path": "Docs/GameReady.md",
+      "source": "project",
+      "bytes": 20870,
+      "sha256": "b1a38725250a5f85691efccc30efb0ce85f622ea2cc854488daf64091fc5f582"
+    },
+    {
       "path": "Docs/Garments.md",
       "source": "project",
       "bytes": 5947,
@@ -2795,8 +3333,8 @@
     {
       "path": "Docs/Heads.md",
       "source": "project",
-      "bytes": 6095,
-      "sha256": "d7384cb7eb3d2bed9234e34410949f05e08637ee323236a7feea59fe84cc8419"
+      "bytes": 6258,
+      "sha256": "cbb057ccc56f85b935c621a2f41619a687c258a6fc19661577762e5b5f6d066f"
     },
     {
       "path": "Docs/Integration.md",
@@ -3251,8 +3789,8 @@
     {
       "path": "Docs/Validation.md",
       "source": "project",
-      "bytes": 10989,
-      "sha256": "244bd15a81b43d2a7ab589a41fb0c1260c15fe3ad36c7c8c77514fd2b3f72502"
+      "bytes": 12218,
+      "sha256": "a06bf7d28a2d82f8816097b7917178d1002763a6b12e38541041fb013d2a53b8"
     },
     {
       "path": "Docs/Vault.md",
@@ -6171,10 +6709,1696 @@
       "sha256": "c7083de1e59bd25a98a04d7c36daeb6e98d8c6ad7fb31bfaed94b4cf200f4bc7"
     },
     {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/A_Female_Idle.uasset",
+      "source": "project",
+      "bytes": 605404,
+      "sha256": "0dd0cc13d2c2e1d101b708b9701496a70bbbd52d1d2a6fb2aa0054397038dbe0"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/A_Female_Walk.uasset",
+      "source": "project",
+      "bytes": 492476,
+      "sha256": "5830d502d75c9d787dbe137ca5d381828dfb760e4ae5b7ba4f5c861b6b7c5505"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_BaseBinding.uasset",
+      "source": "project",
+      "bytes": 11468,
+      "sha256": "1655f1e6e67ab1c2936723322676f87dedf2b3578cd35df920faae381a2826c4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_BaseKnit.uasset",
+      "source": "project",
+      "bytes": 10537,
+      "sha256": "8b3174d8872a1b2b4127a88b61407c92209d8d3f452176666ed57f4947fb78a4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_Brows.uasset",
+      "source": "project",
+      "bytes": 10337,
+      "sha256": "2ad7c4df42b563b49546c838e804091b645983b2bf88f5b46cf3425a02e1fd98"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DawnCloth.uasset",
+      "source": "project",
+      "bytes": 12646,
+      "sha256": "90887efc33ed59e3b65701c54e6b8a0b8cd8abcc307d24156f97c78b56297c07"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DawnEdge.uasset",
+      "source": "project",
+      "bytes": 13698,
+      "sha256": "56065cb2ed1522b6b8023f09ecc0928b714eb2e6e49ae66da77904e797dde884"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DawnGold.uasset",
+      "source": "project",
+      "bytes": 13791,
+      "sha256": "38c596fe613cd1e4bbec96e9fc2e8a741ea4e7ad77a759b026b7a8564cf539e2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DawnHide.uasset",
+      "source": "project",
+      "bytes": 12462,
+      "sha256": "076e2926d5250e1b4ea85d0ef8cc44c9484adc13c7be26c66ea2b22b4735cd6d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DawnLining.uasset",
+      "source": "project",
+      "bytes": 12313,
+      "sha256": "ddeaf9500e511878e014111dc7bc993302d2873a82e5b8f44d97f09ffec3ca7c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DawnSteel.uasset",
+      "source": "project",
+      "bytes": 13208,
+      "sha256": "5c5506344c07055c9c7aa8b620269a9cc5564c26e3fc8b7620a648477fa47a8a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DawnStone.uasset",
+      "source": "project",
+      "bytes": 15091,
+      "sha256": "f0392e1465f6159c19d8559250e84400fe9dcac05d98f732a4c1d97b88db831d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DayShirt.uasset",
+      "source": "project",
+      "bytes": 10105,
+      "sha256": "b5cab340095754902919c0ed32141b21321ad93a4a5926405d1cf0d856bd6907"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DayShoes.uasset",
+      "source": "project",
+      "bytes": 9673,
+      "sha256": "29574c6ed75ae6b6e9b29ff9b8dceaaf2f0b03eda5606fb02130654a7f001fff"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DayTrim.uasset",
+      "source": "project",
+      "bytes": 10347,
+      "sha256": "a7ed65cd8b9f385c9012f8faf0ee280a57f348da1e8ed6e7cad71e00cf931b4d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_DayTrousers.uasset",
+      "source": "project",
+      "bytes": 9708,
+      "sha256": "53ea8f49154022521a0093e1520ff64a6407904911aad2f8450b840b589f389c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_Eyes.uasset",
+      "source": "project",
+      "bytes": 11633,
+      "sha256": "c70c3c21fa66baef9ce0f2b0074453aedc79f87d5157201eaca14b3b08bedc5b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_HairRoot.uasset",
+      "source": "project",
+      "bytes": 9113,
+      "sha256": "3b5409907f54c2790197083f270a20f4c7b2bcfdf90f618261f91ab13662e149"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_HairTip.uasset",
+      "source": "project",
+      "bytes": 9336,
+      "sha256": "7e70274910ffd8dcc2bcda26dc39aaad8acacb8517fd9bebe9de279f67732b50"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_Lashes.uasset",
+      "source": "project",
+      "bytes": 11276,
+      "sha256": "5b3a158f6f2dee8e55c3b8b9d9db20264c10211f55d3ee4ac19af2391df82b67"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorEdge.uasset",
+      "source": "project",
+      "bytes": 10929,
+      "sha256": "e1bca9e4f269c20a28cdde047078729b0b973377ecef75f89a8044c8cdf47916"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorGold.uasset",
+      "source": "project",
+      "bytes": 10732,
+      "sha256": "da8d8e6c5bc2cd0344f704f2af616050944496485f14fa98968d91a68a2ebe2a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorHide.uasset",
+      "source": "project",
+      "bytes": 10460,
+      "sha256": "7cb8b6d034180f705eeb3b6df8276da4fe5965f24a263683208e2d2cb3a400c1"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorLeather.uasset",
+      "source": "project",
+      "bytes": 9740,
+      "sha256": "4aef4c3136d5168ae90d6b004daa96772165ba73834f3bf1ee992510cffdf275"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorLining.uasset",
+      "source": "project",
+      "bytes": 9050,
+      "sha256": "4aced26c27020542814c701804473beeb932a4011e88fd9b50a73a5da465ebec"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorQuilt.uasset",
+      "source": "project",
+      "bytes": 9616,
+      "sha256": "b64807fb4fad1496d1590914b62fe7f7f3fb2aedcf1f7e19fcc28cb95dbf1cf2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorSeam.uasset",
+      "source": "project",
+      "bytes": 9329,
+      "sha256": "8003fd49e2f3536124bb07a043750ff9c1f4fa3fbbe46bd235e47e3469ae8331"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorSteel.uasset",
+      "source": "project",
+      "bytes": 10935,
+      "sha256": "c8e63612d70389a2bd500c30d0e683adf2fe04ed5782da2b7d2aec512625c0ab"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_MirrorStud.uasset",
+      "source": "project",
+      "bytes": 10663,
+      "sha256": "ff0367808bb502d73b9a9e5833b2fccb204d1ae0affadd9d0ed87bfe940e9a7a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianEdge.uasset",
+      "source": "project",
+      "bytes": 10558,
+      "sha256": "50e9dbe155614ecd816c6220e5eda4a19d2939abe931752d0d191433b9f150e4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianGold.uasset",
+      "source": "project",
+      "bytes": 10744,
+      "sha256": "6fb12c7fabfaeb8bcd919a493017e07abf308dd1c072920098d3f4c358867353"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianHide.uasset",
+      "source": "project",
+      "bytes": 9181,
+      "sha256": "03ee55aa3ebc2fff0a21c6f81514d7700c1a322500a715901492c35540ddb91a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianLeather.uasset",
+      "source": "project",
+      "bytes": 9752,
+      "sha256": "44af121a7619eb5b4fdaec6202e739a470176146a23b7f7c38544f9bde8f10b2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianLining.uasset",
+      "source": "project",
+      "bytes": 9113,
+      "sha256": "34c2ab8ad4edf742872af0d1463d21aa720a27391e52dcc907898576b81e1fdd"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianQuilt.uasset",
+      "source": "project",
+      "bytes": 10142,
+      "sha256": "d840885cf2115c416a00f666060780d8aebcfaf939a562af0d8802166e6e2c46"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianSeam.uasset",
+      "source": "project",
+      "bytes": 9152,
+      "sha256": "186a3eec8ddccdecc6781bfb0b1d10f99bb0f5d47f9671053b47732295495802"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianSteel.uasset",
+      "source": "project",
+      "bytes": 8980,
+      "sha256": "fb2081f7cb470659d0dcdde59047a5620fc329d51df3ba6ffb490ecf0c0a4358"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_ObsidianStud.uasset",
+      "source": "project",
+      "bytes": 9954,
+      "sha256": "15af08119469b334e775cd13fd73a725220c13354445bfd3d40517f71a9ec5fb"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiBraid.uasset",
+      "source": "project",
+      "bytes": 9808,
+      "sha256": "62085b69c83943df435b18106512fb7e96c8dee6820fc32021ed8e4babf40721"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiCord.uasset",
+      "source": "project",
+      "bytes": 8790,
+      "sha256": "39079a4b2a8351ed6763c68a5caccd5e0a5aa40e08ad0d58fe611faebddbc67b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiGold.uasset",
+      "source": "project",
+      "bytes": 10290,
+      "sha256": "7c49e1dfe93d99eecc9ed6fb687ec5ebcb12b47a2e7984c4ed805fb7857fdf0c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiHide.uasset",
+      "source": "project",
+      "bytes": 9303,
+      "sha256": "9257f83882b602b8f6fc9d9b0e5a9618fc64ff1188addc092e7655ee837f9b6a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiIron.uasset",
+      "source": "project",
+      "bytes": 9050,
+      "sha256": "20118e495629a4ae0c5ac1e423a32b48d533563517591e373b981a2cfb1d7c94"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiIvory.uasset",
+      "source": "project",
+      "bytes": 10384,
+      "sha256": "fc7fb504c8c702ede0ed56c02d2509ceb5fc6c5857d424869d82d41ccc0c8fba"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiLacquer.uasset",
+      "source": "project",
+      "bytes": 9048,
+      "sha256": "f22b856768b23ac70202626d12523ff50a1ac65c99a3d1d951fe279496ca0a6b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiSilk.uasset",
+      "source": "project",
+      "bytes": 9360,
+      "sha256": "2bd66ec84bd9a3f687c9d9db7c92ac4640996a51344d609ef6d1d2ac850a2a71"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SamuraiWine.uasset",
+      "source": "project",
+      "bytes": 9299,
+      "sha256": "029dc707ef129bc024f21eae1e3e8780a33d8f606ceb5efd15b61314e039bb24"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_Skin.uasset",
+      "source": "project",
+      "bytes": 12373,
+      "sha256": "33f22f430323201a91f663e0faca427054585251acecaff1b702b4d6fdbad418"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 13357,
+      "sha256": "702e8ee32872b1a92c4cc9111ca0a86b0afdb1201c49288c15a359a0ea0fda17"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SportBand.uasset",
+      "source": "project",
+      "bytes": 9817,
+      "sha256": "756833e48c2d9e971120636203965902b82be8c6db56a2c5284338d5d5eac3fa"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SportPiping.uasset",
+      "source": "project",
+      "bytes": 10553,
+      "sha256": "36b292749c899e93967816bbaa62e3ae35f7b6c12ad004e38fb2db1a1af59427"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SportShorts.uasset",
+      "source": "project",
+      "bytes": 9662,
+      "sha256": "98c5de2246786effd3fd663970549296d612ae156a463c435dd1850a05cd983f"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_SportTank.uasset",
+      "source": "project",
+      "bytes": 10369,
+      "sha256": "b76e2a13cd64e9637356b6f166441af9238653463e3cecbb8124985111188e16"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_Teeth.uasset",
+      "source": "project",
+      "bytes": 12696,
+      "sha256": "fbc02b2583eea95767def5a2580b982c067927a01f5f422419c88d93795d86eb"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_Tongue.uasset",
+      "source": "project",
+      "bytes": 11505,
+      "sha256": "f99efb56e3f38cbbe89d2f9f51a576d144c02f702d8b62e8acbf826739a69f22"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_TrailBoots.uasset",
+      "source": "project",
+      "bytes": 9656,
+      "sha256": "ce7f5f6e6e1f2961297fb2c151c7ab663359814cc22c6ce20a9ea984e9014326"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_TrailBrass.uasset",
+      "source": "project",
+      "bytes": 10500,
+      "sha256": "df117d676a3b1e7d07325737db6e775968cc577f87cf3a099d3d02d1ab0257c5"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_TrailLeather.uasset",
+      "source": "project",
+      "bytes": 10144,
+      "sha256": "c5675196679e7afa108829df7a974dccb7fa3c1bb5343eb6854e8ccd705a23b7"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/M_TrailTwill.uasset",
+      "source": "project",
+      "bytes": 9675,
+      "sha256": "8935777c5ca3464c8838123fc47bc0de65ee6d700d977646e3524f89696ef14c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_BaseBinding.uasset",
+      "source": "project",
+      "bytes": 28700,
+      "sha256": "b4546d9b7ca1579c9ef94353fbd02eb75ac6f9b2c2288e58c678ecbca49758b3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_BaseKnit.uasset",
+      "source": "project",
+      "bytes": 27413,
+      "sha256": "9ac493723ae669fa773783ef769f46c186f295253d24526f0ebb5115265965fe"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_Brows.uasset",
+      "source": "project",
+      "bytes": 27702,
+      "sha256": "052c40fdf47f10555cf962dbc7805d1536209f99324fa29996c90fe3fdac84e0"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DawnCloth.uasset",
+      "source": "project",
+      "bytes": 29428,
+      "sha256": "10490bbefbac4092e74f3fa76314572833a08d2325c1bba847a9493378237bc3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DawnEdge.uasset",
+      "source": "project",
+      "bytes": 30877,
+      "sha256": "fe7e05bb8ac35e5f4b5da2d53045df8ae320a5c87acadeff7cea0f7e9837c466"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DawnGold.uasset",
+      "source": "project",
+      "bytes": 31112,
+      "sha256": "7bdaa3323f86d6c2b944873357171db08fa8c269bebdf4454fec2896b8355e35"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DawnHide.uasset",
+      "source": "project",
+      "bytes": 29233,
+      "sha256": "effee057f6f5c18cead5e676f9fdbc5130682ae9138d4634c3e3b4682b8ee3cf"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DawnLining.uasset",
+      "source": "project",
+      "bytes": 29126,
+      "sha256": "be6cc176fe832e1d25b4de765a2a48d5a09cc379c46840bd48d53d51ac1fcc42"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DawnSteel.uasset",
+      "source": "project",
+      "bytes": 30495,
+      "sha256": "8fddf5332d2c71e7a7686f802093fc1c84cdda2fe421aa6dff063b08d0017c6e"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DawnStone.uasset",
+      "source": "project",
+      "bytes": 31681,
+      "sha256": "56ce6236b35f68c335f48423ea41d6d9ee90d736a187b2d66f286472b72de28a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DayShirt.uasset",
+      "source": "project",
+      "bytes": 27524,
+      "sha256": "817c3ea95d595a81ace542582df3054f1be00ddf7e02207524d6128190c1ba05"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DayShoes.uasset",
+      "source": "project",
+      "bytes": 26697,
+      "sha256": "454c775ef23c8ddd26bd2fc4218fef2c81770440c04b5169c5586e3fe8753639"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DayTrim.uasset",
+      "source": "project",
+      "bytes": 27904,
+      "sha256": "62c7e04d43faa5a57bc887967c665b594e0f4c69898714bcd24269ce0ed4c6a1"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_DayTrousers.uasset",
+      "source": "project",
+      "bytes": 26922,
+      "sha256": "e1b2a358afdc66b4993410142700079f01da19254de0c888640fd5d8f5ad0b63"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_Eyes.uasset",
+      "source": "project",
+      "bytes": 28844,
+      "sha256": "e0be3d0b760db2e0eb99c4ba0c2620aa989cf5cefd586014c70bee3c4c03aba6"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_HairRoot.uasset",
+      "source": "project",
+      "bytes": 26067,
+      "sha256": "8e57fda7c2a5389aa1af559edf05e02ba78c633bdf216e36317f248aeb4e06d7"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_HairTip.uasset",
+      "source": "project",
+      "bytes": 26267,
+      "sha256": "a741ebf4d84b9ae2573d67a3af3351ec394d5d8f6a2d625569b541aee4b68f0a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_Lashes.uasset",
+      "source": "project",
+      "bytes": 28208,
+      "sha256": "94917756fc40148e18f6b496471ec0344b6169319c58236390ebe6f0f8d7bb33"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorEdge.uasset",
+      "source": "project",
+      "bytes": 27893,
+      "sha256": "365bd542dea3c5075447bfa38891ef1b3c328b377c7d22260edfc7211f867560"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorGold.uasset",
+      "source": "project",
+      "bytes": 28214,
+      "sha256": "34601059867a3f98bfd7c38ee68ee131a4e130483bf0aaa9a8b68af6a7ba7021"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorHide.uasset",
+      "source": "project",
+      "bytes": 27936,
+      "sha256": "49e7fa38d5768600705fe0793f30e54527a6b27e4d4bb414c1be199d987c68c4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorLeather.uasset",
+      "source": "project",
+      "bytes": 26717,
+      "sha256": "293e92827bc35ca080cc38c65118f2bd2d287c9a68a923268ba91a2fe19fc9c5"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorLining.uasset",
+      "source": "project",
+      "bytes": 26100,
+      "sha256": "e0ac902c001b988117562b045c4249131c67d323b48536b7d43b998a48bbbbae"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorQuilt.uasset",
+      "source": "project",
+      "bytes": 26595,
+      "sha256": "a5ea707704d0f0bdc2fbd537dad32ce7c17e3bbb755c862ef09ca3aa69dd0543"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorSeam.uasset",
+      "source": "project",
+      "bytes": 26207,
+      "sha256": "654183bec486a4decf60fe26a4c4c6d220c7058e1297cb3513920bd87eec6f95"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorSteel.uasset",
+      "source": "project",
+      "bytes": 27892,
+      "sha256": "ec21b7e52795da5a08310f6c05c1a572615399b59f47ea6e81e73209561482f6"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_MirrorStud.uasset",
+      "source": "project",
+      "bytes": 27907,
+      "sha256": "80e2b4dada5ddc72e663648e1f6380b489962e309601d6ffc62b4a93127947c3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianEdge.uasset",
+      "source": "project",
+      "bytes": 27743,
+      "sha256": "432b0ef9a80ce22d6e0e962b2ecae40bab3a0f9119ba3efc1d013a530d02aee9"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianGold.uasset",
+      "source": "project",
+      "bytes": 28226,
+      "sha256": "e8abcf4708ea742811c5c3f01df8cd3cd64edad7bbe267ffdb436bb5233b0f3c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianHide.uasset",
+      "source": "project",
+      "bytes": 26095,
+      "sha256": "f0f47b12f8c2796f9a82dee07df8d0c578e1474253e012e3dcf0aa55d5378fdb"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianLeather.uasset",
+      "source": "project",
+      "bytes": 26729,
+      "sha256": "772b82bde3bdf2b1c66d54e6a54906ea690cab39f48cd6548339043a6c41892f"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianLining.uasset",
+      "source": "project",
+      "bytes": 26163,
+      "sha256": "3a15c0e093a48240622dfe4d8fc95ceb912a9881681bf3e98ab207428e922901"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianQuilt.uasset",
+      "source": "project",
+      "bytes": 26607,
+      "sha256": "3031eb7be4d67672a6b95141cb3c6675139ff8928f9257154a6e45beef0f33f6"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianSeam.uasset",
+      "source": "project",
+      "bytes": 26270,
+      "sha256": "94eeaa7f022c5f63cd17e404b1e8b5d48dc6afadc4a805ebce93281857ab8da2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianSteel.uasset",
+      "source": "project",
+      "bytes": 27214,
+      "sha256": "eb60548c11877e2dd2eb8d463a12d709d0ae03f64f9fd4f2d03025751ea0327b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_ObsidianStud.uasset",
+      "source": "project",
+      "bytes": 27919,
+      "sha256": "fc5f1f60c9e247ef46647af94ba5b462009df68b473866944387af03ea8f0b67"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiBraid.uasset",
+      "source": "project",
+      "bytes": 27027,
+      "sha256": "ce9135296fa3ee72c87603c834d5a242bc12cbb24e17035ffa3cf467b3a0806b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiCord.uasset",
+      "source": "project",
+      "bytes": 26072,
+      "sha256": "d3f470e0c4fb8ee98130d3a513e78c7a45f534d05163d82e73989489f1eda884"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiGold.uasset",
+      "source": "project",
+      "bytes": 28261,
+      "sha256": "8d378cc573edeb5fca9412968aa01a15807395f3f61cbf0d9e489b56e4db6944"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiHide.uasset",
+      "source": "project",
+      "bytes": 26401,
+      "sha256": "6ce2830402b664ac685a829d29bb033f4c06b9db7bcb3622adf31036dcfec537"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiIron.uasset",
+      "source": "project",
+      "bytes": 26838,
+      "sha256": "e5a27936e4d5e5da1d400a45eeafa533215b5a92f3a7a4d1fe3cbd4ae52ff673"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiIvory.uasset",
+      "source": "project",
+      "bytes": 28017,
+      "sha256": "acde06392a1ae695167ccb93d04af8770fd1667b5b1c2895c627ded7c2a3f252"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiLacquer.uasset",
+      "source": "project",
+      "bytes": 26486,
+      "sha256": "deb42937c07d4d5e8b881bfee6859c5ee496b6dcedcc9086246967667d5b8ab4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiSilk.uasset",
+      "source": "project",
+      "bytes": 26585,
+      "sha256": "1b834906a0146acc267a1c24a989507ad26f30f82c75af1b78f2d4d43be70bf2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SamuraiWine.uasset",
+      "source": "project",
+      "bytes": 26366,
+      "sha256": "4270e292a58ae30e09d46476d0b72bac973fa5e817dadc7b6733973b0ce94aa5"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_Skin.uasset",
+      "source": "project",
+      "bytes": 30549,
+      "sha256": "c006a91ead9a940f18ef507ba249cc3c8f7da4942e194c7cb75555acd8a33712"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 31385,
+      "sha256": "40eb17cedb1c593ef3f1def63495db2c91b4b3194dd29eaf9580b7ca2f638d4b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SportBand.uasset",
+      "source": "project",
+      "bytes": 27272,
+      "sha256": "fea74e12118232b840204a2b8806d550ba275e924dc3d4cb14ce26958327961c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SportPiping.uasset",
+      "source": "project",
+      "bytes": 28013,
+      "sha256": "cce9ad90a28217d28dc6aaaa68550007edf817645d7c9b1c4d7d50cb0c934e95"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SportShorts.uasset",
+      "source": "project",
+      "bytes": 26771,
+      "sha256": "51211027ae881397e46e21e7ceca2c95093504a931a1e8e8198496ce241d53f4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_SportTank.uasset",
+      "source": "project",
+      "bytes": 27818,
+      "sha256": "1adaf9b2c425196e0b94ba4be8be5b3b4c7046d96f21159dbc5157638eda0f5f"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_Teeth.uasset",
+      "source": "project",
+      "bytes": 31603,
+      "sha256": "9856f24c8e16c3fa26af48c7eaed1db6e167a52c4db69f28c71964e8f7dd9aa3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_Tongue.uasset",
+      "source": "project",
+      "bytes": 29864,
+      "sha256": "2a973aabce70f9bf0d3381e9331b62cb499c4edd70d02f0bd5e0bb86f51e68e7"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_TrailBoots.uasset",
+      "source": "project",
+      "bytes": 26356,
+      "sha256": "bae0808a0e6f1c4205c713665f814279c012e90bab313d4fa90eafbe6cb798da"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_TrailBrass.uasset",
+      "source": "project",
+      "bytes": 28106,
+      "sha256": "6af14ecb2d3e75cfc6e251362b5237787204f22ddbd902c051769c05818c581e"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_TrailLeather.uasset",
+      "source": "project",
+      "bytes": 26897,
+      "sha256": "90cfc9d9cbf934feab8b68ed3508274b23bb32e807341ae13b417ddf6284f291"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/ShaderV1/M_TrailTwill.uasset",
+      "source": "project",
+      "bytes": 26630,
+      "sha256": "95529cac2d8fb97057c70dc1992f0ae24b2b86bcdc46130a0be59946f7b57fdc"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/T_Brows.uasset",
+      "source": "project",
+      "bytes": 110496,
+      "sha256": "c53bc96427d512e4a284f90d0407d3cbc8b4fd66646c43dba0b440d850ef905a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/T_Eyes.uasset",
+      "source": "project",
+      "bytes": 701955,
+      "sha256": "ab523d8ea125afab18f5c41994385b77b36e609ceb7fdcad97ae1498fccbe0b5"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/T_Lashes.uasset",
+      "source": "project",
+      "bytes": 95248,
+      "sha256": "55e79afc62f2b3d4f226c3b439ba4a3053bf79cc2a8e46ef799d56155f9d340f"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/T_Skin.uasset",
+      "source": "project",
+      "bytes": 5098354,
+      "sha256": "26df841516a6d773490728a91385880db45740b383f8c055df2337b1b8f96758"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/T_Teeth.uasset",
+      "source": "project",
+      "bytes": 1995181,
+      "sha256": "d382a8864c35e22534f2c0a415e1dabbfa5209a7ff0b70a1b8f234e1ede93fc0"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/Materials/T_Tongue.uasset",
+      "source": "project",
+      "bytes": 763537,
+      "sha256": "7d84164df1634e195ee306896cac2b2a686013bd47554c48234197b82856a3ca"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female.uasset",
+      "source": "project",
+      "bytes": 24074928,
+      "sha256": "020a01cc4d120a48c8a81131031619b991bf26c4704c7db2d84a88fa02f4454c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnBackGear.uasset",
+      "source": "project",
+      "bytes": 1341098,
+      "sha256": "5c97702e30d115761ef31dd8b4281504528d8936664bc0369ee048ff529dba60"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnBelt.uasset",
+      "source": "project",
+      "bytes": 2352221,
+      "sha256": "6cac1fb00b2c7a5321ec64eccde0ea1b52d92d5c309940526d7aa3b894d38389"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnCape.uasset",
+      "source": "project",
+      "bytes": 5180467,
+      "sha256": "927b8cf8305557e180681f445e5e8813938d129d5eb28800f7b370f2abd99659"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnChest.uasset",
+      "source": "project",
+      "bytes": 5444770,
+      "sha256": "78c7d9642f681737a0dbceb754cd4efc31e773d84efd9910206fa69751dcd2fb"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnFeet.uasset",
+      "source": "project",
+      "bytes": 1633926,
+      "sha256": "a6a7ea6ae13bb848c86d26e5a5798dd8296037fcd39e1caba0744de868418314"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnHands.uasset",
+      "source": "project",
+      "bytes": 3901421,
+      "sha256": "5b907ec0a6f6dc3431a80bc209764fbbd90fa3a2e14aff3af5f8572c27fcbedd"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnHead.uasset",
+      "source": "project",
+      "bytes": 1911607,
+      "sha256": "cd64f596ddd1e3a26eac33107bf6cf0f00d6955ff7af4686877bfadbbebed9a4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnLegs.uasset",
+      "source": "project",
+      "bytes": 4375608,
+      "sha256": "83c5072ecfd35bec8279d685d1609b705cc91b87d965c6729cf4b091fc85c745"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_DawnShoulders.uasset",
+      "source": "project",
+      "bytes": 3741953,
+      "sha256": "e3731e5b5460f58d955ff58198411e8e6f3c160a8843704927c37c963596693a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_Hair.uasset",
+      "source": "project",
+      "bytes": 3704564,
+      "sha256": "b011dc4aa6ff5a7860be736400bd943745c5ad130e45aa520cc6ea07f05b0248"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_MirrorBelt.uasset",
+      "source": "project",
+      "bytes": 4710727,
+      "sha256": "62f1a8df5b5a6132dd2606e5d66a76d412cab2150e7d7eda28cc276e902d2452"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_MirrorChest.uasset",
+      "source": "project",
+      "bytes": 9530841,
+      "sha256": "e70503626fd576467c6ee35a507c396e5b537b4e86525d400a91561d5898c845"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_MirrorFeet.uasset",
+      "source": "project",
+      "bytes": 1162358,
+      "sha256": "b96282cb638b3cff063e93e43d5c657f55d66b891e3bbc997daab8a75ce10de6"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_MirrorHands.uasset",
+      "source": "project",
+      "bytes": 11173561,
+      "sha256": "7f0c0423d838442138992b91417e71c1ebf1705c33a63284adb4f0d1155170d5"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_MirrorLegs.uasset",
+      "source": "project",
+      "bytes": 3215320,
+      "sha256": "3acd922ec1e1c861295f275e36f5fa84b9c81d0b27a48a0444d6519f63be1a18"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_MirrorShoulders.uasset",
+      "source": "project",
+      "bytes": 4853571,
+      "sha256": "826eadd2b0715ebebc8d082cc926e9829a68265e30f053764195272b7425b248"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_ObsidianBelt.uasset",
+      "source": "project",
+      "bytes": 4710807,
+      "sha256": "b68ad11f6a9386c85c8004c999904518504b2b0e430aade8cb39a161eb8143f8"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_ObsidianCape.uasset",
+      "source": "project",
+      "bytes": 4200675,
+      "sha256": "f58a62a41d0b5b111a706d06b936fe31fcdaa9727de3ad33215526f82f245f42"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_ObsidianChest.uasset",
+      "source": "project",
+      "bytes": 9531024,
+      "sha256": "ee71f477be079860963f25758680187937445a867b25e8799949343bea1d3e11"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_ObsidianFeet.uasset",
+      "source": "project",
+      "bytes": 1162592,
+      "sha256": "047d9a3cac55e24278f12d9cca9e73691b17b47548440858d4715c7cca6d3d74"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_ObsidianHands.uasset",
+      "source": "project",
+      "bytes": 11243323,
+      "sha256": "c7653dc26ba63d34f4da704f67465fb06e777877194af670c41c9188669a3a21"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_ObsidianLegs.uasset",
+      "source": "project",
+      "bytes": 3215409,
+      "sha256": "9738b5c45710574d215d3ea7168b4c11a7be6c2de3bee61a14cf4aebad42e129"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_ObsidianShoulders.uasset",
+      "source": "project",
+      "bytes": 4853761,
+      "sha256": "836ef8fa8ce8b4e819f7132c956200f955f2bf14e4411d972d9d0c1f466f5dc4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_OutfitA.uasset",
+      "source": "project",
+      "bytes": 11093923,
+      "sha256": "2a172c078567978c23773023e536511e317378b2b9c5f16d398a5dca5d31e247"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_OutfitB.uasset",
+      "source": "project",
+      "bytes": 13983144,
+      "sha256": "73ec669aa69d674f9e88c45b305405403eca797325d51722be906264e4579e20"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_OutfitSport.uasset",
+      "source": "project",
+      "bytes": 8116626,
+      "sha256": "6b27b6af7de872b166b3f7eb59389621681eeaf6a79130a00b48f16bdb9b33af"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiBackGear.uasset",
+      "source": "project",
+      "bytes": 1814012,
+      "sha256": "c8f205e18f2902b5cd54fd6938d6bd0676f00db750d624c760cee685ce2afdc7"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiBelt.uasset",
+      "source": "project",
+      "bytes": 6992683,
+      "sha256": "5ccfaf15f79e180a80bc790c9c85fee1f9e584eec51ecb54ca5e2f4eb2437239"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiChest.uasset",
+      "source": "project",
+      "bytes": 6672269,
+      "sha256": "23c91f3aa251f1c48d0976039d5cbd730eb012338c2ed235ff6ed3f5f3332309"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiFeet.uasset",
+      "source": "project",
+      "bytes": 1059487,
+      "sha256": "ed8040c18e9004e8a067a375e7253be4ee7bdc91b78a9bd1a5cf006f24017e34"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiHands.uasset",
+      "source": "project",
+      "bytes": 11630934,
+      "sha256": "1546453129e0fa4bb761a2d1ba903fa4956cfb783a05a71178f0f8c2329069a6"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiHead.uasset",
+      "source": "project",
+      "bytes": 3522479,
+      "sha256": "fb088633ff7d8714ce2e7a785d5c1103f092127102b36595a41d364e0d76899c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiLegs.uasset",
+      "source": "project",
+      "bytes": 5138902,
+      "sha256": "a1188ff577c40a83902d339c573bcaefb304a4e9bded16d8e58be47dc1d1418b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_SamuraiShoulders.uasset",
+      "source": "project",
+      "bytes": 4195760,
+      "sha256": "6bc41333ce7f388b33b54d11d6a7f56639413c7bff7ca38a59e6d6175a1014d6"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Female/SK_Female_Skeleton.uasset",
+      "source": "project",
+      "bytes": 69528,
+      "sha256": "506b194e41aabfec7531e072a57b85cff01f96814ae8484753602daaeeff046c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/A_Male_Idle.uasset",
+      "source": "project",
+      "bytes": 633258,
+      "sha256": "0311cef77611420993fe2e7abcef8ad43dfa686a007f93d2e424ae6f7dd186ad"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/A_Male_Walk.uasset",
+      "source": "project",
+      "bytes": 549930,
+      "sha256": "8dfbf5623343a6729209f9a862e54217e00f45fd9ca7d9c9c89f65fabb00ff2d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_BaseBinding.uasset",
+      "source": "project",
+      "bytes": 11459,
+      "sha256": "af1c2db68db7f06b32dbd4b8972268c134125179cf4bbfd5ed4f70bd6659c9ca"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_BaseKnit.uasset",
+      "source": "project",
+      "bytes": 10534,
+      "sha256": "6afcabbcffcf16305b76be5911f4dffc9109e82b63f3f2ba534025609f339af1"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_Brows.uasset",
+      "source": "project",
+      "bytes": 10167,
+      "sha256": "e80b4f91e9789280de9c8fbf35bc74a00b88572dbbf93552cc0e27b3b7cb43e0"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DawnCloth.uasset",
+      "source": "project",
+      "bytes": 12641,
+      "sha256": "75346541679d91d587b872fa4e4566c66383e2592afc77eaa9c97bd056c8bbdf"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DawnEdge.uasset",
+      "source": "project",
+      "bytes": 13677,
+      "sha256": "90a26a2b3a70b9f55d9429331a029d2986b91e0ca7d813e9d07c9ffe76db36e3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DawnGold.uasset",
+      "source": "project",
+      "bytes": 13781,
+      "sha256": "de6275cc9406f6a7a5025fefbe6b31ffc2d3293ba62e1686e3eb0857c8de68df"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DawnHide.uasset",
+      "source": "project",
+      "bytes": 12468,
+      "sha256": "b748e3556f17dc3ae36f2d9a91e09b053a13319eda80a0980de94b8216ad0a24"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DawnLining.uasset",
+      "source": "project",
+      "bytes": 12312,
+      "sha256": "f2d5817bb20eb56f1151879f36a78218159adc967672a83156f5e74630dad8c1"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DawnSteel.uasset",
+      "source": "project",
+      "bytes": 13198,
+      "sha256": "93dd922732949cca5c2ce74de9d2db95be8edd8f50ec19da154f9213aa0eba5c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DawnStone.uasset",
+      "source": "project",
+      "bytes": 15098,
+      "sha256": "928e9d486a6e329ccc43e3b37ad7f0ad8da59154269e147ca399f1d52ef85976"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DayShirt.uasset",
+      "source": "project",
+      "bytes": 10106,
+      "sha256": "505213515676349005a58732b5f15a2e8524325d9defff3f5ca84374a4cbb682"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DayShoes.uasset",
+      "source": "project",
+      "bytes": 9669,
+      "sha256": "d0221cc132b329460a32a03136a43e4282765e7af614a395fc41b3b0d439bc86"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DayTrim.uasset",
+      "source": "project",
+      "bytes": 10341,
+      "sha256": "c834930c3e6c858b4adb781ed53a7117049f8526f6a18017a00da519b75a5d51"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_DayTrousers.uasset",
+      "source": "project",
+      "bytes": 9688,
+      "sha256": "b1449d4cfffb5caee608ef81b642eb0548e3f6c61eed85a4c784162a67fd28c7"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_Eyes.uasset",
+      "source": "project",
+      "bytes": 11445,
+      "sha256": "b32767315604c3e923c04463651f207e315824bba18a94af3640f01e9a635101"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_HairRoot.uasset",
+      "source": "project",
+      "bytes": 9101,
+      "sha256": "010e000cd372ba3cc5766f1a5f711befc24d6689c42dddeaf27d34f630a14cca"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_HairTip.uasset",
+      "source": "project",
+      "bytes": 9339,
+      "sha256": "df67de5ea8cc20cd0a08749932c62a08d0668976285212c41b3319efbee68d3d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_Lashes.uasset",
+      "source": "project",
+      "bytes": 10462,
+      "sha256": "b9246a2803755a047b8d09f2e66c2bf29a2b9380fa745fcd26215a28a2afc464"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiBraid.uasset",
+      "source": "project",
+      "bytes": 10055,
+      "sha256": "0327a9d1f957a01e2912371a2f49c45776b72bdd9bc35c2cf12e0a6ad693a376"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiCord.uasset",
+      "source": "project",
+      "bytes": 8987,
+      "sha256": "7530f140624e19bb03f736f9b7f8705e3a79728320ab7bfb87e4d2f8907066d9"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiGold.uasset",
+      "source": "project",
+      "bytes": 10785,
+      "sha256": "c770580c6de63c62217760f039c5a80a107798806c49471c3058c260340308a7"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiHide.uasset",
+      "source": "project",
+      "bytes": 9475,
+      "sha256": "3e8cf65fdb0335a5ed1799771130b2c6386fd53598ca883455ad233968c6f4be"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiIron.uasset",
+      "source": "project",
+      "bytes": 9656,
+      "sha256": "b3d60d0249626c493e5e83b277e61dd5d81f5f38373ac7b812e8c0442e7f33ce"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiIvory.uasset",
+      "source": "project",
+      "bytes": 10520,
+      "sha256": "47273e38033d9606a59938bc064156cce7563a576dadfc0f77ac16fb7fe7301b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiLacquer.uasset",
+      "source": "project",
+      "bytes": 9800,
+      "sha256": "ea00c28e9090a55d821c2d041362983817a13093acdec6208faf2498a97d02a3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiSilk.uasset",
+      "source": "project",
+      "bytes": 9552,
+      "sha256": "3b30d2bed8dc937096b55862421d4199da6fc44f70df586d336619ab093593e4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SamuraiWine.uasset",
+      "source": "project",
+      "bytes": 9481,
+      "sha256": "f0dd2050fe91b8924d7a942d12245960af22e03c898c660989c63773c1e31696"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_Skin.uasset",
+      "source": "project",
+      "bytes": 12765,
+      "sha256": "cbe3aaeb283d9737fdd588f7580163b23894ac3163b56ecf2a073c2656c37cef"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 13601,
+      "sha256": "3c24423fcbf9714438376304e40bd38d960211faa83903fa97741c340103dd3d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SportBand.uasset",
+      "source": "project",
+      "bytes": 10076,
+      "sha256": "b28a8654570c8cf830a1d903416e10964a6e76ccd2e070df9cd722c9d6094c5c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SportPiping.uasset",
+      "source": "project",
+      "bytes": 10549,
+      "sha256": "268908f6344695226c8dd4b544f959ed92163909c1239c213436087a5425e2d2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SportShorts.uasset",
+      "source": "project",
+      "bytes": 9658,
+      "sha256": "87fe9f4242cec2392ca392bca986aee8f0d2ba82278173f96363b0ddf47a4919"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_SportTank.uasset",
+      "source": "project",
+      "bytes": 10365,
+      "sha256": "fc99bc819126115a995e58620cbd5c831783eab5b42de104007930653e63abe3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_Teeth.uasset",
+      "source": "project",
+      "bytes": 12690,
+      "sha256": "565a134d613e263927dc2b7ba24fcf97c0b8db0f4ce18f90e10219e043dbca2d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_Tongue.uasset",
+      "source": "project",
+      "bytes": 11499,
+      "sha256": "830cec36da8d67433b74ccd25437bf2b731724e8d56c3f713e2da3f2c87c5c50"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_TrailBoots.uasset",
+      "source": "project",
+      "bytes": 9652,
+      "sha256": "555901e6b63c22638bdbc62a3ece5d57841f3217e297a06ad0840d17a80ed352"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_TrailBrass.uasset",
+      "source": "project",
+      "bytes": 10496,
+      "sha256": "1110b0fd8ef4814e551fbfb7f5f75b62e62f9806159dbea3123f47395c3b0eee"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_TrailLeather.uasset",
+      "source": "project",
+      "bytes": 10140,
+      "sha256": "9129064fecd9868d2f0ae4352ed8536586b0d2739507855f81789a3f2022c3eb"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/M_TrailTwill.uasset",
+      "source": "project",
+      "bytes": 9671,
+      "sha256": "ad76449076e693a0c8ca864c323690aea09c88835e85696fb7e5d6950a6273b2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_BaseBinding.uasset",
+      "source": "project",
+      "bytes": 28696,
+      "sha256": "dd4f3ca22033067fa8e3814809178b1c2747f33625fdbf54fb9c5a328a7bc253"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_BaseKnit.uasset",
+      "source": "project",
+      "bytes": 27409,
+      "sha256": "8442092133e02638eb8522feab593acb0ed5ac459256da38f2f5f3a134ce9fa6"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_Brows.uasset",
+      "source": "project",
+      "bytes": 27750,
+      "sha256": "9050d672791f696b909270ee6cca7c01512cdabaaf6dd01acc25dd196c82f336"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DawnCloth.uasset",
+      "source": "project",
+      "bytes": 29424,
+      "sha256": "59efb0ad4e1e03b8c0957ffc8aecd9367b5258e95a428c2a47d553287efcf61c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DawnEdge.uasset",
+      "source": "project",
+      "bytes": 30873,
+      "sha256": "d1cc666072805505b1f69ac6eac51164e0d0e2381f0363a4a6751a310470869c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DawnGold.uasset",
+      "source": "project",
+      "bytes": 31108,
+      "sha256": "21f7651dcfc7477e4b82f999c181bb7e2ee933290caa08bfe7ad44f0428c9739"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DawnHide.uasset",
+      "source": "project",
+      "bytes": 29229,
+      "sha256": "cdff50a1d3d3b4d081a80173a36e3f76f33416990f6b46502150b670f4c22003"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DawnLining.uasset",
+      "source": "project",
+      "bytes": 29122,
+      "sha256": "827b0cf3723355387179a08ee6b29b86ceb734a7e927e4b12d223d8efb165b91"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DawnSteel.uasset",
+      "source": "project",
+      "bytes": 30491,
+      "sha256": "20a61d2bacdae2eda9ea54e86fb9108f2392f28e8f362372f8bf42bf5a5a839d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DawnStone.uasset",
+      "source": "project",
+      "bytes": 31677,
+      "sha256": "56b320a7b6abc3c57c9db059b90b1548ff75c78c0ac980fadb8e1847d94266cf"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DayShirt.uasset",
+      "source": "project",
+      "bytes": 27520,
+      "sha256": "3fd2b9e95e4d71ef5633dadb1185dda782c056acfae9feacb556d88e64faa06d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DayShoes.uasset",
+      "source": "project",
+      "bytes": 26693,
+      "sha256": "5868faaea621df9a6a2355fcde10a2088ae63d760965ac9633237687e12ae9ad"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DayTrim.uasset",
+      "source": "project",
+      "bytes": 27900,
+      "sha256": "5d0f9b0eb33d51a7c5b32ed009a296f8082891d2e4f1e7ec2598280aaf35a879"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_DayTrousers.uasset",
+      "source": "project",
+      "bytes": 26918,
+      "sha256": "3ccea3fd8e119e6b0e7be6fc83024d404a38c30e63b324bbda2e621581cd7ecb"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_Eyes.uasset",
+      "source": "project",
+      "bytes": 29041,
+      "sha256": "83f730a8a7876e3a4acc5359b87820c51be5df9d570070ad14d4e516db48d928"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_HairRoot.uasset",
+      "source": "project",
+      "bytes": 26063,
+      "sha256": "a9f0bda00b81150b18a0a42dc26ba892282de8be251a4b7c79a96a273b7484ee"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_HairTip.uasset",
+      "source": "project",
+      "bytes": 26263,
+      "sha256": "255e70317454f401612fe76a70a903bd6a63fdb577d1e741f773e895eb42f07b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_Lashes.uasset",
+      "source": "project",
+      "bytes": 28771,
+      "sha256": "420c8e341d858a52140e13de072db6f84ba1c51ecedaae69cd171859ce6ddfd2"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiBraid.uasset",
+      "source": "project",
+      "bytes": 27023,
+      "sha256": "f61e423bc6bd5f3da3acdc5524d1c9c22a994663cd398451879e48d050491a92"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiCord.uasset",
+      "source": "project",
+      "bytes": 26068,
+      "sha256": "d997864fc1b1d13fd02f9890ec28a408b16c53d569d2cf08e84fd4f4fdb2011c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiGold.uasset",
+      "source": "project",
+      "bytes": 28257,
+      "sha256": "104e16e626ff351a188304d576aed1c990b9291bb0ece6a0811953874e8ddaed"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiHide.uasset",
+      "source": "project",
+      "bytes": 26397,
+      "sha256": "842c78d71feca9ddcab8b207414d20134aa7eca74f02150ad2f31e0c8dfd57a0"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiIron.uasset",
+      "source": "project",
+      "bytes": 26834,
+      "sha256": "451dd7c7ff79cac6a7f68629d3e00cddcdffdaed87134af102881e315754c1e4"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiIvory.uasset",
+      "source": "project",
+      "bytes": 28013,
+      "sha256": "879e7ab0f29cdc031f9aa7c8b5ea45cde4f84e9b80509e3c1b97db610f4a0776"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiLacquer.uasset",
+      "source": "project",
+      "bytes": 26482,
+      "sha256": "1d162dc0edfe62c379323114332b6bafd2102173b0936434afdb8a6c90d01325"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiSilk.uasset",
+      "source": "project",
+      "bytes": 26581,
+      "sha256": "0ef8ebe6489755900da1b33dd590c89a148e690c26059e45b720c0949192ccaf"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SamuraiWine.uasset",
+      "source": "project",
+      "bytes": 26362,
+      "sha256": "35e22a3365ec45aa899af2ef2ced76e31a648ef3fdc5d812be5f5728b6527f8a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_Skin.uasset",
+      "source": "project",
+      "bytes": 30518,
+      "sha256": "6e2dfe9f35c6a3bac28154e755c4d7358430d625e4c34fee11a987dcaa19585d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 31354,
+      "sha256": "572fae5883d322b8ffd1d4d424b26fbc7dd84368fd7c3e5478d9b777a6f8a88d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SportBand.uasset",
+      "source": "project",
+      "bytes": 27268,
+      "sha256": "383c082ff47a41590e27416ecd20250021ebb34c0263d9ee26a49d894b11fb2f"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SportPiping.uasset",
+      "source": "project",
+      "bytes": 28009,
+      "sha256": "ef004f3c6dc2113f23c2fb15265f2e075ddf2bee4ea3e835017de508c7b12dbe"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SportShorts.uasset",
+      "source": "project",
+      "bytes": 26767,
+      "sha256": "d7f1045e88bb43dc74a11e5c8fcb4485490a23152805237828e2d887fd50f9ce"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_SportTank.uasset",
+      "source": "project",
+      "bytes": 27814,
+      "sha256": "6484c0d9dd5ff67e1a6ccce69cccf2e9455188627854c58a2fcf7eabb6f184d5"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_Teeth.uasset",
+      "source": "project",
+      "bytes": 31597,
+      "sha256": "2923de0bfcc1e4019cf7ce64787050e80035c4515870b7e2d6f380aacb6181d3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_Tongue.uasset",
+      "source": "project",
+      "bytes": 29858,
+      "sha256": "8c1155ce17bba390cb3ba5c1c569931c6f7b7e6a03d2ba08171c0432e299061b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_TrailBoots.uasset",
+      "source": "project",
+      "bytes": 26352,
+      "sha256": "02579e0ffe50abe2a32265bbd466118726f3b0dfcce47e65b9a2f665e3267174"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_TrailBrass.uasset",
+      "source": "project",
+      "bytes": 28102,
+      "sha256": "de6aae44708c981d9f6f5b6c427a55f89cb572664fabf4c02d0c250062001de8"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_TrailLeather.uasset",
+      "source": "project",
+      "bytes": 26893,
+      "sha256": "d23f3245093be5aee64c80e4913594cb2db733be98eefc9b1956dfb824af6fd3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/ShaderV1/M_TrailTwill.uasset",
+      "source": "project",
+      "bytes": 26626,
+      "sha256": "6f6cb10b1c8383ae8d58ac1912a83a51b7223266afa1faf86956af3d51126ce8"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/T_Brows.uasset",
+      "source": "project",
+      "bytes": 112809,
+      "sha256": "ea4e4a37db7982a4228fc7f4eed6e85f811b113a3f6fcf84bb9b27842c337c54"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/T_Eyes.uasset",
+      "source": "project",
+      "bytes": 705715,
+      "sha256": "e01592e4816ae00a2efad7f3ca311f3884abebffdbda21a58a7b40e4b544a49b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/T_Lashes.uasset",
+      "source": "project",
+      "bytes": 97073,
+      "sha256": "4002ca3e35eedd2eae48824e0be987582ab01f2c96ddb7422a05c75769c61770"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/T_Skin.uasset",
+      "source": "project",
+      "bytes": 4553448,
+      "sha256": "7706e2c4344669ba14c84c95679d5603372325cce6c95712d2d1ee875b70c879"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/T_Teeth.uasset",
+      "source": "project",
+      "bytes": 2002957,
+      "sha256": "52636127ab6189916dcdcd1114e5412b656e386a67a82373d858bf7bdfbb5d03"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/Materials/T_Tongue.uasset",
+      "source": "project",
+      "bytes": 766273,
+      "sha256": "40dbb452d5ad64ab2728cf405b07976dbf8c8d1e1f48072fdb1c77a9a665879e"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male.uasset",
+      "source": "project",
+      "bytes": 32990135,
+      "sha256": "58af176ecaa1e706b0c89d59598dc777cc4840954efb761dfebd75d1b637bd0f"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnBackGear.uasset",
+      "source": "project",
+      "bytes": 1349425,
+      "sha256": "de13ca2d306dd5c058eff83a90b99e7c690f4708f9072c3731fc02b507512238"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnBelt.uasset",
+      "source": "project",
+      "bytes": 2407829,
+      "sha256": "54debe30d5149902cc768c8a1481e536ee97efe188883a0171e30ecf0d2f2ebf"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnCape.uasset",
+      "source": "project",
+      "bytes": 5356143,
+      "sha256": "69b22520c9b0bd41aff25ccf2852208066632f97db1eba0d9eee2817b6661beb"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnChest.uasset",
+      "source": "project",
+      "bytes": 5544375,
+      "sha256": "4965f798635dc803db9e71b4b12713e75d06c1256ad1401c84b9f462c6f95628"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnFeet.uasset",
+      "source": "project",
+      "bytes": 1857640,
+      "sha256": "d64db8a7b378942980786aea30c52249dbd21d0cc15544d1b6d2fc1b8af8954f"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnHands.uasset",
+      "source": "project",
+      "bytes": 4043431,
+      "sha256": "e0ba2df3217e65a8dc368cc47135a8a99241f727c3ba30b37fcffb70e95e1679"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnHead.uasset",
+      "source": "project",
+      "bytes": 1962138,
+      "sha256": "528ec56eb7927642ec87fa837aebb116134ab9076fef085da895468c5e710036"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnLegs.uasset",
+      "source": "project",
+      "bytes": 4691437,
+      "sha256": "e2f1ec65ae12e72b6c52ccbed903ec55c0e248ea327234af36f012902b2a19fd"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_DawnShoulders.uasset",
+      "source": "project",
+      "bytes": 3820849,
+      "sha256": "de4d3da81a424c4f055593b32a241560dfd44f0f19a5808fbc23045bd88ac150"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_Hair.uasset",
+      "source": "project",
+      "bytes": 3761939,
+      "sha256": "4d3d33735c35ce55e0db040e938d81921431c7a42c2ede971d1d292821dac5f1"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_OutfitA.uasset",
+      "source": "project",
+      "bytes": 14016575,
+      "sha256": "1afd6619ca400ab844d2d67d1b41e24497ffb33d711845ac158524271ff6cc76"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_OutfitB.uasset",
+      "source": "project",
+      "bytes": 17888139,
+      "sha256": "5688490d9e30bb91e0550b81a9885c1da85404832d233cfbede8b068321bb636"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_OutfitSport.uasset",
+      "source": "project",
+      "bytes": 9507342,
+      "sha256": "7db2e9e50c575da14625e0a41a4962df5809ef94e905988a5b40f7f1c4e78cf0"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiBackGear.uasset",
+      "source": "project",
+      "bytes": 1821981,
+      "sha256": "57500ae0be52d0630f5e8888fbb6d5794fe6ae8f3366be5f48d595ee95f1fb47"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiBelt.uasset",
+      "source": "project",
+      "bytes": 7354194,
+      "sha256": "37078d01552a7299da37bd5eff58ff15fb45069aefc34670b4b3e1df40c0e2c3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiChest.uasset",
+      "source": "project",
+      "bytes": 6770366,
+      "sha256": "ac8b43629f6d7caf0d47b66ab7f9c4eb3c15e48eb95ef2096c50ca7249b92709"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiFeet.uasset",
+      "source": "project",
+      "bytes": 1226723,
+      "sha256": "d9e57cc00f97d31ba9a9684a0358bd9a9337ab64645b7b4cc0ca2af699c98976"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiHands.uasset",
+      "source": "project",
+      "bytes": 12261285,
+      "sha256": "3a8cf8e68794125c495baa68b3783e9a61a6d63f3702a3b61a908bf53a0e82f0"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiHead.uasset",
+      "source": "project",
+      "bytes": 3594328,
+      "sha256": "4449e263ad439e46c16b6592f4cacafe48db8d1f9862612f0c03a8273ee2bd49"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiLegs.uasset",
+      "source": "project",
+      "bytes": 5541645,
+      "sha256": "536c48e7970f4e7e121d20f05701653f25f552954a7c6a29d538eaa6e3efc9e3"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_SamuraiShoulders.uasset",
+      "source": "project",
+      "bytes": 5485375,
+      "sha256": "666767f72c2dd5ed34ad20c63bb6b51d81297a500fc9052b815fdcebf8c34d8e"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Male/SK_Male_Skeleton.uasset",
+      "source": "project",
+      "bytes": 69504,
+      "sha256": "054eb1adbe9c4077fe410ae5532ee93d33badea5c268f68548ada6d72b121c5d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Female/M_Skin.uasset",
+      "source": "project",
+      "bytes": 28645,
+      "sha256": "aea2f53baa063f5d7924f48e7f6aeeac7cf1fa48a0f5f92202b33187a3d72b3b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Female/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 29399,
+      "sha256": "0d1e3826770ecb7a45df93061627b118f9ab4bf97e172517586a042f62fd2ac7"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Female/ShaderV1/M_Skin.uasset",
+      "source": "project",
+      "bytes": 41098,
+      "sha256": "418077cff674f9260f665c041f2f19d7440f8846cbef53ef57e1f4def5017f3c"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Female/ShaderV1/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 41962,
+      "sha256": "2d71fb84c6847f3c4c65cb9086dc219ec3106da98ddf2e96a74c068c941d0928"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/M_VaultFinish.uasset",
+      "source": "project",
+      "bytes": 13257,
+      "sha256": "a29f2c6b920c0568d81e45e663dd5f6ea4e45a9ff491462335e38fed5dd93102"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Male/M_Skin.uasset",
+      "source": "project",
+      "bytes": 28603,
+      "sha256": "48f2321db18454e33b7fd1fe8e19b4682bd36fd346e9920fdc7ce209ec2ece5d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Male/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 29357,
+      "sha256": "d10d4ba4e79d51cec498f379379ec08a18614e0fe8f4ee1f676ae2175b609d50"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Male/ShaderV1/M_Skin.uasset",
+      "source": "project",
+      "bytes": 41041,
+      "sha256": "e752b7ba65d1db6726e9e5d8c761ff42c47ae459130624b188ece9496dd31ac8"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/Male/ShaderV1/M_SkinCovered.uasset",
+      "source": "project",
+      "bytes": 41905,
+      "sha256": "fa4d131fd9d3c0f67fa43bddd57263346f032e75f378f62bcb68312e8334c223"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Portraits/T_Portraits.uasset",
+      "source": "project",
+      "bytes": 8519161,
+      "sha256": "8eaf652922d86688e05d7fe10cc9e994d475486d28ab8cb5d929fd933680d5be"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Styles/M_StyleGlass.uasset",
+      "source": "project",
+      "bytes": 11270,
+      "sha256": "a5007e509943bc974ee577525178c508a6e4f2b2d458cbef92534ea958110fba"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Styles/M_StyleSurface.uasset",
+      "source": "project",
+      "bytes": 10546,
+      "sha256": "f93e6b5a5e780ec39ec2881b19def99bddf5651eb95899a44e97a7ec8205dd6e"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Styles/ShaderV1/M_StyleGlass.uasset",
+      "source": "project",
+      "bytes": 24395,
+      "sha256": "f5a9132479b55cdaec3d4eb0e9e202d08db1bd9d01eeacae7899322160da9b9e"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Content/Characters/Styles/ShaderV1/M_StyleSurface.uasset",
+      "source": "project",
+      "bytes": 24171,
+      "sha256": "0fc308e148e00c216a530a7f28ac8854c62335423ffb04759424adfa3a58f832"
+    },
+    {
       "path": "Plugins/HumanCharacterCreator/HumanCharacterCreator.uplugin",
       "source": "project",
-      "bytes": 573,
-      "sha256": "593f64d9c735a58254214dd8c54e4ae4a5f4e863b34fc5d58ea738fd33572e4e"
+      "bytes": 710,
+      "sha256": "7155c8452b25a195e9a1af77a98f375281f6506eb2cf511b3fc09bb454623765"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorEditor/CharacterCreatorEditor.Build.cs",
@@ -6203,8 +8427,8 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/CharacterCreatorRuntime.Build.cs",
       "source": "project",
-      "bytes": 461,
-      "sha256": "6249056ff517dbbc9563a309e5a11d13a4a095bd70e639c335b6bb367bd15485"
+      "bytes": 611,
+      "sha256": "826757d2d65f2bcffe918e3e1fd7677e03aa5d87c826ac80202f36619e6734f9"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/CharacterCreatorRuntimeModule.cpp",
@@ -6215,44 +8439,74 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccAccessoryMotion.inl",
       "source": "project",
-      "bytes": 6173,
-      "sha256": "8358a93ab1a91d0f5798c3cff3fb13b90fc1030776bb3468736b73fabe0b91ef"
+      "bytes": 8970,
+      "sha256": "baede6690f51915b489e3decd0a3f0fc34d4d5beef262eb3113aa6421f04d6a3"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccAvatarComponent.cpp",
       "source": "project",
-      "bytes": 16162,
-      "sha256": "e900f313612329fcbbc52b071de06cce2885e2c8fc83d754e4985d5946bcfad2"
+      "bytes": 19518,
+      "sha256": "0c4e07991135b55367cfdcbe752827510eb09fe047d40ee9a2fec5995e6a7db5"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccFabPose.inl",
+      "source": "project",
+      "bytes": 2836,
+      "sha256": "192bc84244dee592bf73b52949173e18893b6e4f9d89efae08f4d8b88064634b"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccHandKeys.inl",
+      "source": "project",
+      "bytes": 7653,
+      "sha256": "bdd2840ed65ef8c846fff76b35b8a87cb91811095ea30da4be44d0a1896211ea"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccHands.inl",
+      "source": "project",
+      "bytes": 4849,
+      "sha256": "eab37653e2ed98509cf20552a252f7d3ee60730838fa1569e21f5736c0833991"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccPortraits.inl",
+      "source": "project",
+      "bytes": 47535,
+      "sha256": "cce049c008058302efa5b089790eed8ea948383dca0e306a2a95cf9a0667ba7a"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccRuntime.inl",
+      "source": "project",
+      "bytes": 8362,
+      "sha256": "80a2d8b817c4bf59b25c2b1dccc6a7e8091575c3b75929313c0cae743247088a"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccShader.cpp",
       "source": "project",
-      "bytes": 7028,
-      "sha256": "2140ec6b56aa23c6e397962d25b87e86a1a2e2c29cf913baa2ef13d5593402aa"
+      "bytes": 11588,
+      "sha256": "59598ced59fad4208459f4e5dd403a24e615cc0b4d343c43d1d11c9275b7ba15"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccStyles.cpp",
       "source": "project",
-      "bytes": 20418,
-      "sha256": "d2de04635f0fc8c78c13d5579b0f1bc972bef4d48efe9797154c89d0ddb5aabc"
+      "bytes": 26074,
+      "sha256": "b9889f94e1557fd83632e0d56f7b65d55f7c8ad8316fc96f13ac76efaccd1ce7"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccSuits.cpp",
       "source": "project",
-      "bytes": 17940,
-      "sha256": "26a7c16ceb1e70d3efa215fbd18d2b09b878d5dfaac43e1356b1ef6a43f4ca53"
+      "bytes": 18370,
+      "sha256": "758d74f1a7b9c97f55eff5292f7f0b0a199dddec2f76cf62be483ca79ba4566b"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccTests.cpp",
       "source": "project",
-      "bytes": 9602,
-      "sha256": "3f52f9b85d37ee64175f7941e6a62d16eccc907d1471b445e766be5ba7555871"
+      "bytes": 11320,
+      "sha256": "1d6af6c49a1ada6a357ee4087d7ef3cacf2f3abda8158ffaef6e8496ad4dee59"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Private/HccVaultAnchors.inl",
       "source": "project",
-      "bytes": 18323,
-      "sha256": "a490c9e5b66c0609f41a6be99a506a8b1d9dc0848ee058077d0251dab38e6bad"
+      "bytes": 18540,
+      "sha256": "a3f6cb993711563a7f4368094364f1eeb784ff606ef9a809d01a5fe1d6c643a9"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/Hcc/Build.h",
@@ -6275,14 +8529,14 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/Hcc/Preset.h",
       "source": "project",
-      "bytes": 12662,
-      "sha256": "7bb793e29e0e7d18e61509c7eda16e19226e0d3ba57a4824e6823559d7a77e26"
+      "bytes": 12646,
+      "sha256": "8ecec529336b73062347bfba002e44bcad1257a25114827833d8bcec9acdcd05"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/Hcc/Render.h",
       "source": "project",
-      "bytes": 2911,
-      "sha256": "4846b0f90aaa18f22e81dc6da0bcd30dbc417e94a0dd77f359ac712806360afd"
+      "bytes": 5721,
+      "sha256": "158df607015c8c8ed28671a849fdc7112f11a0cb9d70740c2f7f76c994edb33f"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/Hcc/Session.h",
@@ -6293,8 +8547,14 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccAvatarComponent.h",
       "source": "project",
-      "bytes": 4930,
-      "sha256": "7d6a931239d0ac726c4344790a6625a571bb171606e9ca30c6952ba71c7b076c"
+      "bytes": 5299,
+      "sha256": "344bdadd86f705714e0f44f24b35b13d04903d7f794482ea3936b40f0dfaf315"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccFabPreview.h",
+      "source": "project",
+      "bytes": 6697,
+      "sha256": "c4a1ac53bc3f717623555a5ddc2faaee3e411364afc9eb349366daddedd413f2"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccFits.h",
@@ -6347,14 +8607,20 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccStarter.h",
       "source": "project",
-      "bytes": 19387,
-      "sha256": "ce727d847844405276aea727d5e510d297c432437933bc6d910b0b377fac6f68"
+      "bytes": 20449,
+      "sha256": "8fee2bba23797161efcc0afad1c4981a189f4ef961a906c7cff09c892383bac7"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccStarterCatalog.h",
       "source": "project",
       "bytes": 34564,
       "sha256": "709aab60d2c6c87ce22e6f540ede68b50c9f1cf66acdf8c3573c1fb35e23285d"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccStudio.h",
+      "source": "project",
+      "bytes": 4000,
+      "sha256": "f1451fa54d3d0a72ecc9bb2b787483ca9e6d6e68a77d0167668151ce60d7140c"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorRuntime/Public/HccStyleData.h",
@@ -6401,14 +8667,20 @@
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorUI/Private/HccPanel.cpp",
       "source": "project",
-      "bytes": 36480,
-      "sha256": "1156253b3b6b10b16ac15da4c4deb6c316f822954570adfb59475196c3ea356c"
+      "bytes": 37887,
+      "sha256": "c7f2e1b6979fd975aa782a89cf8ecf0b1e70fda2195d24df708f6b55ef1ab027"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorUI/Private/HccShaderPanel.inl",
       "source": "project",
-      "bytes": 11054,
-      "sha256": "3044d0fceef4bed8220b774365e5974667d3cb6b1a2383f91504d4652483e79b"
+      "bytes": 11271,
+      "sha256": "605ba2deda9db76f5e6bcca74b813782f5c245a8f3d764be10ba632e3407ecdf"
+    },
+    {
+      "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorUI/Private/HccStudioPanel.inl",
+      "source": "project",
+      "bytes": 11211,
+      "sha256": "8a16e1f1de949329e952f08c4fa677e31bcd4c24150eac4cc87b7bab7a0ea6ab"
     },
     {
       "path": "Plugins/HumanCharacterCreator/Source/CharacterCreatorUI/Private/HccStylePanel.inl",
@@ -6503,8 +8775,14 @@
     {
       "path": "README.md",
       "source": "project",
-      "bytes": 19679,
-      "sha256": "0725693012c120866c78f8a441302ac38e92191e112f3842f933846bac626c02"
+      "bytes": 19685,
+      "sha256": "e4e39e00b8e9c6c5e2e51d7085edfd17a0b34b3e802948c0948d39edd03bf346"
+    },
+    {
+      "path": "START-HERE.txt",
+      "source": "project",
+      "bytes": 1143,
+      "sha256": "970dc8d8e63c6d0cc51bc5d7016062ffe60e64c37bb0f6c0038197df0272add0"
     },
     {
       "path": "Source/CharacterLab.Target.cs",
@@ -6521,8 +8799,8 @@
     {
       "path": "Source/CharacterLab/LabGameMode.cpp",
       "source": "project",
-      "bytes": 7871,
-      "sha256": "e2ef5c6bf525ee34c258519975c2074aa4c95346f4eec127c2586a56d1e33977"
+      "bytes": 9769,
+      "sha256": "24b57657bfceef32df657fbd9d03b36a6fa2bb7a2360b07e2bade5f5b5906305"
     },
     {
       "path": "Source/CharacterLab/LabGameMode.h",
@@ -8666,16 +10944,40 @@
       "sha256": "e838d37322f19ff9ca1384998946abffcb33062a8f1fe82b60d02a439198782c"
     },
     {
+      "path": "Tests/FabPreview.py",
+      "source": "project",
+      "bytes": 7143,
+      "sha256": "df1868c1492af2af25f9c5cda8cc6bef3f59f99121756d7381100c99a149f6fb"
+    },
+    {
+      "path": "Tests/GameReady.mjs",
+      "source": "project",
+      "bytes": 7671,
+      "sha256": "5ef3cad4896cd04cfb2706a2baa0980e247b131682f51b82c8e288c21b711278"
+    },
+    {
       "path": "Tests/Guard.mjs",
       "source": "project",
       "bytes": 8369,
       "sha256": "a47b601038235d87c0a074d831b9e78a01512ad1220f4d9b9885ea7126f5cdd4"
     },
     {
+      "path": "Tests/HandAttachment.py",
+      "source": "project",
+      "bytes": 7250,
+      "sha256": "e3374fb92fbb0afc7c37cdfb53c1b32b3aed9e7d1cd8cd067b93b8f59c07dafa"
+    },
+    {
+      "path": "Tests/Hands.mjs",
+      "source": "project",
+      "bytes": 4171,
+      "sha256": "9738a5c90018f199e64e4817f687ce8f9e1767769503e1537ab440c3d2e017a0"
+    },
+    {
       "path": "Tests/Heads.mjs",
       "source": "project",
-      "bytes": 4267,
-      "sha256": "744db3a218d30b065f5d46303ad01dd1ddd9e3b7f8694c7bedfc6db93ae0f13a"
+      "bytes": 4349,
+      "sha256": "563b389b5d289996c88265fb33ea1da5a1ed07a6273cf1fe8fe60fb70512ebc8"
     },
     {
       "path": "Tests/HeadsPreview.py",
@@ -8804,6 +11106,12 @@
       "sha256": "4b6d2273a66d0abd2fe57ae6fc68b033c164180a3e594984a256505eb4e74408"
     },
     {
+      "path": "Tests/RuntimeWardrobe.py",
+      "source": "project",
+      "bytes": 13447,
+      "sha256": "be8b909a4eada1d534187a5626c24fe1ccce9d20c0ef06ee628a0865bea64561"
+    },
+    {
       "path": "Tests/ShaderCases.mjs",
       "source": "project",
       "bytes": 3637,
@@ -8852,6 +11160,12 @@
       "sha256": "ab4e742eb97f8c967f440228dcd1de3fd506cd483b088d77b6d31975345fa498"
     },
     {
+      "path": "Tests/StudioSurface.py",
+      "source": "project",
+      "bytes": 2799,
+      "sha256": "54f17251b5f2a3427d1221a039cbf3649955913fdd819a1b1e220992dee285bb"
+    },
+    {
       "path": "Tests/StyleCases.mjs",
       "source": "project",
       "bytes": 2363,
@@ -8888,6 +11202,18 @@
       "sha256": "810dee1230a9a392fba02808e340cb096688c5fb3dc9b6c50d60bf5193d35f2e"
     },
     {
+      "path": "Tests/SurfaceGodot.gd",
+      "source": "project",
+      "bytes": 1653,
+      "sha256": "ee43a6949dd41277384938ebdfe433bcf4d82fc172d47421d5faa47b005d4695"
+    },
+    {
+      "path": "Tests/SurfaceUnreal.py",
+      "source": "project",
+      "bytes": 2026,
+      "sha256": "828bc50a91831f85b13812be5024a5ff4abe6a67355a1ffe98ed2875deae9c21"
+    },
+    {
       "path": "Tests/Training.py",
       "source": "project",
       "bytes": 4277,
@@ -8920,8 +11246,8 @@
     {
       "path": "Tests/Verify.py",
       "source": "project",
-      "bytes": 25631,
-      "sha256": "54b1260f2e8f8bd960b07c0cce6de165f119f26c3e4d4dc624d5d091ffb8038c"
+      "bytes": 25666,
+      "sha256": "5000cbc8bff7a55810ab13f97ce6ef5d6feccaa218b6ecdb24b3439ad63080ae"
     },
     {
       "path": "Tools/Art/Convert.cmd",
@@ -9122,10 +11448,130 @@
       "sha256": "ea88ce70d20e8bb47cbf759a032b219ea37943ee7818d50fd15df1b23bff6039"
     },
     {
+      "path": "Tools/GameReady/CharacterLab.gd",
+      "source": "project",
+      "bytes": 2155,
+      "sha256": "925af2fa349b71771dd55f0742c0b17f826a3cd0610f2af5064c7819462e6511"
+    },
+    {
+      "path": "Tools/GameReady/CharacterLab.gdshader",
+      "source": "project",
+      "bytes": 3825,
+      "sha256": "f17553061463d608ba8ec00261ff1869d2a970036f6f56c6f1e554424a6eda96"
+    },
+    {
+      "path": "Tools/GameReady/CharacterLab.shader",
+      "source": "project",
+      "bytes": 1762,
+      "sha256": "cfbacab378044b5e4d0dc13d64dd1bb9e9aefeea87cbff46ed4d4f6d706ff7d1"
+    },
+    {
+      "path": "Tools/GameReady/CharacterLabSurface.cs",
+      "source": "project",
+      "bytes": 1952,
+      "sha256": "8d0b057289690728eb9314311a976397ead2ade5d08e6232ce8fa464ce1ad073"
+    },
+    {
+      "path": "Tools/GameReady/Setup.ps1",
+      "source": "project",
+      "bytes": 666,
+      "sha256": "91562b3e902190702751bb266873f6ba0fdabc34b3ba879b790e83a2f4a07919"
+    },
+    {
+      "path": "Tools/GameReady/author.py",
+      "source": "project",
+      "bytes": 7088,
+      "sha256": "441590be0c256a708b1be75b8924296384b8186aaf5bf4e56d711af3d0a65be1"
+    },
+    {
+      "path": "Tools/GameReady/convert.py",
+      "source": "project",
+      "bytes": 5334,
+      "sha256": "bfa8575b1b27051b90b83e63263022d60ac5574560ea6d03a9a3487b0a2521ea"
+    },
+    {
+      "path": "Tools/GameReady/geometry.py",
+      "source": "project",
+      "bytes": 5142,
+      "sha256": "4ae5156b7187fb4d08bf3ef543a41cff300b163557c6344632e0dde3759d834e"
+    },
+    {
+      "path": "Tools/GameReady/groom.py",
+      "source": "project",
+      "bytes": 1556,
+      "sha256": "73be40b78bbd3af4563d7d0173c6daa677eaa91d557da92ff194403221b29be9"
+    },
+    {
+      "path": "Tools/GameReady/package-lock.json",
+      "source": "project",
+      "bytes": 26189,
+      "sha256": "4bf0e6a3715a395f6afe5cf449d251fb408d0a8c79de8a10333ba8c173e7eb7a"
+    },
+    {
+      "path": "Tools/GameReady/package.json",
+      "source": "project",
+      "bytes": 295,
+      "sha256": "511121713332b1305204f09be0e345a9ce69959180243b68630c9b5e4258a6d2"
+    },
+    {
+      "path": "Tools/GameReady/palm.mjs",
+      "source": "project",
+      "bytes": 3826,
+      "sha256": "e5fa9c04b05b12c64d6e7144c78235b78b83eb09f27e8d2292d6477b0d3a9db9"
+    },
+    {
+      "path": "Tools/GameReady/portraits.py",
+      "source": "project",
+      "bytes": 2464,
+      "sha256": "dc8684025aa28554532747b1c29e865d7f2d1a722ee9d39b3bbb4888e514234d"
+    },
+    {
+      "path": "Tools/GameReady/poses.mjs",
+      "source": "project",
+      "bytes": 4643,
+      "sha256": "66927075fc7ffae77aa7dad6caa99f379af9b1e9b26a392c0e56a4b86196258b"
+    },
+    {
+      "path": "Tools/GameReady/ready.mjs",
+      "source": "project",
+      "bytes": 16324,
+      "sha256": "be2897ffc4a54e35ef14ed165dc1566c63dfdc17d66dbbb845642efbd4e5c29e"
+    },
+    {
+      "path": "Tools/GameReady/requirements.txt",
+      "source": "project",
+      "bytes": 180,
+      "sha256": "b3ab45faef5857227b3f81dd63fcc4fa3adbbb5abe3c33b8cf5973be91416957"
+    },
+    {
+      "path": "Tools/GameReady/scan_hair.py",
+      "source": "project",
+      "bytes": 4801,
+      "sha256": "d55b616125ed8b87a3b0be7f2c508f9e7311bc02ce090690d0867369f65b6972"
+    },
+    {
+      "path": "Tools/GameReady/shaders.mjs",
+      "source": "project",
+      "bytes": 5991,
+      "sha256": "b44237de4ceb1b14baee0c66c142cb874e48093c8d976bb9f115483c299f8cce"
+    },
+    {
+      "path": "Tools/GameReady/vrm.mjs",
+      "source": "project",
+      "bytes": 3411,
+      "sha256": "de7e46345bd356db4f2145727f18dd96d81c6c25b316a49cf20c888cadee69c5"
+    },
+    {
+      "path": "Tools/GameReady/window.py",
+      "source": "project",
+      "bytes": 5910,
+      "sha256": "db34193b8a77557891d567876bdbe8b32b5bf7be331a12be9d6dbdeac4b90a6a"
+    },
+    {
       "path": "Tools/Preview/app.js",
       "source": "project",
-      "bytes": 21851,
-      "sha256": "9b99e1b8b508cdef7a697155d88d351b920903b17cc74ea799d50424d114ac98"
+      "bytes": 22448,
+      "sha256": "0c93879a63123e0b1d659a2b9d666e8a0e97a4fde7295fde86253abc80d96540"
     },
     {
       "path": "Tools/Preview/armor.js",
@@ -9138,6 +11584,12 @@
       "source": "project",
       "bytes": 7661,
       "sha256": "55be6388ac8c12a4a22d03cdbe4f3fdcbca0cb16318db96e2c30383f3c34778a"
+    },
+    {
+      "path": "Tools/Preview/bakeHands.mjs",
+      "source": "project",
+      "bytes": 5483,
+      "sha256": "d1157fcf11df6d855d86019e0ce29c6521b8f86d8449b695a4aca4305bca2502"
     },
     {
       "path": "Tools/Preview/beastmodels.js",
@@ -9266,6 +11718,12 @@
       "sha256": "3b8b99fee5628afc95397ea835d74efd304bdfe246d9e67959b68a8a3965e5f3"
     },
     {
+      "path": "Tools/Preview/grooms.mjs",
+      "source": "project",
+      "bytes": 2999,
+      "sha256": "530de22a2ef7bf666893e34c0ef643af2de6bb93247af7b61930386dc8ff5fec"
+    },
+    {
       "path": "Tools/Preview/guard.js",
       "source": "project",
       "bytes": 1818,
@@ -9274,8 +11732,14 @@
     {
       "path": "Tools/Preview/hairmodels.js",
       "source": "project",
-      "bytes": 29926,
-      "sha256": "8ac6ec6b5f2e12281ca2df3175a1d58b93745a315cd4f7ca54ddc6ad5cd2d4bb"
+      "bytes": 30211,
+      "sha256": "8e8bfe3dbe15e8d28b0344c6072e1fdda355f978fe392fe9c36bc3b98cb96b84"
+    },
+    {
+      "path": "Tools/Preview/handKeys.json",
+      "source": "project",
+      "bytes": 7126,
+      "sha256": "98136aa63f9eb39fc5e70e4a9eec2e8da1b89a4f33c58a45c01a18f853ceae7d"
     },
     {
       "path": "Tools/Preview/headpieces.js",
@@ -9334,8 +11798,8 @@
     {
       "path": "Tools/Preview/mounts.js",
       "source": "project",
-      "bytes": 3256,
-      "sha256": "a5676a90d19f36bc65d01e56dffe80a60943dfb6826d0282448c44e236edecf5"
+      "bytes": 4647,
+      "sha256": "d9e1dff9f2ecb3431a693e7d29aa6fd51cc36ce76a9a354f3bbf53df26e61000"
     },
     {
       "path": "Tools/Preview/pack.py",
@@ -9356,10 +11820,22 @@
       "sha256": "f2c5a826ef875d33afa237e2d6e403e6cd1ab8a92ffd23615e4e8a8e233a030c"
     },
     {
+      "path": "Tools/Preview/palm.json",
+      "source": "project",
+      "bytes": 320,
+      "sha256": "d1034b32512d7c8fabb7187d99ed81e12594f1adc01f9926bd0ea8f5da38867f"
+    },
+    {
       "path": "Tools/Preview/portrait.js",
       "source": "project",
-      "bytes": 9850,
-      "sha256": "77a2986b9aa9627cd03dfea8aa54c5feab8585de78ac3984bbea0bccb6256995"
+      "bytes": 10170,
+      "sha256": "1aed05778cd9eed6d4eccc8846434e6cc9e92503618b37369d31ab2f4fafc3b4"
+    },
+    {
+      "path": "Tools/Preview/poseHands.js",
+      "source": "project",
+      "bytes": 2139,
+      "sha256": "103a2893d46a3a183c5d5f5fabb24b5b92504eba5ce0d3796246fe0f9ac7baff"
     },
     {
       "path": "Tools/Preview/propmodels.js",
@@ -9368,10 +11844,16 @@
       "sha256": "8014662825674adf23a74713a8d0f7b5039960765590ca35b282b484a555a136"
     },
     {
+      "path": "Tools/Preview/rosette.js",
+      "source": "project",
+      "bytes": 3249,
+      "sha256": "c15014e92b04ba833ad0f25a07c1247816db4bdaf713489d6083fcbf95400d7f"
+    },
+    {
       "path": "Tools/Preview/scene.js",
       "source": "project",
-      "bytes": 19961,
-      "sha256": "e36e318d68bcbfa8b0f567c72b81eeb3fef9e2301b319dfc1e7b4a57bef1e5a0"
+      "bytes": 20867,
+      "sha256": "25bf0df6de1dd86499a60ebecc874c46c3e518153d82883eb20882be3040af25"
     },
     {
       "path": "Tools/Preview/shaderPanel.js",
@@ -9382,14 +11864,14 @@
     {
       "path": "Tools/Preview/shaderStage.js",
       "source": "project",
-      "bytes": 7537,
-      "sha256": "b225e8ca494dad4c51d70b1e14a83914c5179e0807cad3a93959f7c7f5da3726"
+      "bytes": 7694,
+      "sha256": "59a131877d336435f31e3fe1cae2fa655022ea42f2b03d8fd80c66b380cb618b"
     },
     {
       "path": "Tools/Preview/standalone.mjs",
       "source": "project",
       "bytes": 1708,
-      "sha256": "178a91a104b72efea130faea5290352ef156e4c2ec79aec1cb105934081094d2"
+      "sha256": "00ad811a0157f0c9edd0e0e76180f3148edb4bc95e5da5e7095c7d1109d6fdb4"
     },
     {
       "path": "Tools/Preview/style.css",
@@ -9404,10 +11886,16 @@
       "sha256": "7c7bc9da729feb47e793a5061158b35b3427c67f2cd0ed1d47b79e06b45156ba"
     },
     {
+      "path": "Tools/Preview/surface.js",
+      "source": "project",
+      "bytes": 6944,
+      "sha256": "e2ab4321334f8af87925beba85e60495ae1e76106fd76a4493f2c426c072a980"
+    },
+    {
       "path": "Tools/Preview/vault.js",
       "source": "project",
-      "bytes": 6259,
-      "sha256": "8e8609bd189cd41bc6e7a463ad5dbe08a6dc6f92d89fdd4d9fba4e13a4ce40d2"
+      "bytes": 6366,
+      "sha256": "653fbd886b1298b8a5bcc15a67660587b31045506b9d9813a4c491a526b83b8a"
     },
     {
       "path": "Tools/Preview/vault_rig.mjs",
@@ -9424,8 +11912,38 @@
     {
       "path": "Tools/Preview/wire.js",
       "source": "project",
-      "bytes": 10558,
-      "sha256": "dfed7f09436a50b4daca25eb685eff881c28bab6d03c61a3e90a385bf4b4e4f5"
+      "bytes": 11192,
+      "sha256": "503d85c219a6534ef77f0379dffb6ad140f8f578b5ac6767b91ec35526503bd7"
+    },
+    {
+      "path": "Tools/UE59Plugins/Paper2DPlusAppearanceComposite.usf",
+      "source": "project",
+      "bytes": 1950,
+      "sha256": "6ab3dfb8557f44dc3182e398f9cbbca86327dbdc5b574b26168ac6125452cd1d"
+    },
+    {
+      "path": "Tools/UE59Plugins/README.md",
+      "source": "project",
+      "bytes": 3253,
+      "sha256": "78c912f6fdef7b93866d5f2c30346ef465388c47fdb1b8e63cc99483440d7a37"
+    },
+    {
+      "path": "Tools/UE59Plugins/classes.py",
+      "source": "project",
+      "bytes": 1380,
+      "sha256": "f0a36d1c628fb9b5ecfc5542f7cdd0eda659cfc012de250fce9da92b359c63c5"
+    },
+    {
+      "path": "Tools/UE59Plugins/update.py",
+      "source": "project",
+      "bytes": 14525,
+      "sha256": "2bcc94ad51dbe690a84d324094867711ffcd800a1c973b1839a019295f6f8fda"
+    },
+    {
+      "path": "Tools/UE59Plugins/updates.json",
+      "source": "project",
+      "bytes": 24502,
+      "sha256": "d10132a141c816d357be4651582d593589902153bb86140b0fc34e4b000c5baa"
     },
     {
       "path": "Tools/Unreal/BroochMasks.mjs",
@@ -9434,16 +11952,82 @@
       "sha256": "5c5db02210d7dad2a4e7f654c154ed8c65621bceb2ce5b09daede9101f5ff6f2"
     },
     {
+      "path": "Tools/Unreal/BuildControls.py",
+      "source": "project",
+      "bytes": 3312,
+      "sha256": "e7cb3fa1df25a5220d9283d4b45ca663abdd628372ec5217b4b975d7356719ac"
+    },
+    {
+      "path": "Tools/Unreal/BuildGrooms.py",
+      "source": "project",
+      "bytes": 5613,
+      "sha256": "a07c31d0dac7dc65adc29889ac1537d994c61270a38d8c17f401a7c3656bbc8e"
+    },
+    {
+      "path": "Tools/Unreal/BuildPortraits.py",
+      "source": "project",
+      "bytes": 9190,
+      "sha256": "70376c2e7ecea88a2d42f9c2320ec3fc6eead225f625af32cd5c4ba060beabcf"
+    },
+    {
+      "path": "Tools/Unreal/BuildRigging.py",
+      "source": "project",
+      "bytes": 3483,
+      "sha256": "4e7a28f484273398478df6b59974b9c37d6470b0c725fc63b2297ab3daf0757b"
+    },
+    {
+      "path": "Tools/Unreal/BuildTrain.py",
+      "source": "project",
+      "bytes": 1870,
+      "sha256": "91b04624fd063a9bf2a30f7c1f22df948d2d967032a1fda45da5b4d91f7ae419"
+    },
+    {
       "path": "Tools/Unreal/CharacterSurface.hlsl",
       "source": "project",
       "bytes": 5220,
       "sha256": "74bda1dad0127fddd745248221701dcedfb39cb1d3571ffc7a295679d632bfc1"
     },
     {
+      "path": "Tools/Unreal/CheckStudio.py",
+      "source": "project",
+      "bytes": 2901,
+      "sha256": "559184cd57dbff95a83cdc51cccdbe6da6a716996614efe554daa44a74f178fd"
+    },
+    {
+      "path": "Tools/Unreal/Harmonize.hlsl",
+      "source": "project",
+      "bytes": 2971,
+      "sha256": "c8d9bdf41fd62b3c15c296a26ec70bc8e501fa83b50ddce9863a3bad98f623a4"
+    },
+    {
       "path": "Tools/Unreal/ImportLab.py",
       "source": "project",
       "bytes": 21025,
       "sha256": "76e20469490822f2a6b0950df2ad1c864950b4d1312836bfc9ea1149e8b4b938"
+    },
+    {
+      "path": "Tools/Unreal/ImportReady.py",
+      "source": "project",
+      "bytes": 6800,
+      "sha256": "edd6ff01567f5649d18d953e3acd2039036b7935996b9c4e2ad1b8b9193984f7"
+    },
+    {
+      "path": "Tools/Unreal/PrepareWardrobeMaterials.py",
+      "source": "project",
+      "bytes": 3313,
+      "sha256": "86f971a1bee65ea1115a815f2d5a30bb9a37cac02a4e6b3366d7e1c5f7bac3ec"
+    },
+    {
+      "path": "Tools/Unreal/StyleGeometry.py",
+      "source": "project",
+      "bytes": 4413,
+      "sha256": "6f271bb4640ed7086095c2d5391f1d32d32f702e4ee64a48521fb81db99fb208"
+    },
+    {
+      "path": "Tools/Unreal/VaultWear.hlsl",
+      "source": "project",
+      "bytes": 611,
+      "sha256": "bedb3ace629b40de95f8e64dcbc9a39b6716237aee5fe6716459edd8dc853718"
     },
     {
       "path": "Tools/catalog.py",

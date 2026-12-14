@@ -1,15 +1,27 @@
 #include "HccAvatarComponent.h"
+#include "HccFabPreview.h"
 #include "Animation/MorphTarget.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "Engine/AssetManager.h"
 #include "Engine/SkeletalMesh.h"
 #include "Engine/StreamableManager.h"
 #include "Materials/MaterialInstanceDynamic.h"
+#include "ChaosClothAsset/ClothAssetBase.h"
+#include "ChaosClothAsset/ClothComponent.h"
+#include "GroomComponent.h"
+#include "MuCO/CustomizableObject.h"
+#include "MuCO/CustomizableObjectInstance.h"
+#include "Misc/PackageName.h"
+#include "ProceduralMeshComponent.h"
+#include "Rendering/SkeletalMeshRenderData.h"
+#include "UObject/StrongObjectPtr.h"
 
 namespace
 {
 FString Label(const std::string& Id) { return FString(UTF8_TO_TCHAR(Id.c_str())); }
 }
+
+#include "HccRuntime.inl"
 
 UHccAvatarComponent::UHccAvatarComponent()
 {
@@ -132,6 +144,8 @@ bool UHccAvatarComponent::RequestLook(const hcc::Appearance& Look)
     if (!Error.empty()) { Status = Label(Error); return false; }
     const auto SameGeometry=[&Look](const hcc::Appearance& A) {
         return A.profile==Look.profile && A.equipment==Look.equipment &&
+               hcc::studioValue(A.render,"Mutable")==hcc::studioValue(Look.render,"Mutable") &&
+               hcc::studioValue(A.render,"LayerGap")==hcc::studioValue(Look.render,"LayerGap") &&
                A.morphs==Look.morphs && A.materials==Look.materials;
     };
     if (LoadingLook && !Queue.waiting() && SameGeometry(*LoadingLook))
@@ -141,14 +155,31 @@ bool UHccAvatarComponent::RequestLook(const hcc::Appearance& Look)
         LoadingLook=Look;
         return true;
     }
-    if (GetBody() && !IsBuilding() && SameGeometry(Shown))
+    const bool bPreviewChanged=HccFab::ShowRosette(this)!=StylePieces.Contains(TEXT("Rosette.0")) ||
+        HccFab::Choice(this,false)!=HccFab::Choice(GetBody(),false) ||
+        HccFab::Choice(this,true)!=HccFab::Choice(GetBody(),true);
+    if (GetBody() && !IsBuilding() && SameGeometry(Shown) && !bPreviewChanged)
     {
+        if (Look.equipment.contains("Pouch"))
+        {
+            for (const auto& Spec : hcc::studioControls)
+            {
+                if (!std::string_view(Spec.key).starts_with("Pouch") ||
+                    hcc::studioValue(Look.render,Spec.key)==hcc::studioValue(Shown.render,Spec.key)) continue;
+                const auto ErrorMessage=PrepareStyles(Look,GetBody()->GetSkeletalMeshAsset());
+                if (!ErrorMessage.IsEmpty()) { Status=ErrorMessage; return false; }
+                ApplyStyles(Look,hcc::starterPose(Look));
+                break;
+            }
+        }
         ApplyShader(Look);
+        ApplyRuntime(Look);
         Shown=Look;
-        Status= bShaderFallback ? TEXT("Shader parent missing / rebuild with ImportLab") : TEXT("Ready");
+        Status=ReadyMessage();
         return true;
     }
     if (GetBody() && !IsBuilding() && Shown.profile == Look.profile &&
+        hcc::studioValue(Shown.render,"Mutable")==hcc::studioValue(Look.render,"Mutable") &&
         (Shown.equipment == Look.equipment || hcc::visibleParts(Shown) == hcc::visibleParts(Look)))
     {
         const FString StyleError = PrepareStyles(Look,GetBody()->GetSkeletalMeshAsset());
@@ -157,7 +188,7 @@ bool UHccAvatarComponent::RequestLook(const hcc::Appearance& Look)
         if (!SuitError.IsEmpty()) { Status = SuitError; return false; }
         if (hcc::armorFinish(Shown)!=hcc::armorFinish(Look)) ApplyFinish(Look);
         ApplyValues(Look);
-        Status = bShaderFallback ? TEXT("Shader parent missing / rebuild with ImportLab") : TEXT("Ready");
+        Status = ReadyMessage();
         return true;
     }
     const auto Queued = Queue.submit(hcc::starter(), Look, 0);
@@ -188,6 +219,34 @@ void UHccAvatarComponent::Next()
 
 void UHccAvatarComponent::Loaded(const hcc::Request& Job, const TArray<FSoftObjectPath>& Paths)
 {
+    if (bClosed || Job.token!=ActiveToken) return;
+    if (!Runtime) Runtime=MakeShared<FHccRuntimeState>();
+    if (Queue.waiting() || !hcc::studioValue(Job.appearance.render,"Mutable"))
+    {
+        Assemble(Job,Paths,false);
+        return;
+    }
+    const FString Id=TEXT("CO_")+Label(Job.appearance.profile);
+    auto* Model=HccRuntime::Asset<UCustomizableObject>(TEXT("Rigging"),Id);
+    Runtime->Model.Reset(Model);
+#if WITH_EDITOR
+    if (Model && !Model->IsCompiled())
+    {
+        Status=TEXT("Compiling Mutable wardrobe");
+        FCompileParams Options;
+        Options.bSkipIfCompiled=true;
+        Options.CallbackNative.BindWeakLambda(this,[this,Job,Paths](const FCompileCallbackParams&){
+            Generate(Job,Paths);
+        });
+        Model->Compile(Options);
+        return;
+    }
+#endif
+    Generate(Job,Paths);
+}
+
+void UHccAvatarComponent::Assemble(const hcc::Request& Job,const TArray<FSoftObjectPath>& Paths,bool bGenerated)
+{
     check(IsInGameThread());
     if (bClosed || Job.token != ActiveToken) return;
     const auto Look=LoadingLook ? *LoadingLook : Job.appearance;
@@ -203,6 +262,26 @@ void UHccAvatarComponent::Loaded(const hcc::Request& Job, const TArray<FSoftObje
             Error = TEXT("Piece uses another skeleton");
         if (!Error.IsEmpty()) { Error += TEXT("  |  ") + Paths[I].GetAssetName(); break; }
         Assets.Add(Mesh);
+    }
+    if (bGenerated && Error.IsEmpty())
+    {
+        // Commit all generated core parts together. A graph that drops the
+        // skeleton, fit morphs or material sections falls back as a unit.
+        auto Candidate=Assets;
+        for (int32 I=0; I<Assets.Num(); ++I)
+        {
+            const FName Key=HccRuntime::Channel(Names[I]);
+            if (Key.IsNone()) continue;
+            auto* Mesh=Runtime->Pending->GetSkeletalMeshComponentSkeletalMesh(Key);
+            if (!CheckMesh(Mesh,Names[I]).IsEmpty() || Mesh->GetSkeleton()!=Assets[0]->GetSkeleton() ||
+                Mesh->GetMaterials().Num()!=Assets[I]->GetMaterials().Num())
+            {
+                bGenerated=false;
+                break;
+            }
+            Candidate[I]=Mesh;
+        }
+        if (bGenerated) Assets=MoveTemp(Candidate);
     }
     // A failed attachment cannot displace the last good preview. Superseded
     // requests never need to read or build their procedural components.
@@ -231,6 +310,7 @@ void UHccAvatarComponent::Loaded(const hcc::Request& Job, const TArray<FSoftObje
             NewParts.Add(Part);
         }
         Swap(NewParts,Parts);
+        Runtime->Active.Reset(bGenerated ? Runtime->Pending.Get() : nullptr);
         MorphNames.clear();
         for (const FName Slot : {FName(TEXT("Skin")),FName(TEXT("SkinCovered")),FName(TEXT("BaseKnit")),FName(TEXT("BaseBinding"))})
         {
@@ -239,12 +319,14 @@ void UHccAvatarComponent::Loaded(const hcc::Request& Job, const TArray<FSoftObje
         }
         ResolveShaderBasis(Look.profile=="Male");
         ApplyFinish(Look);
-        ApplyValues(Look);
         for (auto& Part : Parts) Part->SetVisibility(true);
+        ApplyValues(Look);
         for (auto& Old : NewParts) if (IsValid(Old.Get())) Old->DestroyComponent();
-        Status = bShaderFallback ? TEXT("Shader parent missing / rebuild with ImportLab") : TEXT("Ready");
+        Status = ReadyMessage();
     }
     else if (Result == hcc::Completion::Failed) Status = Error;
+    Runtime->Pending.Reset();
+    Runtime->Model.Reset();
     ActiveToken = 0;
     PendingLoad.Reset();
     if (Result == hcc::Completion::Commit || Result == hcc::Completion::Failed)
@@ -330,8 +412,9 @@ void UHccAvatarComponent::ApplyValues(const hcc::Appearance& Look)
         }
     }
     ApplyStyles(Look,Pose);
-    ApplySuit(Pose);
+    ApplySuit(Pose,hcc::studioValue(Look.render,"LayerGap"));
     ApplyShader(Look);
+    ApplyRuntime(Look);
     Shown = Look;
 }
 
@@ -354,6 +437,7 @@ void UHccAvatarComponent::Shutdown()
     ActiveToken = 0;
     if (PendingLoad) PendingLoad->CancelHandle();
     PendingLoad.Reset();
+    ReleaseRuntime();
     ReleaseSuit();
     ReleaseStyles();
     for (auto& Part : Parts) if (IsValid(Part.Get())) Part->DestroyComponent();

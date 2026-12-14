@@ -1,5 +1,6 @@
 #include "HccStarter.h"
 #include "HccMatrix.h"
+#include "HccStudio.h"
 #include "Math/UnrealMathUtility.h"
 #include "Misc/AutomationTest.h"
 
@@ -36,6 +37,29 @@ bool FHccPersistenceTest::RunTest(const FString& Parameters)
         TestTrue(TEXT("Stable appearance"),In==Out && Out.version==5 && Out.morphs.size()==76);
         TestFalse(TEXT("Reject trailing bytes"),hcc::decodeStarter(Bytes+"!",Out).empty());
         TestTrue(TEXT("Preserve valid state"),In==Out);
+        auto Custom=In;
+        Custom.render.tweaks[{"Studio","Finish"}]=3;
+        Custom.render.tweaks[{"Studio","InkX"}]=23;
+        for (const char* Key : {"Strands","Mutable","Cloth","TuckTop","TuckLegs","TuckShoes"})
+            Custom.render.tweaks[{"Studio",Key}]=1;
+        Custom.render.tweaks[{"Studio","LayerGap"}]=3;
+        TestTrue(TEXT("Retain shirt without an outer shell"),hcc::underlayerVisible(Custom,"SportTank"));
+        auto Armored=Custom;
+        hcc::setArmor(Armored.equipment,"Dawn");
+        TestFalse(TEXT("Hide armored boots underlayer"),hcc::underlayerVisible(Armored,"TrailBoots"));
+        TestFalse(TEXT("Hide shared fabric when both layers tuck"),hcc::underlayerVisible(Armored,"TrailTwill"));
+        Armored.equipment.erase("Legs");
+        TestTrue(TEXT("Keep fabric under open legs"),hcc::underlayerVisible(Armored,"TrailTwill"));
+        const auto DNA=HccStudio::EncodeDNA(Custom);
+        hcc::Appearance Recovered;
+        TestTrue(TEXT("DNA round trip"),!DNA.IsEmpty() && HccStudio::DecodeDNA(DNA,Recovered) && Recovered==Custom);
+        TestTrue(TEXT("Reject oversized DNA"),!HccStudio::DecodeDNA(TEXT("CL1./////wAAAAAA"),Recovered) && Recovered==Custom);
+        Custom.render.tweaks[{"Studio","Finish"}]=4;
+        TestTrue(TEXT("Reject invalid surface"),HccStudio::EncodeDNA(Custom).IsEmpty());
+        auto Parent=hcc::starterLook(Profile,"Parent");
+        auto Child=HccStudio::Blend(In,Parent,.5f,0.f);
+        TestTrue(TEXT("Blend keeps outfit"),Child.equipment==In.equipment && Child.morphs.at("BodyMass")==-.375f);
+        TestTrue(TEXT("Age remains bounded"),hcc::validate(hcc::starter(),HccStudio::Blend(In,Parent,0.f,1.f)).empty());
         hcc::Session Wardrobe;
         TestTrue(TEXT("Initialize wardrobe"),Wardrobe.begin(hcc::starter(),In).empty());
         TestTrue(TEXT("Independent chart edits and saved selection"),

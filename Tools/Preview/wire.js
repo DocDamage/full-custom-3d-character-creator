@@ -49,7 +49,11 @@ const defs=window.renderData??{revision:1,styles:[{id:'Realistic',defaults:{}}],
 const shaderIndex=new Map(defs.styles.map(d=>[d.id,d]));
 const regionIds=new Set(defs.regions.map(d=>d.id));
 export const defaultRender=()=>({style:'Realistic',tweaks:{},colors:{}});
+const studioKeys=new Set('Portrait Scalp Roughness Scatter Finish Ink InkX InkY InkScale InkTurn Scar ScarX ScarY ScarScale ScarTurn Metal Fabric Leather Scratch Rust Dirt PouchMount PouchX PouchY PouchZ PouchYaw PouchSize'.split(' '));
+const runtimeLimits=new Map(Object.entries({Strands:1,Mutable:1,Cloth:1,TuckTop:1,TuckLegs:1,TuckShoes:1,LayerGap:10}));
 function validTweak(style,key,value){
+  if(style==='Studio'&&runtimeLimits.has(key))return Number.isInteger(value)&&value>=0&&value<=runtimeLimits.get(key);
+  if(style==='Studio')return studioKeys.has(key)&&Number.isInteger(value)&&value>=0&&value<=(['Finish','PouchMount'].includes(key)?3:100);
   const row=shaderIndex.get(style);
   if(!row||style==='Realistic')return false;
   const range=defs.families.includes(key)?{min:0,max:100,step:5}:
@@ -64,7 +68,7 @@ function appendRender(lines,r){
   check(shaderIndex.has(r.style));
   const tweaks=[];
   for(const style of Object.keys(r.tweaks).sort()){
-    check(shaderIndex.has(style));
+    check(style==='Studio'||shaderIndex.has(style));
     for(const key of Object.keys(r.tweaks[style]).sort()){
       const value=r.tweaks[style][key];
       check(validTweak(style,key,value));

@@ -416,7 +416,7 @@ def run():
                     text=p.read_text()
                     need(not any(x in text for x in ['UnrealEd','CharacterCreatorEditor','EditorScriptingUtilities']),p)
     for py in (ROOT/'Tools').rglob('*.py'):
-        if 'node_modules' not in py.parts:
+        if not {'node_modules','.venv','__pycache__'}.intersection(py.parts):
             compile(py.read_bytes(),str(py),'exec')
     print('PASS project descriptors, Python syntax and static runtime dependency screen')
     print('Unreal compilation, import and Windows packaging require the installed toolchain.')

@@ -4,11 +4,56 @@
 #include "Engine/SkeletalMesh.h"
 #include "Materials/Material.h"
 #include "Misc/Paths.h"
+#include "Misc/PackageName.h"
 #include "Materials/MaterialInstanceDynamic.h"
 #include "ProceduralMeshComponent.h"
 
 namespace HccShaderRuntime
 {
+#include "HccPortraits.inl"
+
+static void SetSkin(UMaterialInstanceDynamic* MID, const hcc::Appearance& Look, float AxisZ)
+{
+    const auto Control=[&Look](const char* Key)
+    {
+        return float(hcc::studioValue(Look.render,Key));
+    };
+    const bool bMale=Look.profile=="Male";
+    const auto It=Portraits.find(hcc::headId(Look));
+    const float Gain=1.f-.8f*Look.materials.at("SkinTone");
+    const auto Set=[MID](const TCHAR* Name,float X,float Y,float Z)
+    {
+        MID->SetVectorParameterValue(FName(Name),FLinearColor(X,Y,Z));
+    };
+    const auto Tint=hcc::skinTint(Look);
+    Set(TEXT("SkinTint"),Tint[0],Tint[1],Tint[2]);
+    Set(TEXT("Ref"),bMale?1.f:0.f,It!=Portraits.end() ? .01f*Control("Portrait") : 0.f,AxisZ);
+    if (It!=Portraits.end())
+    {
+        const auto& P=It->second;
+        Set(TEXT("SkinTint"),P.R*Gain/.64f,P.G*Gain/.4f,P.B*Gain/.3f);
+        Set(TEXT("SampleTone"),P.R*Gain,P.G*Gain,P.B*Gain);
+        Set(TEXT("Eye"),P.EyeX,P.EyeY,P.Gap);
+        Set(TEXT("Mouth"),P.MouthX,P.MouthY,Gain);
+        Set(TEXT("Bounds"),P.Top,P.Bottom,P.Width);
+    }
+    const auto Hair=hcc::styleId(Look,"Hair");
+    const bool bStyled=!Hair.empty() && Hair!="Hair" && !hcc::hairCovered(Look);
+    const unsigned Dye=hcc::styleValue(Look,"Dye",0x6c4030u);
+    MID->SetVectorParameterValue(TEXT("RootDye"),FLinearColor::FromSRGBColor(
+        FColor(uint8(Dye>>16),uint8(Dye>>8),uint8(Dye),255))*.63f);
+    const float Finish=Control("Finish");
+    Set(TEXT("Surface"),Finish,bStyled ? .01f*Control("Scalp") : 0.f,0.f);
+    MID->SetScalarParameterValue(TEXT("SkinRoughness"),.01f*Control("Roughness"));
+    MID->SetScalarParameterValue(TEXT("SkinMetal"),Finish==3.f ? .82f : 0.f);
+    MID->SetScalarParameterValue(TEXT("Scatter"),Finish==3.f ? 0.f : .01f*Control("Scatter"));
+    const float Height=bMale ? 173.04f : 158.98f;
+    Set(TEXT("MarkA"),(Control("InkX")-50.f)*.64f,Height*.01f*Control("InkY"),.25f+.15f*Control("InkScale"));
+    Set(TEXT("MarkB"),(Control("ScarX")-50.f)*.64f,Height*.01f*Control("ScarY"),.25f+.15f*Control("ScarScale"));
+    const float A=UE_TWO_PI*.01f*Control("InkTurn"), B=UE_TWO_PI*.01f*Control("ScarTurn");
+    Set(TEXT("OrientA"),FMath::Cos(A),FMath::Sin(A),.01f*Control("Ink"));
+    Set(TEXT("OrientB"),FMath::Cos(B),FMath::Sin(B),.01f*Control("Scar"));
+}
 // Resolve material slots only within their owning piece, never across meshes.
 static std::string Region(const std::string& Part,const std::string& Slot)
 {
@@ -52,8 +97,30 @@ void UHccAvatarComponent::ApplyShader(const hcc::Appearance& Look)
         const auto FamilyScale=Value(Area ? Area->family : "Cloth",100);
         const float Strength=bInk ? 1.f : Value("Strength",100)*FamilyScale;
         const bool bEnabled=Style->index!=0 && Strength>0.f;
+        const bool bSkin=Id=="Body.Skin" || Id=="Body.SkinCovered";
         auto* Parent=Original;
-        if (bEnabled)
+        const bool bSuitFinish=!bEnabled && Id.starts_with("Outfits.");
+        if (bSuitFinish)
+        {
+            const FString Package=TEXT("/HumanCharacterCreator/Characters/Portraits/M_VaultFinish");
+            auto& Variant=ShaderParents.FindOrAdd(Package);
+            if (!Variant && FPackageName::DoesPackageExist(Package))
+                Variant=LoadObject<UMaterialInterface>(nullptr,*(Package+TEXT(".M_VaultFinish")));
+            if (Variant) Parent=Variant.Get();
+        }
+        if (bSkin)
+        {
+            const FString Name=Original->GetName();
+            FString Folder=FString(TEXT("/HumanCharacterCreator/Characters/Portraits"))/
+                (bMale ? TEXT("Male") : TEXT("Female"));
+            if (bEnabled) Folder/=TEXT("ShaderV1");
+            const FString Package=Folder/Name;
+            auto& Variant=ShaderParents.FindOrAdd(Package);
+            if (!Variant && FPackageName::DoesPackageExist(Package))
+                Variant=LoadObject<UMaterialInterface>(nullptr,*(Package+TEXT(".")+Name));
+            if (Variant) Parent=Variant.Get();
+        }
+        if (bEnabled && Parent==Original)
         {
             const FString Name=Original->GetName();
             const FString Path=FPaths::GetPath(Original->GetPathName())/TEXT("ShaderV1")/(Name+TEXT(".")+Name);
@@ -73,7 +140,24 @@ void UHccAvatarComponent::ApplyShader(const hcc::Appearance& Look)
             Piece->SetMaterial(Index,Replacement);
             MID=Replacement;
         }
-        if (Parent==Original) return;
+        if (bSkin)
+        {
+            SetSkin(MID,Look,ShaderAxisZ);
+            MID->SetVectorParameterValue(TEXT("HccOrigin"),ShaderOrigin);
+            MID->SetVectorParameterValue(TEXT("HccLeft"),ShaderLeft);
+            MID->SetVectorParameterValue(TEXT("HccFront"),ShaderFront);
+            if (Id=="Body.SkinCovered")
+                MID->SetScalarParameterValue(TEXT("VisibleRegion"),hcc::bodyLayers(Look).coveredSkin ? 1.f : 0.f);
+        }
+        if (bSuitFinish && Parent!=Original)
+        {
+            const auto Unit=[&Render](const char* Key){ return .01f*hcc::studioValue(Render,Key); };
+            const bool bMetal=Family=="Metal";
+            MID->SetScalarParameterValue(TEXT("FinishMetal"),bMetal ? .72f*(1.f-Unit("Rust")) : .03f);
+            MID->SetScalarParameterValue(TEXT("FinishRoughness"),Unit(bMetal?"Metal":Family=="Leather"?"Leather":"Fabric"));
+            MID->SetVectorParameterValue(TEXT("Wear"),FLinearColor(Unit("Scratch"),bMetal?Unit("Rust"):0.f,Unit("Dirt")));
+        }
+        if (!bEnabled || Parent==Original) return;
         const auto Set=[MID](const TCHAR* Key,const FLinearColor& Color)
         {
             MID->SetVectorParameterValue(FName(Key),Color);

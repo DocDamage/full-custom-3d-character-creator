@@ -1,5 +1,13 @@
 # Validation record
 
+## Studio workflow
+
+The [Make Game Ready guide](GameReady.md) covers the new controls and current limitations. On Windows with Unreal 5.9, Live Coding applied the native changes and both CharacterLab automation tests passed. The editor preview switched from Walk to Idle using the profile Animation Blueprint. Both Mutable instances compiled and generated body, hair and sportswear. Both cape components simulated on temporary actors in the editor while the bodies walked. This check measured changing cloth bounds and solver limits. It did not assess clipping on every frame. The two standalone actors still need a combined in-game test.
+
+The offline browser checks exercised skin, markings, save and reload, undo, reset, wear and mounting controls. The head sweep covered 840 combinations. The scalp report sampled 9,240 directions on 60 cuts and flagged 17 for review. The GLB pipeline tests included a rig with morphs, animation, UV generation, garment transfer, five sampled poses, basic VRM import and export, output conversion in Blender and the retopology guard. Unreal imported a 10,918-triangle static FBX in editor mode. Full destination-engine tests and packaged-build verification remain open.
+
+## Earlier releases
+
 See [head preset tests](Heads.md) for the current build. The following reports describe the original source assemblies and earlier builds.
 
 See [Size charts and sportswear](SizeCharts.md) and [Dawnwarden](Armor.md) for this release. The original Sculpt measurements below refer to the base models and clothing.

@@ -332,7 +332,13 @@ export async function show(s,face){
   loading.hidden=true;
   const weights=shapeWeights(s.v,face);
   const head=headIndex.get(s.head);
-  const baseTone=group.portrait(head,s.v.SkinTone,1+2.3*weights.HeadSize-.7*weights.HeadSizeSmall);
+  const studio=s.render?.tweaks?.Studio??{};
+  const plate=key=>s.extra[key]?.startsWith('ARM-');
+  const top=studio.TuckTop&&(s.armor.Chest||plate('Layer3'));
+  const legs=studio.TuckLegs&&(s.armor.Legs||(plate('Layer7')&&plate('Layer8')));
+  const feet=studio.TuckShoes&&(s.armor.Feet||plate('Layer9'));
+  const roots=s.hair&&s.cut&&!covered(s)?catalog.styles.dyes[s.dye||'Chestnut']:null;
+  const baseTone=group.portrait(head,s.v.SkinTone,1+2.3*weights.HeadSize-.7*weights.HeadSizeSmall,studio,roots);
   for(const p of group.parts){
     const mat=p.material,k=mat.name;
     if(p.equipment){
@@ -343,6 +349,10 @@ export async function show(s,face){
     }else p.visible=k.startsWith('Day')?s.outfit==='OutfitA':k.startsWith('Trail')?s.outfit==='OutfitB':
       k.startsWith('Sport')?s.outfit==='OutfitSport':k.startsWith('Hair')?s.hair&&!s.cut&&!covered(s):
       k.startsWith('Base')?!s.outfit:k!=='SkinCovered'||s.outfit==='OutfitSport';
+    if((top&&['DayShirt','SportTank','TrailLeather','TrailBrass'].includes(k))||
+       (legs&&['DayTrousers','SportShorts'].includes(k))||
+       (feet&&['DayShoes','TrailBoots'].includes(k))||
+       (top&&legs&&['DayTrim','TrailTwill','SportBand','SportPiping'].includes(k)))p.visible=false;
     if(head&&k==='Brows')p.visible=false;
     if(k==='Lashes'){
       mat.opacity=head?.51:1;
@@ -355,6 +365,9 @@ export async function show(s,face){
     }
     mat.wireframe=wire;
     if(k.startsWith('Skin')){
+        mat.roughness=(studio.Roughness??54)*.01;
+        mat.metalness=studio.Finish===3?.82:0;
+        if(mat.emissive)mat.emissive.setRGB(.035,.012,.007).multiplyScalar((studio.Scatter??18)*.01);
       const t=s.v.SkinTone;
       if(baseTone)mat.color.copy(baseTone).multiplyScalar(1-.8*t);
       else mat.color.setRGB(1-.78*t,1-.86*t,1-.89*t)
@@ -379,7 +392,7 @@ export async function show(s,face){
   for(const p of group.parts)if(p.visible||p.material.name==='SkinCovered')p.applyShape?.();
   group.pieces.update(head,wire,covered(s),s.extra.Horns);
   group.styles.fit(s,wire);
-  register(group,current);
+  register(group,current,studio);
   group.hasHead=!!head;
   measure(factor,s.v.HeadSize);dirty=true;
   const half=group.fit.span*tanFov*1.06+group.fit.radius*.28;

@@ -99,7 +99,8 @@ export function vaultPanel(el,s,tab,commit){
     drawer.append(body);tools.append(drawer)
   }
   function refresh(){
-    const cards=elem('div','styleCards vaultCards');el.replaceChildren(cards);
+    const cards=elem('div','styleCards vaultCards'),editor=el.querySelector(':scope > details.inventory');
+    if(editor)el.replaceChildren(editor,cards);else el.replaceChildren(cards);
     const result=list.filter(d=>(!f.group||f.group===d.group)&&f.q.trim().toLowerCase().split(/\s+/)
       .every(q=>[d.code,d.group,d.name,d.slot,...d.pieces??[]].join(' ').toLowerCase().includes(q)));
     count.value=result.length+' / '+list.length;

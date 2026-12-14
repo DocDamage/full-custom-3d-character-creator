@@ -33,6 +33,21 @@ inline std::string_view styleId(const Appearance& look,const std::string& slot) 
     const auto i=look.equipment.find(slot);
     return i==look.equipment.end() ? std::string_view{} : std::string_view(i->second);
 }
+
+// Suppress only complete named regions when an outer armor layer is present.
+// DayTrim and SportBand cross regions. Retain them unless both are tucked.
+inline bool underlayerVisible(const Appearance& look,std::string_view slot) {
+    const auto plate=[&](const char* key) { return styleId(look,key).starts_with("ARM-"); };
+    const bool top=studioValue(look.render,"TuckTop") && (look.equipment.contains("Chest") || plate("Layer3"));
+    const bool legs=studioValue(look.render,"TuckLegs") &&
+        (look.equipment.contains("Legs") || (plate("Layer7") && plate("Layer8")));
+    const bool shoes=studioValue(look.render,"TuckShoes") && (look.equipment.contains("Feet") || plate("Layer9"));
+    if (slot=="DayShirt" || slot=="SportTank" || slot=="TrailLeather" || slot=="TrailBrass") return !top;
+    if (slot=="DayTrousers" || slot=="SportShorts") return !legs;
+    if (slot=="DayShoes" || slot=="TrailBoots") return !shoes;
+    if (slot=="DayTrim" || slot=="TrailTwill" || slot=="SportBand" || slot=="SportPiping") return !top || !legs;
+    return true;
+}
 inline unsigned styleValue(const Appearance& look,const std::string& slot,unsigned fallback) {
     const auto id=styleId(look,slot);
     for (const auto& item : styleChoices)

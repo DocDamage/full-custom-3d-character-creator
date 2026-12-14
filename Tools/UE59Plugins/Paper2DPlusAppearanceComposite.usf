@@ -1,0 +1,49 @@
+// Local UE 5.9 implementation for the three passes in Paper2DPlusAppearanceRenderBackend.cpp.
+#include "/Engine/Private/Common.ush"
+
+Texture2D SourceTexture;
+SamplerState SourceSampler;
+Texture2D PaletteTexture;
+SamplerState PaletteSampler;
+uint OpacityMode;
+float OpacityMaskClipValue;
+uint RecolorEnabled;
+float PaletteRow;
+float PaletteInvHeight;
+float RecolorIntensity;
+Texture2D ColorTexture;
+
+// The CPU has already projected each sprite vertex into the target's clip space.
+void DrawMainVS(float4 Position : ATTRIBUTE0, float2 UV : ATTRIBUTE1,
+                out float4 ClipPosition : SV_POSITION, out float2 SpriteUV : TEXCOORD0)
+{
+    ClipPosition = Position;
+    SpriteUV = UV;
+}
+
+void DrawMainPS(float2 SpriteUV : TEXCOORD0, out float4 Layer : SV_Target0)
+{
+    float4 texel = Texture2DSample(SourceTexture, SourceSampler, SpriteUV);
+    if (OpacityMode == 1u)
+    {
+        clip(texel.a - OpacityMaskClipValue);
+    }
+    float coverage = OpacityMode == 2u ? saturate(texel.a) : 1.0f;
+    if (RecolorEnabled != 0u)
+    {
+        float intensity = saturate(dot(texel.rgb, float3(0.2126f, 0.7152f, 0.0722f)));
+        float2 lookup = float2(intensity, (PaletteRow + 0.5f) * PaletteInvHeight);
+        float3 tint = Texture2DSampleLevel(PaletteTexture, PaletteSampler, lookup, 0).rgb;
+        texel.rgb = lerp(texel.rgb, tint, saturate(RecolorIntensity));
+    }
+    // The renderer uses One, InverseSourceAlpha blending into a floating-point target.
+    Layer = float4(texel.rgb * coverage, coverage);
+}
+
+void ResolveMainPS(float4 PixelPosition : SV_POSITION, out float4 Result : SV_Target0)
+{
+    float4 composite = ColorTexture.Load(int3(int2(PixelPosition.xy), 0));
+    // Restore straight alpha for the sprite material. The sRGB target handles color encoding.
+    Result = composite.a > 0.0f ? float4(composite.rgb / max(composite.a, 1.0e-8f), saturate(composite.a))
+                                : float4(0.0f, 0.0f, 0.0f, 0.0f);
+}

@@ -1,16 +1,14 @@
 # Character Lab · Motion, shaders and export
 
-## Open the prebuilt Unreal project on Windows
+## Open the Win64 project in Unreal Engine 5.9
 
-[Download the complete Character Lab ZIP](https://github.com/DocDamage/full-custom-3d-character-creator/releases/download/characterlab-ue5.9.0-win64-61469031/CharacterLab-UE5.9.0-Win64-61469031.zip) for **Unreal Engine 5.9.0, Win64, build 61469031**. Extract the whole archive, open `CharacterLab.uproject`, and press **Play**. The default level is empty until the game mode starts. Wait for **Ready** in the lower left.
+[Download this branch](https://github.com/DocDamage/full-custom-3d-character-creator/archive/refs/heads/characterlab/ue5.9-win64.zip). Extract it to a short, writable path, open `CharacterLab.uproject` with UE 5.9.0 build 61469031, and press **Play**. The creator starts in Play mode. Keep the project and plugin binaries beside the content. Other platforms or engine builds may require recompilation.
 
-The ZIP and this branch include the project and plugin DLLs, debug symbols, 271 imported assets and the saved level. A matching engine installation can use them directly. Shader compilation and local cache creation may still take time on first launch. A different engine build or platform may require recompiling the project. See [START-HERE.txt](START-HERE.txt) for details.
+The [UE 5.9 plugin tools](Tools/UE59Plugins/README.md) work with your own local Marketplace installations. The seven plugins are optional. This branch excludes their packages, third-party asset packs and local import runs. The earlier versioned release remains a separate snapshot.
 
-This snapshot matches the tested native project. The separate [studio branch](https://github.com/DocDamage/full-custom-3d-character-creator/tree/characterlab/full-studio) contains newer browser tools.
+For the offline web editor, keep `Offline/` beside `CharacterLab.html`. Run `node Tools/Preview/standalone.mjs` to reconstruct and verify a single-file copy in `Saved/`. The [studio branch](https://github.com/DocDamage/full-custom-3d-character-creator/tree/characterlab/full-studio) has a separate browser workflow.
 
-## Offline web editor
-
-The release ZIP contains a self-contained HTML file. In a Git checkout, keep the four scripts in `Offline` beside `CharacterLab.html`. To recreate the original single file with checksum verification, run `node Tools/Preview/standalone.mjs` from the project folder.
+See [Character quality and Make Game Ready](Docs/GameReady.md) for the new Unreal authoring tools, portrait materials, DNA and batch controls, equipment finishes, animation library, offline skin controls and model conversion tests. Earlier release notes below describe the original baseline.
 
 Open **CharacterLab.html** in desktop Chrome or Edge. The editor runs offline. To start with a finished character, use **Open preset** and choose **Examples/Shaders/Scarlet.hcc** or **Examples/Shaders/Aeriel.hcc**. Select **Full body** and **Walk**.
 

@@ -2,6 +2,9 @@
 #include "HccAvatarComponent.h"
 #include "HccPanel.h"
 #include "Animation/AnimSequence.h"
+#include "Animation/AnimBlueprintGeneratedClass.h"
+#include "Animation/AnimInstance.h"
+#include "UObject/UnrealType.h"
 #include "Engine/AssetManager.h"
 #include "Engine/SkeletalMesh.h"
 #include "Engine/StreamableManager.h"
@@ -15,6 +18,7 @@
 #include "InputCoreTypes.h"
 #include "Widgets/SWidget.h"
 #include "Modules/ModuleManager.h"
+#include "Misc/PackageName.h"
 
 IMPLEMENT_PRIMARY_GAME_MODULE(FDefaultGameModuleImpl, CharacterLab, "CharacterLab");
 
@@ -70,7 +74,8 @@ void ALabController::OnLook(bool bOk)
 
 void ALabController::PlayMotion()
 {
-    Avatar->SetAccessoryBodyMotion(FName(*Motion));
+    const bool bCustom=Motion.StartsWith(TEXT("Clip/"));
+    Avatar->SetAccessoryBodyMotion(bCustom ? FName(TEXT("Idle")) : FName(*Motion));
     const auto Token = ++MotionSerial;
     if (MotionLoad) MotionLoad->CancelHandle();
     MotionLoad.Reset();
@@ -83,11 +88,43 @@ void ALabController::PlayMotion()
         return;
     }
     const FString Profile = Part->GetSkeletalMeshAsset()->GetName().RightChop(3);
-    const FString Name = TEXT("A_")+Profile+TEXT("_")+Motion;
-    const FSoftObjectPath Address(TEXT("/HumanCharacterCreator/Characters/")+Profile+TEXT("/")+Name+TEXT(".")+Name);
+    const FString Name = bCustom ? Motion.RightChop(5) : TEXT("A_")+Profile+TEXT("_")+Motion;
+    const FString Base=bCustom ? TEXT("/Game/CharacterLab/Animations/") : TEXT("/HumanCharacterCreator/Characters/");
+    const FSoftObjectPath Address(Base+Profile+TEXT("/")+Name+TEXT(".")+Name);
+    if (bCustom && !FPackageName::DoesPackageExist(Address.GetLongPackageName()))
+    {
+        Motion=TEXT("Rest");
+        PlayMotion();
+        return;
+    }
+    // Keep the same animation instance across Idle and Walk to preserve the
+    // crossfade and phase. Imported clips still have a direct playback path.
+    const FString GraphName=TEXT("ABP_")+Profile;
+    const FSoftObjectPath Graph(TEXT("/Game/CharacterLab/Rigging/")+GraphName+TEXT(".")+GraphName+TEXT("_C"));
+    const bool bUseGraph=!bCustom && FPackageName::DoesPackageExist(Graph.GetLongPackageName());
+    TArray<FSoftObjectPath> Assets{Address};
+    if (bUseGraph) Assets.Add(Graph);
     const TWeakObjectPtr<USkeletalMeshComponent> WeakBody(Part);
-    auto Callback=FStreamableDelegate::CreateWeakLambda(this, [this,Token,Address,WeakBody](){
+    auto Callback=FStreamableDelegate::CreateWeakLambda(this, [this,Token,Address,WeakBody,Graph,bUseGraph](){
         if (Token != MotionSerial || !WeakBody.IsValid() || Avatar->GetBody()!=WeakBody.Get()) return;
+        if (bUseGraph)
+        {
+            auto* Class=Cast<UAnimBlueprintGeneratedClass>(Graph.ResolveObject());
+            if (Class && Class->TargetSkeleton.Get()==WeakBody->GetSkeletalMeshAsset()->GetSkeleton())
+            {
+                if (auto* Walking=FindFProperty<FBoolProperty>(Class,TEXT("bWalking")))
+                {
+                    WeakBody->SetAnimInstanceClass(Class);
+                    auto* Instance=WeakBody->GetAnimInstance();
+                    if (Instance && Instance->IsA(Class))
+                    {
+                        Walking->SetPropertyValue_InContainer(Instance,Motion==TEXT("Walk"));
+                        MotionLoad.Reset();
+                        return;
+                    }
+                }
+            }
+        }
         auto* Anim = Cast<UAnimSequence>(Address.ResolveObject());
         if (Anim && Anim->GetSkeleton()==WeakBody->GetSkeletalMeshAsset()->GetSkeleton())
             WeakBody->PlayAnimation(Anim,true);
@@ -95,12 +132,12 @@ void ALabController::PlayMotion()
             UE_LOG(LogTemp,Error,TEXT("Missing or incompatible clip %s"),*Address.ToString());
         MotionLoad.Reset();
     });
-    MotionLoad=UAssetManager::GetStreamableManager().RequestAsyncLoad(Address,MoveTemp(Callback));
+    MotionLoad=UAssetManager::GetStreamableManager().RequestAsyncLoad(MoveTemp(Assets),MoveTemp(Callback));
 }
 
 void ALabController::Frame(FString View)
 {
-    if (View==TEXT("Idle") || View==TEXT("Walk") || View==TEXT("Rest"))
+    if (View==TEXT("Idle") || View==TEXT("Walk") || View==TEXT("Rest") || View.StartsWith(TEXT("Clip/")))
     {
         Motion = View;
         PlayMotion();
@@ -117,8 +154,8 @@ void ALabController::Frame(FString View)
         bChest=View==TEXT("Chest");
         bRear=View==TEXT("Rear");
     }
-    bClose=View==TEXT("Face");
-    Turn=View==TEXT("Side")?90.f:(View==TEXT("Back") || bRear)?180.f:View==TEXT("Iso")?45.f:0.f;
+    bClose=View==TEXT("Face") || View==TEXT("Rear scalp");
+    Turn=View==TEXT("Side")?90.f:(View==TEXT("Back") || View==TEXT("Rear scalp") || bRear)?180.f:View==TEXT("Iso")?45.f:0.f;
     PitchAngle=View==TEXT("Iso")?35.264f:0.f;
     Vertical=0.f;
     UpdateFraming();
