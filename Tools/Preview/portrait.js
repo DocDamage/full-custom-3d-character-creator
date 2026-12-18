@@ -2,6 +2,7 @@
 // Store them on the rig's rest vertices, never in camera space. Morphs, skinning
 // and LOD switches then carry the fitted surface with them.
 import * as T from 'three';
+import {studioHeader,studioFragment,studioUniforms,updateStudio} from './surface.js';
 
 let ready;
 function textures(){
@@ -22,7 +23,7 @@ const sat=t=>Math.min(1,Math.max(t,0));
 const soft=(a,b,v)=>{const t=sat((v-a)/(b-a));return t*t*(3-2*t)};
 const lerp=(a,b,t)=>a+(b-a)*t;
 
-function surface(p,atlas,gain,skin){
+function surface(p,atlas,gain,skin,studio){
   const g=p.geometry;
   const attr=new T.BufferAttribute(new Float32Array(p.restPosition.length),3).setUsage(T.DynamicDrawUsage);
   g.setAttribute('portraitUV',attr);
@@ -30,9 +31,10 @@ function surface(p,atlas,gain,skin){
   mat.onBeforeCompile=shader=>{
     shader.uniforms.sourceSheet=atlas;shader.uniforms.skinRgb=skin;
     shader.uniforms.skinMultiplier=gain;
+    Object.assign(shader.uniforms,studio);
     shader.vertexShader='attribute vec3 portraitUV; varying vec3 vPortrait; varying vec3 vHead;\n'+
       shader.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvPortrait=portraitUV;vHead=position;');
-    shader.fragmentShader='uniform vec3 skinRgb; uniform sampler2D sourceSheet; uniform float skinMultiplier; varying vec3 vPortrait; varying vec3 vHead;\n'+
+    shader.fragmentShader=studioHeader+'\nuniform vec3 skinRgb; uniform sampler2D sourceSheet; uniform float skinMultiplier; varying vec3 vPortrait; varying vec3 vHead;\n'+
       shader.fragmentShader.replace('#include <map_fragment>',`#include <map_fragment>
         // Reduce the inherited hair shadow and stubble on the shaved scalp.
         float cap=smoothstep(CROWN-6.0,CROWN-0.45,vHead.y);
@@ -55,7 +57,8 @@ function surface(p,atlas,gain,skin){
         vec3 photo=front*skinMultiplier;
         vec3 ratio=clamp((base+vec3(.035))/(target+vec3(.035)),vec3(.64),vec3(1.48));
         photo*=mix(vec3(1.),ratio,min(.7,border));
-        diffuseColor.rgb=mix(matched,photo,smoothstep(.03,.98,vPortrait.z));
+        diffuseColor.rgb=mix(base,mix(matched,photo,smoothstep(.03,.98,vPortrait.z)),faceMix.x);
+        ${studioFragment}
       `.replaceAll('CROWN',skin.crown.toFixed(3)))
   };
   mat.customProgramCacheKey=()=> 'fitted-portrait-1';
@@ -132,10 +135,13 @@ export async function createPortrait(g,profile){
   const parts=g.parts.filter(p=>p.restPosition&&/^(Skin$|Eyes|Brows|Lashes|Hair|Teeth|Tongue)/.test(p.material.name));
   const skin={value:new T.Color(-1,-1,-1),crown:ref.crown};
   const eyes=eyeMaterial(parts.find(p=>p.material.name==='Eyes'),ref);
-  const mapped=parts.filter(p=>p.material.name==='Skin').map(p=>[p,surface(p,atlas,gain,skin)]);
+  const studio=studioUniforms();
+  const mapped=g.parts.filter(p=>p.restPosition&&/^Skin(Covered)?$/.test(p.material.name))
+    .map(p=>[p,surface(p,atlas,gain,skin,studio)]);
   const color=new T.Color();
   let id;
-  return (head,t,scale)=>{
+  return (head,t,scale,options,dye)=>{
+    updateStudio(studio,options,dye,ref);
     if(head?.id!==id){
       id=head?.id;
       eyes(head);

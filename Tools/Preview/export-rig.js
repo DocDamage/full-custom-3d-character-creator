@@ -172,7 +172,7 @@ function snapshot({group:g,renderer},name,mode,withClips){
         m.applyShape?.();parts.push(m)
       }
     }
-  }else source.traverseVisible(m=>{if(m.isMesh)parts.push(m)});
+  }else source.traverseVisible(m=>{if(m.isMesh&&!m.userData.previewOnly)parts.push(m)});
   const colors=new Map(),baked=new Map(),used=new Set();
   for(const m of parts){
     const base=(sport&&m.sportLevels?m.sportLevels:m.detailLevels)?.[0]??m.geometry;

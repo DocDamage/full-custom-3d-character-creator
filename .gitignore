@@ -8,5 +8,20 @@ Saved/
 *.VC.db
 *.blend1
 node_modules/
+.venv/
 __pycache__/
 *.pyc
+
+# Local sessions, optional vendor content and generated import runs
+/.codex/
+/.cursor/
+/.gemini/
+/.vscode/
+/.mcp.json
+/Content/Developers/
+/Content/CharacterLab/Imports/
+/Content/Atris_axes/
+/Content/Medieval_Weapons/
+/Content/__ExternalActors__/Atris_axes/
+/Content/__ExternalActors__/Medieval_Weapons/
+/HyperCombatFrameworkV5/

@@ -1,7 +1,10 @@
 // Included only from HccStyles.cpp. GPU body skinning remains separate from
 // these cached local-space deformations of the mounted procedural sections.
+struct FHccHandPose;
 struct FHccMotionState
 {
+    TSharedPtr<FHccHandPose> Hands;
+    TWeakObjectPtr<UStaticMeshComponent> Preview[2];
     struct FSource
     {
         hcc::motion::Point P, N;
@@ -19,15 +22,28 @@ struct FHccMotionState
         TArray<FSection> Sections;
         bool bMoved = false;
 
-        void Bind(UProceduralMeshComponent* Piece, std::string_view Code, int32 Side)
+        bool bHair=false;
+        FVector LastHead=FVector::ZeroVector, Velocity=FVector::ZeroVector;
+        FVector Offset=FVector::ZeroVector, Rate=FVector::ZeroVector;
+        bool bSampled=false;
+
+        void Bind(UProceduralMeshComponent* Piece, std::string_view Code, int32 Side, bool bCut)
         {
-            double Width = 0.;
+            bHair=bCut;
+            double Width = 0., Drop=0.;
             for (int32 S=0; S<Piece->GetNumSections(); ++S)
                 if (const auto* Section=Piece->GetProcMeshSection(S))
                     for (const auto& Vertex : Section->ProcVertexBuffer)
+                    {
                         Width=FMath::Max(Width,FMath::Abs(double(Vertex.Position.X)));
-            Rig.build(Code,Side==1?-1:Side==2?1:0,Width);
-            if (Rig.links<2) return;
+                        Drop=FMath::Max(Drop,-double(Vertex.Position.Z));
+                    }
+            if (bCut && Drop<11.) return;
+            if (!bCut)
+            {
+                Rig.build(Code,Side==1?-1:Side==2?1:0,Width);
+                if (Rig.links<2) return;
+            }
             Sections.SetNum(Piece->GetNumSections());
             for (int32 S=0; S<Sections.Num(); ++S)
             {
@@ -43,8 +59,46 @@ struct FHccMotionState
                 {
                     const auto& V=Section->ProcVertexBuffer[I];
                     const hcc::motion::Point P{V.Position.X,V.Position.Z,-V.Position.Y};
-                    Data.Bind.Add(FSource{P,{V.Normal.X,V.Normal.Z,-V.Normal.Y},Rig.weight(P,I,Count)});
+                    const double Tip=FMath::Clamp((-P.y-7.)/FMath::Max(8.,Drop-7.),0.,1.);
+                    Data.Bind.Add(FSource{P,{V.Normal.X,V.Normal.Z,-V.Normal.Y},
+                        bCut ? hcc::motion::Weight{0,Tip*Tip} : Rig.weight(P,I,Count)});
                 }
+            }
+        }
+
+        void Swing(UProceduralMeshComponent* Piece,double Dt,bool bPlaying)
+        {
+            if (!bPlaying && !bMoved) { bSampled=false; return; }
+            if (Dt<=.0001) return;
+            const auto Transform=Piece->GetComponentTransform();
+            const FVector Head=Transform.TransformPosition(FVector(0.,0.,-12.));
+            const auto Speed=bSampled ? (Head-LastHead)/Dt : FVector::ZeroVector;
+            const auto Impulse=Transform.InverseTransformVector(Speed-Velocity).GetClampedToMaxSize(24.);
+            LastHead=Head; Velocity=Speed; bSampled=bPlaying;
+            if (bPlaying)
+            {
+                Rate-=Impulse*.48;
+                Rate.Z=0.;
+                // Substeps keep the damped spring stable on low frame rates.
+                const int32 Steps=FMath::CeilToInt(Dt*120.);
+                for (int32 I=0;I<Steps;++I)
+                {
+                    Rate-=(Offset*90.+Rate*11.)*(Dt/Steps);
+                    Offset=(Offset+Rate*(Dt/Steps)).GetClampedToMaxSize(3.5);
+                }
+            }
+            else Offset=Rate=Velocity=FVector::ZeroVector;
+            bMoved=bPlaying;
+            for (int32 S=0; S<Sections.Num(); ++S)
+            {
+                auto& Data=Sections[S];
+                if (Data.Bind.IsEmpty()) continue;
+                for (int32 I=0; I<Data.Bind.Num(); ++I)
+                {
+                    const auto& Src=Data.Bind[I];
+                    Data.Positions[I]=FVector(Src.P.x,-Src.P.z,Src.P.y)+Offset*Src.Influence.mix;
+                }
+                Piece->UpdateMeshSection(S,Data.Positions,TArray<FVector>(),TArray<FVector2D>(),TArray<FColor>(),TArray<FProcMeshTangent>());
             }
         }
 
@@ -117,6 +171,11 @@ void UHccAvatarComponent::RefreshMotionTick()
         const auto& State=*AccessoryMotion;
         for (const auto& Pair : State.Pieces)
         {
+            if (Pair.Value.bHair)
+            {
+                bMoving|=Pair.Value.bMoved || State.Body!=hcc::motion::Body::Rest;
+                continue;
+            }
             const bool bWing=Pair.Value.Rig.side!=0;
             const auto Play=(bWing ? State.Wings : State.Tail).resolved(bWing,State.Body);
             // Leave one update to return a stopped part to its rest mesh.
@@ -138,6 +197,11 @@ void UHccAvatarComponent::TickAccessoryMotion(float DeltaTime)
     {
         auto* Component=StylePieces.FindRef(Pair.Key).Get();
         if (!IsValid(Component)) continue;
+        if (Pair.Value.bHair)
+        {
+            Pair.Value.Swing(Component,FMath::Clamp(double(DeltaTime),0.,.05),State.Body!=hcc::motion::Body::Rest);
+            continue;
+        }
         const bool bWing=Pair.Value.Rig.side!=0;
         Pair.Value.Update(Component,bWing ? Wings : Tail,bWing ? State.WingPhase : State.TailPhase);
     }

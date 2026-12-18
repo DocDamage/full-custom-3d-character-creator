@@ -107,6 +107,7 @@ struct FHccSuitState
     TArray<FProcMeshTangent> Tangents;
     hcc::Values Applied;
     bool bHasShape = false;
+    unsigned GapMm = 0;
 
     bool Initialize(USkeletalMesh* Mesh,bool bMale)
     {
@@ -183,9 +184,10 @@ struct FHccSuitState
 
     // Changes to the physique refit the bind surface, not the current frame.
     // A stationary rig pays no per-frame morph or mesh upload cost.
-    bool Refit(const hcc::Values& Weights)
+    bool Refit(const hcc::Values& Weights,unsigned NewGap)
     {
-        if (bHasShape && Applied==Weights) return false;
+        if (bHasShape && Applied==Weights && GapMm==NewGap) return false;
+        GapMm=NewGap;
         Applied = Weights;
         bHasShape = true;
         TArray<FVector> Shifts;
@@ -209,7 +211,7 @@ struct FHccSuitState
         for (int32 I=0;I<Count;++I)
         {
             const auto& Vertex = Vertices[I];
-            Fitted[I] = Vertex.Rest;
+            Fitted[I] = Vertex.Rest+Vertex.OriginalNormal*(GapMm*.1*Basis.Unit);
             FittedNormals[I] = bChanged ? FVector::ZeroVector : Vertex.OriginalNormal;
             if (bChanged)
                 for (int32 J=0;J<4;++J)
@@ -288,7 +290,14 @@ struct FHccSuitState
                 Tints.Append(Colors.GetData()+Span.First,Span.Count);
                 Local.Append(Indices.GetData()+Span.Index,Span.Total);
                 for (auto& Vertex : Local) Vertex-=Span.First;
-                Piece->CreateMeshSection(I,Points,Local,Directions,TArray<FVector2D>(),Tints,Axes,false);
+                TArray<FVector2D> Pattern;
+                Pattern.Reserve(Span.Count);
+                for (int32 V=0;V<Span.Count;++V)
+                {
+                    const auto& P=Vertices[Span.First+V].Rest;
+                    Pattern.Emplace(P.X+.47*P.Y,P.Z+.29*P.Y);
+                }
+                Piece->CreateMeshSection(I,Points,Local,Directions,Pattern,Tints,Axes,false);
                 Piece->SetMaterial(I,Surface);
             }
             else Piece->UpdateMeshSection(I,Points,Directions,TArray<FVector2D>(),TArray<FColor>(),Axes);
@@ -370,7 +379,7 @@ FString UHccAvatarComponent::PrepareSuit(const hcc::Appearance& Look,USkeletalMe
     return {};
 }
 
-void UHccAvatarComponent::ApplySuit(const hcc::StarterPose& Pose)
+void UHccAvatarComponent::ApplySuit(const hcc::StarterPose& Pose,unsigned GapMm)
 {
     if (!PendingSuit)
     {
@@ -381,7 +390,7 @@ void UHccAvatarComponent::ApplySuit(const hcc::StarterPose& Pose)
     const bool bReplace = PendingSuit!=ActiveSuit || !IsValid(SuitPiece.Get()) ||
         SuitPiece->GetAttachParent()!=Body;
     ActiveSuit = MoveTemp(PendingSuit);
-    const bool bRefit = ActiveSuit->Refit(Pose.weights);
+    const bool bRefit = ActiveSuit->Refit(Pose.weights,GapMm);
     const bool bUpload = ActiveSuit->Skin(Body,bReplace || bRefit);
     if (bReplace)
     {

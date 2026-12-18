@@ -6,10 +6,11 @@ import {setupLod,setLod} from './lod.js';
 import {createCape} from './cape.js';
 import {guardScale} from './guard.js';
 import {bindShapeBuffers} from './blend.js';
+import {showRosette} from './surface.js';
 import * as T from 'three';
 import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 let reflection,activeClip,paused=false,speed=1,turn=false,lockView=false,stamp=0,firstFrame=0
-let loadedColor='',loadedFinish='',fittedScale=1
+let loadedColor='',loadedFinish='',fittedScale=1,fittedStudio={},fittedRoots=null
 const samples=[]
 const playbackTime=()=>activeClip?group.mixer.existingAction(activeClip)?.time||0:0
 export function cameraLock(on){lockView=on}
@@ -400,11 +401,11 @@ export async function show(s,face){
   loading.hidden=true;
   const {render,v,name,seed,finish,style,...geometryState}=s;
   const {SkinTone,...shape}=v;
-  const fitKey=JSON.stringify([geometryState,shape,face,ui('guard').checked,ui('paired').checked,ui('collisions').checked,ui('fullMesh').checked]);
+  const fitKey=JSON.stringify([geometryState,shape,face,ui('guard').checked,ui('paired').checked,ui('collisions').checked,ui('fullMesh').checked,render?.tweaks?.Studio??null,showRosette]);
   shade(render,()=>{dirty=true});
   if(fitKey===loadedFit){
     if(loadedColor!==SkinTone){
-      const tone=group.portrait(headIndex.get(s.head),SkinTone,fittedScale);
+      const tone=group.portrait(headIndex.get(s.head),SkinTone,fittedScale,fittedStudio,fittedRoots);
       for(const m of group.parts)if(m.material.name.startsWith('Skin')){
         if(tone)m.material.color.copy(tone).multiplyScalar(1-.8*SkinTone)
         else m.material.color.setRGB(1-.78*SkinTone,1-.86*SkinTone,1-.89*SkinTone)
@@ -434,7 +435,14 @@ export async function show(s,face){
   loading.hidden=true;
   const weights=shapeWeights(s.v,face);
   const head=headIndex.get(s.head);
-  const baseTone=group.portrait(head,s.v.SkinTone,fittedScale=1+2.3*weights.HeadSize-.7*weights.HeadSizeSmall);
+  const studio=s.render?.tweaks?.Studio??{};
+  const plate=key=>s.extra[key]?.startsWith('ARM-');
+  const top=studio.TuckTop&&(s.armor.Chest||plate('Layer3'));
+  const legs=studio.TuckLegs&&(s.armor.Legs||(plate('Layer7')&&plate('Layer8')));
+  const feet=studio.TuckShoes&&(s.armor.Feet||plate('Layer9'));
+  const roots=s.hair&&s.cut&&!covered(s)?catalog.styles.dyes[s.dye||'Chestnut']:null;
+  fittedStudio=studio;fittedRoots=roots;
+  const baseTone=group.portrait(head,s.v.SkinTone,fittedScale=1+2.3*weights.HeadSize-.7*weights.HeadSizeSmall,studio,roots);
   for(const p of group.parts){
     const mat=p.material,k=mat.name;
     if(p.equipment){
@@ -445,6 +453,10 @@ export async function show(s,face){
     }else p.visible=k.startsWith('Day')?s.outfit==='OutfitA':k.startsWith('Trail')?s.outfit==='OutfitB':
       k.startsWith('Sport')?s.outfit==='OutfitSport':k.startsWith('Hair')?s.hair&&!s.cut&&!covered(s):
       k.startsWith('Base')?!s.outfit:k!=='SkinCovered'||s.outfit==='OutfitSport';
+    if((top&&['DayShirt','SportTank','TrailLeather','TrailBrass'].includes(k))||
+       (legs&&['DayTrousers','SportShorts'].includes(k))||
+       (feet&&['DayShoes','TrailBoots'].includes(k))||
+       (top&&legs&&['DayTrim','TrailTwill','SportBand','SportPiping'].includes(k)))p.visible=false;
     if(head&&k==='Brows')p.visible=false;
     if(k==='Lashes'){
       mat.opacity=head?.51:1;
@@ -457,6 +469,9 @@ export async function show(s,face){
     }
     mat.wireframe=wire;
     if(k.startsWith('Skin')){
+        mat.roughness=(studio.Roughness??54)*.01;
+        mat.metalness=studio.Finish===3?.82:0;
+        if(mat.emissive)mat.emissive.setRGB(.035,.012,.007).multiplyScalar((studio.Scatter??18)*.01);
       const t=s.v.SkinTone;
       if(baseTone)mat.color.copy(baseTone).multiplyScalar(1-.8*t);
       else mat.color.setRGB(1-.78*t,1-.86*t,1-.89*t)
@@ -488,7 +503,7 @@ export async function show(s,face){
   ui('fitStatus').textContent=ui('collisions').checked?group.styles.adjusted.toLocaleString()+' vertices adjusted':'Layer fitting off';
   ui('poseStatus').textContent=!s.extra.Prop?'Select a hand item in Gear':!ui('paired').checked?'Single hand':
     group.styles.pose.active?'Both hands · baked into clips':'Single hand · short contact area';
-  register(group,current);
+  register(group,current,studio);
   group.hasHead=!!head;
   measure(factor,s.v.HeadSize);dirty=true;
   const half=group.fit.span*tanFov*1.06+group.fit.radius*.28;

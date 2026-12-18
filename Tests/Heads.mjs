@@ -15,7 +15,7 @@ globalThis.createImageBitmap=async()=>({width:1,height:1});
 globalThis.document={querySelector:()=>null};
 const read=name=>JSON.parse(readFileSync(new URL('../SourceArt/'+name+'.json',import.meta.url)));
 window.labCatalog={...read('Catalog'),heads:read('Heads')};
-window.renderData={...read('ShaderStyles'),...read('ColorRegions')};
+window.renderData={...read('ShaderStyles'),regions:read('ColorRegions').regions};
 window.headSheets=Array(6).fill(null);
 const {zero}=await import('../Tools/Preview/wire.js');
 const {applyHead}=await import('../Tools/Preview/gallery.js');

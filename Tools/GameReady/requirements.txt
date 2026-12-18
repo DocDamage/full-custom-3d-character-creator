@@ -1,0 +1,6 @@
+libigl==2.6.3
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1
+xatlas==0.0.11
+weightxfer @ git+https://github.com/memgrafter/weightxfer.git@f04113550b45727fffe06922cf07e449e757cd48

@@ -11,11 +11,15 @@ const u={labRules:{value:table},labLight:{value:new T.Vector4()},labParam:{value
 let current,requested,opts,mode=0,redraw=()=>{},hold='',hover='',pick='',onPick,onHover;
 export const activeRegions=()=>[...watched].sort((a,b)=>a.label.localeCompare(b.label));
 export const defaults=id=>data.styles.find(t=>t.id===id).defaults;
-export function register(g,profile){
+import {fitFinish} from './surface.js';
+export function register(g,profile,studio={}){
   watched.clear();
   g.scene.traverseVisible(m=>{
-    if(!m.isMesh)return;
-    for(const r of bindRegions(m,profile))watched.add(r);
+    if(!m.isMesh||m.userData.previewOnly)return;
+      for(const r of bindRegions(m,profile)){
+        watched.add(r);
+        if(r.id.startsWith('Outfits.')&&r.level!=='Piece')fitFinish(m,r.family,studio)
+      }
     attachShading(m.material,u)
   })
 }

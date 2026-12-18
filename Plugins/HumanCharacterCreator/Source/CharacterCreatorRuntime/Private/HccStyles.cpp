@@ -1,4 +1,8 @@
 #include "HccAvatarComponent.h"
+#include "HccFabPreview.h"
+#include "Components/StaticMeshComponent.h"
+#include "Engine/StaticMesh.h"
+#include "UObject/StrongObjectPtr.h"
 #include "HccStyleMesh.h"
 #include "HccShaderSections.h"
 #include "HccMotion.h"
@@ -17,6 +21,7 @@
 struct FHccStyleStaging
 {
     std::map<std::string,std::vector<hcc::StylePart>> Sources;
+    TStrongObjectPtr<UStaticMesh> Preview[2];
 };
 
 namespace HccStyleRuntime
@@ -24,7 +29,7 @@ namespace HccStyleRuntime
 #include "HccVaultAnchors.inl"
 
 static constexpr const char* MountedSlots[] = {
-    "Hair","Cape","Wings","Horns","Tail","Prop","Sheath","Pouch","GearBelt","Quiver","Harness"
+    "Hair","Cape","Wings","Horns","Tail","Prop","Sheath","Pouch","GearBelt","Quiver","Harness","Shield"
 };
 
 bool VaultSlot(std::string_view Slot)
@@ -32,8 +37,13 @@ bool VaultSlot(std::string_view Slot)
     return Slot!="Hair" && Slot!="Cape" && Slot!="Wings";
 }
 
-const hcc::StyleEntry* Selected(const hcc::Appearance& Look, const std::string& Slot)
+const hcc::StyleEntry* Selected(const hcc::Appearance& Look, const std::string& Slot,bool bRosette)
 {
+    if (Slot=="Shield")
+    {
+        static constexpr hcc::StyleEntry Rosette{"Rosette","Shield","Preview","Rosette",false};
+        return bRosette ? &Rosette : nullptr;
+    }
     if ((Slot=="Hair" || Slot=="Horns") && hcc::hairCovered(Look)) return nullptr;
     const auto Id = hcc::styleId(Look,Slot);
     if (Id.empty()) return nullptr;
@@ -41,10 +51,18 @@ const hcc::StyleEntry* Selected(const hcc::Appearance& Look, const std::string& 
     return Item && Slot==Item->slot ? Item : nullptr;
 }
 
-FName Socket(const std::string& Slot)
+FName Socket(const std::string& Slot,const hcc::Appearance& Look)
 {
+    if (Slot=="Pouch")
+    {
+        const auto Mount=hcc::studioValue(Look.render,"PouchMount");
+        if (Mount==1) return FName(TEXT("upperleg01_R"));
+        if (Mount==2) return FName(TEXT("spine01"));
+        if (Mount==3) return FName(TEXT("clavicle_R"));
+    }
     if (Slot=="Hair" || Slot=="Horns") return FName(TEXT("head"));
     if (Slot=="Prop") return FName(TEXT("wrist_R"));
+    if (Slot=="Shield") return FName(TEXT("wrist_L"));
     if (Slot=="Tail" || Slot=="Sheath" || Slot=="Pouch" || Slot=="GearBelt")
         return FName(TEXT("spine05"));
     return FName(TEXT("spine01"));
@@ -197,12 +215,20 @@ FTransform VaultPlacement(const hcc::Appearance& Look, const hcc::StarterPose& P
         if (bLayer) Origin.Y += 1.5;
         return FTransform(FQuat::Identity,Origin,FVector(bMale ? 1.08 : 1.));
     }
-    if (Slot=="Prop")
+    if (Slot=="Prop" || Slot=="Shield")
     {
         const auto Code = hcc::styleId(Look,Slot);
         const bool bTurn = Code.starts_with("FX") ||
             (Code.starts_with("BW") && Code.size()==6 && Code[5]>='1' && Code[5]<='3');
-        const FVector Palm = bMale ? FVector(-54.,-29.,101.) : FVector(-46.,-22.,92.);
+        // The palm surface follows the skinned avatar independently of the wrist.
+        const double* Center = bMale ? MalePalm : FemalePalm;
+        const FVector Palm(Center[0],Center[1],Center[2]);
+        if (Slot=="Shield")
+        {
+            FVector Reflected=Palm+Offset(PalmAnchor);
+            Reflected.X=-Reflected.X;
+            return FTransform(Reflected);
+        }
         const FQuat Spin = bTurn ? FQuat(FVector::UpVector,FMath::DegreesToRadians(-50.)) : FQuat(Forward,.20);
         return FTransform(Spin,Palm+Offset(PalmAnchor));
     }
@@ -213,8 +239,15 @@ FTransform VaultPlacement(const hcc::Appearance& Look, const hcc::StarterPose& P
     }
     if (Slot=="Pouch")
     {
-        const FVector Origin((bMale ? -18. : -16.)-(bLayer ? 2. : 0.),bLayer ? -12. : -10.,bMale ? 99. : 89.);
-        return FTransform(FQuat::Identity,Origin+Offset(PocketAnchor));
+        const auto Adjust=[&Look](const char* Key){return double(hcc::studioValue(Look.render,Key))-50.;};
+        const auto Mount=hcc::studioValue(Look.render,"PouchMount");
+        FVector Origin=FVector((bMale ? -18. : -16.)-(bLayer ? 2. : 0.),bLayer ? -12. : -10.,bMale ? 99. : 89.)+Offset(PocketAnchor);
+        if (Mount==1) Origin=FVector(bMale?-17.:-15.,-7.,bMale?76.:68.)+Offset(HipAnchor);
+        if (Mount==2) Origin=FVector(-7.,bLayer?18.:15.,bMale?121.:111.)+Offset(BackAnchor);
+        if (Mount==3) Origin=FVector(bMale?-16.:-14.,bLayer?-16.:-13.,bMale?139.:127.)+Offset(ChestAnchor);
+        Origin+=FVector(Adjust("PouchX"),-Adjust("PouchZ"),Adjust("PouchY"))*.4;
+        const double Yaw=(Mount==2?UE_DOUBLE_PI:0.)+FMath::DegreesToRadians(3.6*Adjust("PouchYaw"));
+        return FTransform(FQuat(FVector::UpVector,Yaw),Origin,FVector(1.+.015*Adjust("PouchSize")));
     }
     if (Slot=="Quiver")
     {
@@ -255,7 +288,14 @@ FTransform Placement(const hcc::Appearance& Look, const hcc::StarterPose& Pose,
     {
         const double Lift = Pose.frame.faceCenter/Pose.scale - .935*Height;
         const double Forward = bMale ? 4.75 : 4.1;
-        const FVector Size = bMale ? FVector(1.068,1.059,1.055) : FVector::OneVector;
+        FVector Size = bMale ? FVector(1.068,1.059,1.055) : FVector::OneVector;
+        if (Slot=="Hair")
+        {
+            // Local morph weights already account for the small-head attenuation.
+            const double Temple=FMath::Clamp(Weight("TempleWidth")/HeadScale,0.,1.);
+            Size.X*=1.+.058*Temple;
+            Size.Y*=1.+.024*Temple;
+        }
         const FVector Origin(0.,-Forward-(Forward-2.25*Unit)*(HeadScale-1.),
                              (bMale ? 162.12 : 148.56) + Lift + .35*Unit*(HeadScale-1.));
         return FTransform(FQuat::Identity,Origin,Size*HeadScale);
@@ -297,17 +337,32 @@ FTransform Placement(const hcc::Appearance& Look, const hcc::StarterPose& Pose,
 }
 } // namespace HccStyleRuntime
 
+#include "HccHands.inl"
+
 FString UHccAvatarComponent::PrepareStyles(const hcc::Appearance& Look, USkeletalMesh* Body)
 {
     using namespace HccStyleRuntime;
     PendingStyles.Reset();
     if (!Body) return TEXT("Style attachment requires the body mesh");
     TSharedPtr<FHccStyleStaging> Stage;
+    for (int32 Side=0;Side<2;++Side)
+    {
+        const auto* Choice=HccFab::Choice(this,Side!=0);
+        if (!Choice) continue;
+        const FName Wrist(Side ? TEXT("wrist_L") : TEXT("wrist_R"));
+        if (Body->GetRefSkeleton().FindBoneIndex(Wrist)==INDEX_NONE)
+            return FString(TEXT("Missing preview wrist ")) + Wrist.ToString();
+        auto* Model=LoadObject<UStaticMesh>(nullptr,Choice->Path);
+        if (!Model) return FString(TEXT("Unavailable Fab preview • ")) + Choice->Name;
+        if (!Stage) Stage=MakeShared<FHccStyleStaging>();
+        Stage->Preview[Side].Reset(Model);
+    }
     for (const std::string Slot : MountedSlots)
     {
-        const auto* Entry = Selected(Look,Slot);
+        if (Slot=="Prop" && HccFab::Choice(this,false)) continue;
+        const auto* Entry = Selected(Look,Slot,HccFab::ShowRosette(this));
         if (!Entry) continue;
-        const FName Bone = Socket(Slot);
+        const FName Bone = Socket(Slot,Look);
         if (Body->GetRefSkeleton().FindBoneIndex(Bone)==INDEX_NONE)
             return FString(TEXT("Missing attachment bone ")) + Bone.ToString();
         const unsigned Sides = Slot=="Wings" ? 3u : 1u;
@@ -319,7 +374,7 @@ FString UHccAvatarComponent::PrepareStyles(const hcc::Appearance& Look, USkeleta
         // Build the path from the compiled catalog entry, never a free-form
         // preset field. FileHelper uses the package-aware UFS file system.
         const FString Code(UTF8_TO_TCHAR(Entry->code));
-        const TCHAR* Folder = VaultSlot(Slot) ? TEXT("Vault") : TEXT("Styles");
+        const TCHAR* Folder = Slot=="Shield" ? TEXT("Vault/Preview") : VaultSlot(Slot) ? TEXT("Vault") : TEXT("Styles");
         const FString Path = FPaths::Combine(FPaths::ProjectContentDir(),Folder,Code+TEXT(".glb"));
         TArray<uint8> Bytes;
         if (!FFileHelper::LoadFileToArray(Bytes,*Path))
@@ -365,11 +420,51 @@ void UHccAvatarComponent::ApplyStyles(const hcc::Appearance& Look, const hcc::St
     FrontYaw = static_cast<float>(Basis.Yaw.RotateVector(FVector(0.,-1.,0.)).Rotation().Yaw);
     WingFraming = Look.equipment.contains("Wings")
         ? FMath::Max(1.f,1.33f*Pose.scale*hcc::styleValue(Look,"Span",100)*.01f) : 1.f;
+    const auto* Right=HccFab::Choice(this,false);
+    const auto* Left=HccFab::Choice(this,true);
+    if ((Left || Right) && !AccessoryMotion) AccessoryMotion=MakeShared<FHccMotionState>();
+    if (AccessoryMotion)
+    {
+        for (const auto& Item : HccFab::Items) Body->ComponentTags.Remove(FName(Item.Tag));
+        for (int32 Side=0; Side<2; ++Side)
+        {
+            auto& Handle=AccessoryMotion->Preview[Side];
+            const auto* Item=Side ? Left : Right;
+            auto* Model=PendingStyles ? PendingStyles->Preview[Side].Get() : nullptr;
+            auto* Piece=Handle.Get();
+            if (!Item || !Model)
+            {
+                if (Piece) Piece->DestroyComponent();
+                Handle.Reset();
+                continue;
+            }
+            const FName Bone(Side ? TEXT("wrist_L") : TEXT("wrist_R"));
+            if (!Piece)
+            {
+                Piece=NewObject<UStaticMeshComponent>(GetOwner(),NAME_None,RF_Transient);
+                Piece->SetMobility(EComponentMobility::Movable);
+                Piece->SetCollisionEnabled(ECollisionEnabled::NoCollision);
+                Piece->SetGenerateOverlapEvents(false);
+                Piece->SetCanEverAffectNavigation(false);
+                Piece->SetupAttachment(Body,Bone);
+                Handle=Piece;
+            }
+            else if (Piece->GetAttachParent()!=Body)
+                Piece->AttachToComponent(Body,FAttachmentTransformRules::KeepRelativeTransform,Bone);
+            Piece->SetStaticMesh(Model);
+            const auto Palm=Basis.Align(VaultPlacement(Look,Pose,Side ? "Shield" : "Prop")).GetTranslation();
+            const auto Desired=HccFabPose::Placement(*Item,Palm,Pose,Basis);
+            Piece->SetRelativeTransform(Desired.GetRelativeTransform(BindPose(Body->GetSkeletalMeshAsset(),Bone)));
+            if (!Piece->IsRegistered()) Piece->RegisterComponent();
+            Body->ComponentTags.AddUnique(FName(Item->Tag));
+        }
+    }
     for (const std::string Slot : MountedSlots)
     {
-        const auto* Entry = Selected(Look,Slot);
+        if (Slot=="Prop" && Right) continue;
+        const auto* Entry = Selected(Look,Slot,HccFab::ShowRosette(this));
         if (!Entry) continue;
-        const FName Bone = Socket(Slot);
+        const FName Bone = Socket(Slot,Look);
         const FTransform Reference = BindPose(Body->GetSkeletalMeshAsset(),Bone);
         const unsigned Sides = Slot=="Wings" ? 3u : 1u;
         for (unsigned Side=0; Side<Sides; ++Side)
@@ -391,14 +486,15 @@ void UHccAvatarComponent::ApplyStyles(const hcc::Appearance& Look, const hcc::St
                     if (Section.side==Side)
                         AddSection(Piece,Index++,Section,Glass(Section) ? StyleGlass.Get() : StyleSurface.Get(),Entry->code);
                 StylePieces.Add(Id,Piece);
-                if (Slot=="Tail" || (Slot=="Wings" && Side!=0))
+                if (Slot=="Tail" || (Slot=="Wings" && Side!=0) || Slot=="Hair")
                 {
                     if (!AccessoryMotion) AccessoryMotion=MakeShared<FHccMotionState>();
                     auto& Link=AccessoryMotion->Pieces.Add(Id);
-                    Link.Bind(Piece,Entry->code,static_cast<int32>(Side));
+                    Link.Bind(Piece,Entry->code,static_cast<int32>(Side),Slot=="Hair");
+                    if (Link.Sections.IsEmpty()) AccessoryMotion->Pieces.Remove(Id);
                 }
             }
-            else if (Piece->GetAttachParent()!=Body)
+            else if (Piece->GetAttachParent()!=Body || Piece->GetAttachSocketName()!=Bone)
             {
                 Piece->AttachToComponent(Body,FAttachmentTransformRules::KeepRelativeTransform,Bone);
             }
@@ -427,6 +523,18 @@ void UHccAvatarComponent::ApplyStyles(const hcc::Appearance& Look, const hcc::St
         if (IsValid(It.Value().Get())) It.Value()->DestroyComponent();
         It.RemoveCurrent();
     }
+    const bool bLeft=Left || Active.Contains(TEXT("Rosette.0"));
+    const bool bRight=Right || Selected(Look,"Prop",false)!=nullptr;
+    if (bLeft || bRight)
+    {
+        if (!AccessoryMotion) AccessoryMotion=MakeShared<FHccMotionState>();
+        FHccHandPose::Update(AccessoryMotion->Hands,Body,Look,Pose,Basis,bLeft,bRight,Left,Right);
+    }
+    else if (AccessoryMotion && AccessoryMotion->Hands)
+    {
+        AccessoryMotion->Hands.Reset();
+        Body->RefreshBoneTransforms();
+    }
     PendingStyles.Reset();
     RefreshMotionTick();
 }
@@ -436,6 +544,9 @@ void UHccAvatarComponent::ReleaseStyles()
     for (const auto& Pair : StylePieces)
         if (IsValid(Pair.Value.Get())) Pair.Value->DestroyComponent();
     StylePieces.Reset();
+    if (AccessoryMotion)
+        for (auto& Handle : AccessoryMotion->Preview)
+            if (auto* Component=Handle.Get()) Component->DestroyComponent();
     AccessoryMotion.Reset();
     RefreshMotionTick();
     PendingStyles.Reset();

@@ -106,7 +106,7 @@ export function installExport({getScene,getState,status}){
     const sport=mix||group.parts.some(p=>p.visible&&p.material.name==='SportShorts')
     function visit(p){
       if(p.isBone)bones.add(p.name)
-      if(!p.isMesh)return
+      if(!p.isMesh||p.userData.previewOnly)return
       const mesh=(sport&&p.sportLevels?p.sportLevels:p.detailLevels)?.[0]??p.geometry
       const a=mesh.attributes.position
       if(!a||!mesh.index||mesh.index.count%3||!a.array.every(Number.isFinite)){bad++;return}

@@ -253,6 +253,7 @@ function control(k,expression){
   r.onchange=()=>{started=false};
   refresh();$('controls').append(box)
 }
+import {surfacePanel,clearSurface} from './surface.js';
 function draw(){
   const el=$('controls'),q=$('search').value.trim().toLowerCase();
   $('chestTab').lastChild.textContent=chestTitle();
@@ -307,7 +308,18 @@ function draw(){
     equipped(el,s,commit,btn,go,value=>{mask=value;render()});return
   }
   if(shader){shaderPanel(el,s,commit,remember,schedule,status);return}
-  if(vault){vaultPanel(el,s,category,commit);return}
+  if(vault){
+    vaultPanel(el,s,category,commit);
+    if(category==='Gear'||category==='Outfits'){
+      const tools=document.createElement('details'),summary=document.createElement('summary');
+      summary.textContent='Shield preview, outfit wear and pouch placement';
+      tools.className='inventory';tools.append(summary);
+      surfacePanel(tools,s,remember,schedule,true);
+      tools.append(btn('Reset wear and placement',()=>commit(()=>clearSurface(s,true))));
+      el.prepend(tools)
+    }
+    return
+  }
   if(!$('styleTools').hidden){
     stylePanel(el,s,category,commit,remember,schedule)
     if(category==='Hairstyles'){
@@ -379,6 +391,7 @@ function draw(){
     control(k,group==='Expression');count++
   }
   if(!count&&$('matches').hidden)el.textContent='No matching controls or assets.';
+  if(!q&&category==='Skin')surfacePanel(el,s,remember,schedule);
   if(!q&&category==='Expression')el.insertAdjacentHTML('beforeend','<p>Expressions are preview poses. Your preset stores the underlying face.</p>');
 }
 function panelView(id){
@@ -472,7 +485,7 @@ $('resetCat').onclick=()=>{
     if(category==='Heads')applyHead(s,null);
     if(category==='Armor'){clear(s);clearVault(s,'Armor')}
     if(category==='Wardrobe')s.outfit='OutfitSport'
-    if(category==='Skin')s.v.SkinTone=.15;
+    if(category==='Skin'){s.v.SkinTone=.15;clearSurface(s)}
     for(const [k,g] of Object.entries(catalog.morphs))if(g===category||shared[category]?.includes(k))s.v[k]=0
   })
 };

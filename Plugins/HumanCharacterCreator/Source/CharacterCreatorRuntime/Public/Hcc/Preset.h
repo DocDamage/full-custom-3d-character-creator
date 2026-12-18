@@ -134,7 +134,7 @@ public:
             std::uint32_t revision=0;
             if (!identifier("shader",r.style) || !number("defaults",revision) || revision!=shaderRevision)
                 return "Invalid shader or defaults revision";
-            if (!number("tweaks",count) || count>std::size(shaderControls)) return "Invalid shader control count";
+            if (!number("tweaks",count) || count>maxTweaks) return "Invalid shader control count";
             for (std::uint32_t i=0;i<count;++i) {
                 std::string_view style,key,raw;
                 std::uint32_t value=0;

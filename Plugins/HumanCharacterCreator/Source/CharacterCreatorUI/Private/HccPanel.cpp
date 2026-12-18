@@ -1,11 +1,14 @@
 #include "HccPanel.h"
 #include "HccAvatarComponent.h"
+#include "HccFabPreview.h"
+#include "HccStudio.h"
 #include "HccFits.h"
 #include "HccMatrix.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Paths.h"
 #include "HAL/FileManager.h"
 #include "Styling/CoreStyle.h"
+#include "Types/ISlateMetaData.h"
 #include "Widgets/SCompoundWidget.h"
 #include "Widgets/SBoxPanel.h"
 #include "Widgets/Input/SButton.h"
@@ -398,6 +401,7 @@ class SHccPanel final : public SCompoundWidget
         if (!Row.IsValid()) Controls->AddSlot().Padding(2,10)[Heading(TEXT("No matching heads"))];
     }
     #include "HccShaderPanel.inl"
+    #include "HccStudioPanel.inl"
     #include "HccStylePanel.inl"
     #include "HccVaultPanel.inl"
     void AddArmor()
@@ -495,6 +499,16 @@ class SHccPanel final : public SCompoundWidget
             })
             .Text(TextOf(TEXT("Remove the helm or raised hood to see your selected hairstyle.")))];
     }
+    struct FCharacterLabView : ISlateMetaData
+    {
+        SLATE_METADATA_TYPE(FCharacterLabView,ISlateMetaData)
+        FHccViewAction Action;
+    };
+    FHccViewAction LibraryView() const
+    {
+        const auto Data=GetMetaData<FCharacterLabView>();
+        return Data ? Data->Action : FHccViewAction{};
+    }
     void Rebuild()
     {
         DisplayProfile=Session.current().profile;
@@ -522,6 +536,17 @@ class SHccPanel final : public SCompoundWidget
                 })];
         }
         else if (Section==TEXT("Head library")) AddHeads();
+        else if (Section==TEXT("DNA and batch")) AddDNA();
+        else if (Section==TEXT("Fab props")) AddFabProps();
+        else if (Section==TEXT("Skin finish") || Section==TEXT("Equipment fit")) AddSurface();
+        else if (Section==TEXT("Animations")) AddAnimationLibrary(LibraryView());
+        else if (Section==TEXT("Fit review"))
+        {
+            Controls->AddSlot().Padding(2,8)[SNew(STextBlock).AutoWrapText(true)
+                .Text_Lambda([this](){return TextOf(HccStudio::Review(Session.current()));})];
+            for (const TCHAR* Id : {TEXT("Front"),TEXT("Back"),TEXT("Side"),TEXT("Rear scalp")})
+                Controls->AddSlot().Padding(2)[Button(Id,[this,Id](){LibraryView().ExecuteIfBound(FString(Id));})];
+        }
         else if (Section==TEXT("Hairstyles")) AddStyles("Hair");
         else if (Section==TEXT("Capes")) AddStyles("Cape");
         else if (Section==TEXT("Wings")) AddStyles("Wings");
@@ -557,6 +582,7 @@ class SHccPanel final : public SCompoundWidget
             Controls->AddSlot()[Button(TEXT("Neutral expression"),[this](){
                 for (const auto& Id : hcc::expressions()) Set(Id,true,0.f);
             })];
+            AddFacePoses();
         }
         else
         {
@@ -603,6 +629,7 @@ public:
     void Construct(const FArguments&, UHccAvatarComponent* InAvatar, FHccViewAction View)
     {
         Avatar=InAvatar;
+        FindOrAddMetaData<FCharacterLabView>()->Action=View;
         Before=hcc::starterLook("Female","Hero");
         Session.begin(hcc::starter(),Before);
         auto Left=SNew(SVerticalBox);
@@ -613,7 +640,8 @@ public:
             })];
         Left->AddSlot().AutoHeight().Padding(0,12)[Heading(TEXT("Customize"))];
         for (const TCHAR* Id : {TEXT("Size chart"),TEXT("Presets"),TEXT("Body"),TEXT("Chest"),TEXT("Rear"),TEXT("Head library"),TEXT("Hairstyles"),TEXT("Capes"),TEXT("Wings"),TEXT("Head"),TEXT("Nose"),TEXT("Mouth"),TEXT("Ears"),
-            TEXT("Skin"),TEXT("Shader Style"),TEXT("Wardrobe"),TEXT("Armor"),TEXT("Vault suits"),TEXT("Vault gear"),TEXT("Expression")})
+            TEXT("Skin"),TEXT("Skin finish"),TEXT("Shader Style"),TEXT("Wardrobe"),TEXT("Armor"),TEXT("Fab props"),TEXT("Vault suits"),TEXT("Vault gear"),TEXT("Expression"),
+            TEXT("Equipment fit"),TEXT("Fit review"),TEXT("Animations"),TEXT("DNA and batch")})
             Left->AddSlot().AutoHeight().Padding(1)[Button(Id,[this,Id,View](){
                 Section=Id;
                 if (Section==TEXT("Vault gear")) VaultSlot.clear();

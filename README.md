@@ -4,9 +4,19 @@
 
 Choose **Character → Characters** for starter looks. **Library** stores snapshots and recovers local drafts. Use **Wardrobe → Armor** for the complete armor gallery, **Currently worn** to inspect individual pieces, and **Gear** with the **Hand** camera for cosmetic prop placement. Use Ctrl K to search. Portrait changes retain the skin tint.
 
-**Running from GitHub** — Download and extract the entire branch. Keep the `Offline` folder beside `CharacterLab.html` and double-click the HTML file. The four local scripts contain the model data. No server, installation or Git LFS is needed.
+**Running from GitHub** — Download and extract the repository. Keep the `Offline` folder beside `CharacterLab.html` and double-click the HTML file. The four local scripts contain the model data. No server, installation or Git LFS is needed.
 
 For a portable single-file edition, run `node Tools/Preview/standalone.mjs` from the project folder. It writes `Saved/CharacterLab.html` and reports its SHA-256 hash. You can use that copy on its own.
+
+## Open the project in Unreal Engine 5.9
+
+Build the editor modules as described in [Unreal build](Docs/Windows.md), then open `CharacterLab.uproject` with UE 5.9.0 and press **Play**. The creator starts in Play mode. Compiled binaries are not kept in this repository.
+
+A prebuilt Win64 snapshot for UE 5.9.0 build 61469031 is preserved at the [`archive/ue5.9-win64`](https://github.com/DocDamage/full-custom-3d-character-creator/tree/archive/ue5.9-win64) tag. [Download it](https://github.com/DocDamage/full-custom-3d-character-creator/archive/refs/tags/archive/ue5.9-win64.zip), extract it to a short, writable path and open it without compiling. That snapshot predates the merged studio features. Other platforms or engine builds may require recompilation.
+
+The [UE 5.9 plugin tools](Tools/UE59Plugins/README.md) work with your own local Marketplace installations. The seven plugins are optional. This repository excludes their packages, third-party asset packs and local import runs. The earlier versioned release remains a separate snapshot.
+
+See [Character quality and Make Game Ready](Docs/GameReady.md) for the Unreal authoring tools, portrait materials, DNA and batch controls, equipment finishes, animation library, offline skin controls and model conversion tests. Earlier release notes below describe the original baseline.
 
 Open **CharacterLab.html** in desktop Chrome or Edge. The editor runs offline. To start with a finished character, use **Open preset** and choose **Examples/Shaders/Scarlet.hcc** or **Examples/Shaders/Aeriel.hcc**. Select **Full body** and **Walk**.
 

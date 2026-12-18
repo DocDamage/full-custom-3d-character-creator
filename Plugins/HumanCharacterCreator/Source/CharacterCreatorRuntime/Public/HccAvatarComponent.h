@@ -13,10 +13,11 @@ class UMaterialInterface;
 struct FHccStyleStaging;
 struct FHccSuitState;
 struct FHccMotionState;
+struct FHccRuntimeState;
 
 DECLARE_MULTICAST_DELEGATE_OneParam(FHccBuildEvent, bool);
 
-/** Owns one modular preview. No editor, Slate or Mutable types are required by a game. */
+/** Owns one modular preview, including optional strand, cloth and generated parts. */
 UCLASS(ClassGroup=(Character), meta=(BlueprintSpawnableComponent))
 class CHARACTERCREATORRUNTIME_API UHccAvatarComponent : public USceneComponent
 {
@@ -82,7 +83,7 @@ private:
     TSharedPtr<FHccSuitState> PendingSuit;
     TSharedPtr<FHccSuitState> ActiveSuit;
     FString PrepareSuit(const hcc::Appearance& Look, USkeletalMesh* Asset);
-    void ApplySuit(const hcc::StarterPose& Pose);
+    void ApplySuit(const hcc::StarterPose& Pose,unsigned GapMm);
     void ReleaseSuit();
     // One resolved morph name per component, rebuilt when the meshes change.
     std::map<std::string,TArray<FName>> MorphNames;
@@ -99,6 +100,12 @@ private:
     bool bClosed = false;
     void Next();
     void Loaded(const hcc::Request& Job, const TArray<FSoftObjectPath>& Paths);
+    TSharedPtr<FHccRuntimeState> Runtime;
+    void Generate(const hcc::Request& Job,const TArray<FSoftObjectPath>& Paths);
+    void Assemble(const hcc::Request& Job,const TArray<FSoftObjectPath>& Paths,bool bGenerated);
+    void ApplyRuntime(const hcc::Appearance& Look);
+    void ReleaseRuntime();
+    FString ReadyMessage() const;
     void Shutdown();
     void ApplyFinish(const hcc::Appearance& Look);
     void ApplyValues(const hcc::Appearance& Look);

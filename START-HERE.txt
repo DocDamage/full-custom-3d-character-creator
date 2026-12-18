@@ -1,0 +1,21 @@
+Character Lab for Windows x64
+Unreal Engine 5.9.0
+
+1. Extract the entire ZIP to a short, writable folder such as C:\Projects.
+2. Compile the editor modules for your engine installation, for example
+   Build.cmd -EditorOnly -EngineRoot "D:\Epic Games\UE_5.9"
+   Docs\Windows.md lists the requirements and the other build options.
+3. Open CharacterLab.uproject with the matching installation of Unreal Engine 5.9.0.
+4. Press Play in the editor toolbar. The initial level is empty by design.
+5. Wait for Ready at the lower left. Stop returns to the level editor.
+
+The project includes generated assets and the saved level in Content\CharacterLab,
+but no compiled binaries. Keep the project folders together. The first open can
+take time to compile shaders and populate the local cache.
+
+A prebuilt Win64 snapshot for UE 5.9.0 build 61469031 is kept at the
+archive/ue5.9-win64 tag on GitHub. It opens without Build.cmd on that exact
+engine build, but it predates the merged studio features.
+
+This is an editable Unreal project. The engine itself is installed separately.
+For the separate web editor, keep Offline beside CharacterLab.html.

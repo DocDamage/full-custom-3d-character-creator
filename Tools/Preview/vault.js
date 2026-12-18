@@ -120,7 +120,8 @@ export function vaultPanel(el,s,tab,commit){
     drawer.append(body);tools.append(drawer)
   }
   function refresh(){
-    const cards=elem('div','styleCards vaultCards');el.replaceChildren(cards);
+    const cards=elem('div','styleCards vaultCards'),editor=el.querySelector(':scope > details.inventory');
+    if(editor)el.replaceChildren(editor,cards);else el.replaceChildren(cards);
     const matches=d=>!f.group||(materialFilter?materials.some(r=>r.family===f.group&&
       r.id.startsWith('Outfits.'+d.code+'.'+(f.piece?f.piece+'.':''))):f.group===d.group)
     const result=list.filter(d=>matches(d)&&f.q.trim().toLowerCase().split(/\s+/)

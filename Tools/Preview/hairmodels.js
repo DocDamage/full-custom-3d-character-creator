@@ -60,7 +60,7 @@ function frames(points){
   });
 }
 
-export function buildHair(code,color=0x593525){
+export function buildHair(code,color=0x593525,collect=null){
   const group=new T.Group(), family=code.slice(0,3), id=+code.slice(4),
     is=(key,...ids)=>family===key&&(!ids.length||ids.includes(id));
   group.name=code;
@@ -95,6 +95,9 @@ export function buildHair(code,color=0x593525){
       }
       if(i) join(start+(i-1)*k,start+i*k,k);
     }
+    // Expose the sweep before closing the ends. Offline grooming uses its
+    // actual cross sections, including twists and irregular braid profiles.
+    if(collect)collect({xyz,start,n,k,width:w+h});
     for(let j=1,end=start+n*k;j<k-1;j++)indices.push(start,start+j+1,start+j,end,end+j,end+j+1);
     streaks.forEach((path,i)=>lock(path,min(.061,w*.09),.055,{n:max(7,floor(n*.7)),k:4,shade:i%2?.45:1.56,tip:.34}));
   }
@@ -492,6 +495,7 @@ export function buildHair(code,color=0x593525){
     });
   }
   cap(is('MHS',1)?.19:is('MHT',9)?2.45:is('FHS',10)?.85:is('MHT',3,10)||is('FHB',7,8)?.23:fade?.33:.5,fade?1:0);
+  if(collect)collect({xyz,start:1,k:fade?106:80,n:fade?51:28,fade});
   if(is('FHB',2,4,6,7)) crownSweep();
   switch(code){
     case 'FHS-01': cropped(2); break;
